@@ -5,46 +5,66 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><!--wrap-->
 <title>Fahmida Yeasmin Sami</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Fahmida Yeasmin Sami, geographer and urban planner applying to PhD programs for Fall 2027. Stormwater modeling with EPA SWMM, green infrastructure, GIS, and remote sensing.">
+<meta name="description" content="Fahmida Yeasmin Sami, geographer and urban planner applying to PhD programs for Fall 2027. Open-source EPA SWMM models that test where green infrastructure reduces urban flooding, plus GIS and remote sensing.">
+<meta name="author" content="Fahmida Yeasmin Sami">
+<link rel="canonical" href="https://sami4517.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Fahmida Yeasmin Sami">
+<meta property="og:title" content="Fahmida Yeasmin Sami · PhD applicant, Fall 2027">
+<meta property="og:description" content="Geographer and urban planner building open stormwater models that test where green infrastructure reduces urban flooding.">
+<meta property="og:url" content="https://sami4517.github.io/">
+<meta property="og:image" content="https://sami4517.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fahmida Yeasmin Sami, studying how cities hold water, over a contour map with a drainage network.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F0F4F2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D1614" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23F0F4F2'/%3E%3Cpath d='M5 15.5C5 9 9.8 5 16 5c6.5 0 11 4.4 10.6 10.9C26.2 22.4 21.4 27 15.6 27 9.4 27 5 21.8 5 15.5Z' fill='none' stroke='%23A3814F' stroke-width='1.6'/%3E%3Cpath d='M10 15.3c0-3.8 2.7-6.2 6.1-6.2 3.8 0 6.3 2.6 6 6.2-.3 3.8-3 6.7-6.4 6.7-3.3 0-5.7-2.9-5.7-6.7Z' fill='none' stroke='%23A3814F' stroke-width='1.6'/%3E%3Cpath d='M16 15c1.6 2.6 4.4 4.3 5.8 7.2.8 1.6 1.9 2.9 3.6 3.7' fill='none' stroke='%231A5FA3' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='26' cy='26.3' r='2.8' fill='%231A5FA3'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Fahmida Yeasmin Sami","url":"https://sami4517.github.io/","email":"mailto:fahmida.sami@my.utsa.edu","jobTitle":"Research Assistant","affiliation":{"@type":"CollegeOrUniversity","name":"The University of Texas at San Antonio"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Khulna University of Engineering and Technology"}],"knowsAbout":["Urban hydrology","Stormwater modeling","EPA SWMM","Green infrastructure","GIS","Remote sensing","Urban planning"],"sameAs":["https://scholar.google.com/citations?user=yqhm-mQAAAAJ","https://www.linkedin.com/in/fahmida-yeasmin-sami-754623169","https://github.com/Sami4517"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&family=Spectral:ital,wght@0,400;0,500;1,400;1,500&display=swap">
 <style>
 :root{
-  /* Layout: a field atlas. The hero pairs the name with a live watershed map; sections sit like sheets on a quiet map ground; every place carries its coordinates; water words take the cartographer's blue italic. */
+  /* Layout: a field atlas. The hero pairs the name with a live watershed model; sections sit like sheets on a quiet map ground; every place carries its coordinates; water words take the cartographer's blue italic. */
   --paper:#F0F4F2;
   --sheet:#FBFCFB;
   --ink:#12201C;
   --ink-2:#4D5D57;
-  --ink-3:#74847E;
+  --ink-3:#5A6963;
   --rule:#D2DCD7;
   --water:#1A5FA3;
   --water-soft:#DDE9F4;
-  --green:#2C7A4B;
+  --green:#276F44;
   --green-soft:#DCEDE2;
   --contour:#A3814F;
+  --urban:#E8D2C6;
+  --flood:#B8432A;
   --relief:#12201C;
   --shadow:0 1px 2px rgb(18 32 28 / .05), 0 12px 32px -14px rgb(18 32 28 / .16);
   --scrim:rgb(12 22 19 / .45);
   --display:"Archivo","Helvetica Neue",Arial,sans-serif;
   --hydro:"Spectral",Georgia,"Times New Roman",serif;
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  --t-xs:.75rem; --t-sm:.875rem; --t-base:1.0625rem; --t-md:1.25rem; --t-lg:1.625rem;
-  --t-xl:clamp(1.9rem,3.6vw,2.6rem); --t-hero:clamp(2.6rem,6.2vw,4.6rem);
-  --r:12px; --maxw:1180px; --gutter:clamp(16px,4vw,40px);
+  --t-xs:.75rem; --t-sm:.875rem; --t-base:1.0625rem; --t-lg:1.625rem;
+  --t-xl:clamp(1.9rem,3.6vw,2.6rem); --t-hero:clamp(2.6rem,6vw,4.5rem);
+  --r:12px; --maxw:1200px; --gutter:clamp(16px,4vw,40px);
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --paper:#0D1614; --sheet:#131E1B; --ink:#E2EBE7; --ink-2:#A2B3AC; --ink-3:#7D8F88; --rule:#26342F;
-    --water:#6BAEEC; --water-soft:#14283A; --green:#64C08B; --green-soft:#14301F; --contour:#8A6F47; --relief:#000000;
+    --paper:#0D1614; --sheet:#131E1B; --ink:#E2EBE7; --ink-2:#A2B3AC; --ink-3:#84968F; --rule:#26342F;
+    --water:#6BAEEC; --water-soft:#14283A; --green:#64C08B; --green-soft:#14301F; --contour:#8A6F47;
+    --urban:#4A3832; --flood:#F0896B; --relief:#000000;
     --shadow:0 1px 2px rgb(0 0 0 / .3), 0 12px 32px -14px rgb(0 0 0 / .5);
     --scrim:rgb(0 0 0 / .6);
     color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --paper:#0D1614; --sheet:#131E1B; --ink:#E2EBE7; --ink-2:#A2B3AC; --ink-3:#7D8F88; --rule:#26342F;
-  --water:#6BAEEC; --water-soft:#14283A; --green:#64C08B; --green-soft:#14301F; --contour:#8A6F47; --relief:#000000;
+  --paper:#0D1614; --sheet:#131E1B; --ink:#E2EBE7; --ink-2:#A2B3AC; --ink-3:#84968F; --rule:#26342F;
+  --water:#6BAEEC; --water-soft:#14283A; --green:#64C08B; --green-soft:#14301F; --contour:#8A6F47;
+  --urban:#4A3832; --flood:#F0896B; --relief:#000000;
   --shadow:0 1px 2px rgb(0 0 0 / .3), 0 12px 32px -14px rgb(0 0 0 / .5);
   --scrim:rgb(0 0 0 / .6);
   color-scheme:dark;
@@ -63,7 +83,6 @@ a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:2px solid var(--water);outline-offset:3px;border-radius:6px}
 button{font:inherit}
 .wrap{max-width:var(--maxw);margin-inline:auto;padding-left:max(var(--gutter),env(safe-area-inset-left,0px));padding-right:max(var(--gutter),env(safe-area-inset-right,0px))}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* ---------- top bar ---------- */
 .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:25;background:color-mix(in srgb,var(--paper) 86%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--rule)}
@@ -76,7 +95,7 @@ button{font:inherit}
 .nav a:hover{color:var(--ink);background:var(--water-soft)}
 .nav a[aria-current="true"]{color:var(--water);background:var(--water-soft)}
 .tools{display:flex;gap:8px;align-items:center}
-.pill-btn{height:36px;display:inline-flex;align-items:center;gap:8px;padding:0 12px;border-radius:999px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);font:500 var(--t-sm)/1 var(--display);cursor:pointer;transition:border-color .15s}
+.pill-btn{height:36px;display:inline-flex;align-items:center;gap:8px;padding:0 12px;border-radius:999px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);font:500 var(--t-sm)/1 var(--display);text-decoration:none;cursor:pointer;transition:border-color .15s}
 .pill-btn:hover{border-color:var(--ink-3)}
 .pill-btn svg{width:16px;height:16px;flex:none}
 .kbd{font:500 .68rem/1 var(--mono);color:var(--ink-3);border:1px solid var(--rule);border-radius:4px;padding:3px 5px}
@@ -85,54 +104,92 @@ button{font:inherit}
 #theme-btn .i-sun{display:none}
 #theme-btn[data-mode="dark"] .i-sun{display:block}
 #theme-btn[data-mode="dark"] .i-moon{display:none}
-@media (max-width:1060px){ .nav{display:none} .tools{margin-left:auto} #menu-btn{display:inline-flex} }
+@media (max-width:1100px){ .nav{display:none} .tools{margin-left:auto} #menu-btn{display:inline-flex} }
+@media (max-width:640px){ .cv-link{display:none} }
 @media (max-width:520px){ .search-label,.kbd{display:none} #search-btn{width:36px;padding:0;justify-content:center} .mark span{display:none} }
 
 /* ---------- hero ---------- */
-.hero{padding-block:clamp(32px,6vw,72px) clamp(32px,5vw,56px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(28px,4.5vw,60px);align-items:center}
-@media (max-width:980px){ .hero .wrap{grid-template-columns:minmax(0,1fr)} }
+.hero{padding-block:clamp(32px,5vw,64px) clamp(32px,5vw,56px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,4.5vw,64px);align-items:start}
+@media (min-width:1001px){ .hero-copy{position:sticky;top:110px;padding-top:24px} }
+@media (max-width:1000px){ .hero .wrap{grid-template-columns:minmax(0,1fr)} }
 .status{display:inline-flex;align-items:center;gap:9px;font:500 var(--t-xs)/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--green);background:var(--green-soft);padding:8px 13px;border-radius:999px}
 .status i{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 2.4s ease-out infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--green) 55%,transparent)}70%,100%{box-shadow:0 0 0 9px color-mix(in srgb,var(--green) 0%,transparent)}}
 .name{font-size:var(--t-hero);line-height:.98;font-weight:800;font-stretch:118%;letter-spacing:-.03em;margin-top:20px}
 .tagline{font-family:var(--hydro);font-size:clamp(1.4rem,2.5vw,1.8rem);line-height:1.3;margin-top:16px}
 .tagline em{color:var(--water)}
-.lede{color:var(--ink-2);max-width:56ch;margin-top:16px}
-.meta-line{font:400 .8125rem/1.5 var(--mono);color:var(--ink-3);margin-top:18px;display:flex;flex-wrap:wrap;gap:4px 16px}
+.lede{color:var(--ink-2);max-width:54ch;margin-top:16px}
+.meta-line{font:400 .8125rem/1.5 var(--mono);color:var(--ink-3);margin-top:16px;display:flex;flex-wrap:wrap;gap:4px 16px}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .btn{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px;border-radius:999px;font:600 .9375rem/1 var(--display);text-decoration:none;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);cursor:pointer;transition:transform .15s,border-color .15s,background .15s}
 .btn:hover{border-color:var(--ink-3);transform:translateY(-1px)}
 .btn.primary{background:var(--water);border-color:var(--water);color:var(--paper)}
 .btn svg{width:16px;height:16px;flex:none}
+.btn:disabled{opacity:.7;cursor:progress;transform:none}
+.quick{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;list-style:none;margin:20px 0 0;padding:0}
+.quick a,.quick button{display:inline-flex;align-items:center;gap:6px;font:500 .875rem/1.4 var(--display);color:var(--ink-2);text-decoration:none;background:none;border:0;padding:2px 0;cursor:pointer}
+.quick a:hover,.quick button:hover{color:var(--water)}
+.quick svg{width:14px;height:14px;flex:none;opacity:.8}
 
-/* watershed panel */
+/* ---------- watershed panel ---------- */
 .ws{background:var(--sheet);border:1px solid var(--rule);border-radius:18px;box-shadow:var(--shadow);padding:14px;min-width:0}
-.ws-head{display:flex;justify-content:space-between;align-items:baseline;gap:6px 12px;flex-wrap:wrap;padding:2px 4px 10px}
+.ws-head{display:flex;justify-content:space-between;align-items:baseline;gap:4px 12px;flex-wrap:wrap;padding:2px 4px 10px}
 .ws-title{font:500 var(--t-xs)/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
 .ws-hint{font-size:var(--t-xs);color:var(--ink-3)}
 .ws-map{position:relative;aspect-ratio:16/10;max-width:100%;border-radius:11px;overflow:hidden;border:1px solid var(--rule);background:var(--paper);touch-action:pan-y;cursor:crosshair}
 .ws-map canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.ws-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
-.ws-controls .btn{height:38px;padding:0 14px;font-size:.875rem}
-.ws-controls .btn:disabled{opacity:.65;cursor:progress;transform:none}
-.switch{display:inline-flex;align-items:center;gap:10px;height:38px;padding:0 14px 0 10px;border-radius:999px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);font:600 .875rem/1 var(--display);cursor:pointer}
+.ws-over{position:absolute;top:8px;right:8px;display:flex;gap:6px;z-index:2}
+.ws-over .btn{height:34px;padding:0 13px;font-size:.8125rem;box-shadow:var(--shadow)}
+.icon-btn{width:34px;height:34px;display:inline-grid;place-items:center;flex:none;border-radius:999px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);cursor:pointer;box-shadow:var(--shadow);transition:border-color .15s}
+.icon-btn:hover{border-color:var(--ink-3)}
+.icon-btn svg{width:16px;height:16px}
+.ws-legend{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:9px;padding-inline:2px;font:400 .7rem/1.4 var(--mono);color:var(--ink-2)}
+.ws-legend span{display:inline-flex;align-items:center;gap:6px}
+.lg{display:inline-block;flex:none}
+.lg-stream{width:16px;height:3px;border-radius:2px;background:var(--water)}
+.lg-urban{width:11px;height:11px;border-radius:2px;background:var(--urban)}
+.lg-site{width:10px;height:10px;border:1.6px solid var(--green);background:linear-gradient(to top,var(--green) 50%,var(--sheet) 50%)}
+.lg-out{width:9px;height:9px;border-radius:50%;background:var(--water)}
+.ws-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:12px}
+.seg{display:inline-flex;align-items:center;gap:2px;padding:3px;border-radius:999px;border:1px solid var(--rule);background:var(--paper)}
+.seg-label{font:500 .66rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);padding:0 8px 0 9px}
+.seg button{height:30px;padding:0 12px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:600 .8125rem/1 var(--display);font-variant-numeric:tabular-nums;cursor:pointer;transition:background .15s,color .15s}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-checked="true"]{background:var(--ink);color:var(--paper)}
+.switch{display:inline-flex;align-items:center;gap:10px;height:38px;padding:0 14px 0 10px;border-radius:999px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);font:600 .8125rem/1 var(--display);cursor:pointer}
 .switch .track{width:34px;height:20px;border-radius:999px;background:var(--rule);position:relative;transition:background .2s;flex:none}
 .switch .track::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:var(--sheet);box-shadow:0 1px 2px var(--scrim);transition:transform .2s}
 .switch[aria-pressed="true"]{border-color:var(--green);color:var(--green)}
 .switch[aria-pressed="true"] .track{background:var(--green)}
 .switch[aria-pressed="true"] .track::after{transform:translateX(14px)}
-.ws-hydro{margin-top:14px;border-top:1px dashed var(--rule);padding-top:12px}
-.ws-hydro-head{display:flex;justify-content:space-between;gap:6px 14px;flex-wrap:wrap;font:400 .72rem/1.4 var(--mono);color:var(--ink-2)}
-.legend{display:flex;gap:14px;flex-wrap:wrap}
-.legend span{display:inline-flex;align-items:center;gap:6px}
-.legend i{width:16px;height:3px;border-radius:2px;display:inline-block}
-.legend .l-off i{background:var(--water)}
-.legend .l-on i{background:var(--green)}
-#ws-hydro{width:100%;height:92px;display:block;margin-top:6px}
-.ws-result{font-size:var(--t-sm);margin-top:8px;line-height:1.5}
-.ws-result b{color:var(--green);font-variant-numeric:tabular-nums}
-.ws-note{font-size:.75rem;color:var(--ink-3);margin-top:6px;line-height:1.5}
+.ws-chart{margin-top:14px;padding-top:12px;border-top:1px dashed var(--rule)}
+.ws-chart-head{display:flex;justify-content:space-between;align-items:baseline;gap:4px 12px;flex-wrap:wrap;font:400 .7rem/1.4 var(--mono);color:var(--ink-2)}
+.legend{display:flex;gap:3px 12px;flex-wrap:wrap}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend i{display:inline-block;width:14px;height:3px;border-radius:2px}
+.l-off i{background:var(--water)}
+.l-on i{background:var(--green)}
+.l-rain i{width:8px;height:8px;border-radius:1px;background:color-mix(in srgb,var(--water) 45%,transparent)}
+.l-cap i{height:0;border-top:2px dashed var(--flood);border-radius:0}
+#ws-hydro{width:100%;height:132px;display:block;margin-top:6px}
+.ws-stats-cap{font:500 .66rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-top:12px}
+.ws-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.stat{padding:10px 12px;border-radius:10px;background:var(--paper);min-width:0}
+.stat span{display:block;font-size:.75rem;color:var(--ink-2);line-height:1.3}
+.stat b{display:block;font-size:1.35rem;font-weight:750;font-stretch:110%;font-variant-numeric:tabular-nums;line-height:1.15;margin-top:3px}
+.stat b.good{color:var(--green)}
+.stat b.muted{color:var(--ink-2)}
+.ws-insight{font-size:.9rem;line-height:1.5;margin-top:10px}
+.ws-treated{font-size:.78rem;color:var(--ink-3);margin-top:6px;line-height:1.5}
+.ws-about{margin-top:10px;border-top:1px dashed var(--rule);padding-top:8px}
+.ws-about summary{cursor:pointer;font:600 .8125rem/1.6 var(--display);color:var(--water);list-style:none;display:inline-flex;align-items:center;gap:8px}
+.ws-about summary::-webkit-details-marker{display:none}
+.ws-about summary::before{content:"";width:6px;height:6px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(-45deg);transition:transform .2s}
+.ws-about[open] summary::before{transform:rotate(45deg)}
+.ws-about ul{margin:8px 0 4px;padding-left:1.1em;display:grid;gap:7px;font-size:.8125rem;color:var(--ink-2);line-height:1.55}
+.ws-about li::marker{color:var(--water)}
+.ws-about b{color:var(--ink);font-weight:600}
 
 /* ---------- facts ---------- */
 .facts{border-block:1px solid var(--rule)}
@@ -143,14 +200,14 @@ button{font:inherit}
 @media (max-width:780px){ .facts-grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
 
 /* ---------- sections ---------- */
-.block{padding-block:clamp(60px,8vw,108px)}
+.block{padding-block:clamp(56px,7vw,96px)}
 .block + .block{border-top:1px solid var(--rule)}
-.sec-head{margin-bottom:clamp(28px,4vw,44px)}
+.sec-head{margin-bottom:clamp(28px,4vw,40px)}
 .eyebrow{display:flex;align-items:center;gap:10px;font:500 var(--t-xs)/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--water)}
 .eyebrow::before{content:"";width:24px;height:1px;background:currentColor}
 .title{font-size:var(--t-xl);line-height:1.08;font-weight:750;font-stretch:108%;letter-spacing:-.022em;margin-top:14px;max-width:24ch}
 .intro{color:var(--ink-2);max-width:66ch;margin-top:16px}
-.sub{font:500 var(--t-xs)/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin:60px 0 18px;display:flex;align-items:center;gap:12px}
+.sub{font:500 var(--t-xs)/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin:56px 0 18px;display:flex;align-items:center;gap:12px}
 .sub::after{content:"";flex:1;height:1px;background:var(--rule)}
 
 /* lens */
@@ -176,10 +233,10 @@ button{font:inherit}
 .feature h3{font-size:var(--t-lg);font-weight:750;font-stretch:106%;line-height:1.15;letter-spacing:-.015em;margin-top:10px}
 .feature h3 em{font-family:var(--hydro);font-weight:500;font-stretch:100%;letter-spacing:0;color:var(--water)}
 .role{font:400 .8125rem/1.55 var(--mono);color:var(--ink-2);margin-top:12px}
-.feature-desc{color:var(--ink);max-width:60ch}
+.feature-desc{max-width:60ch}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .tag{font:500 .78rem/1 var(--display);padding:6px 9px;border-radius:6px;border:1px solid var(--rule);color:var(--ink-2)}
-.steps{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--water);counter-reset:step}
+.steps{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--water)}
 .step{position:relative;padding:20px 18px 4px 0}
 .step::after{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--sheet);border:2px solid var(--water)}
 .step-n{font:500 .72rem/1 var(--mono);color:var(--water)}
@@ -211,8 +268,8 @@ button{font:inherit}
 .studio{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 @media (max-width:780px){ .studio{grid-template-columns:minmax(0,1fr)} }
 .studio li{padding:14px 16px;border:1px solid var(--rule);font-weight:550;font-size:.98rem;line-height:1.4}
-.studio li span{display:block;font:400 .72rem/1.4 var(--mono);color:var(--ink-3);margin-top:4px;font-weight:400}
-.next{margin:60px 0 0;padding:clamp(22px,3vw,34px);border-radius:18px;background:var(--water-soft);display:grid;gap:12px}
+.studio li span{display:block;font:400 .72rem/1.4 var(--mono);color:var(--ink-3);margin-top:4px}
+.next{margin:56px 0 0;padding:clamp(22px,3vw,34px);border-radius:18px;background:var(--water-soft);display:grid;gap:12px}
 .next .kicker{color:var(--water)}
 .next p{font-family:var(--hydro);font-size:clamp(1.2rem,2.1vw,1.5rem);line-height:1.45;max-width:58ch}
 
@@ -236,12 +293,14 @@ button{font:inherit}
 @media (max-width:700px){ .entry{grid-template-columns:minmax(0,1fr);gap:10px;padding-inline:8px} .when{flex-direction:row;flex-wrap:wrap;gap:4px 14px} }
 
 /* publications */
-.pub-tools{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.pub-tools{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
 .pub-tabs{display:flex;flex-wrap:wrap;gap:8px}
 .chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink-2);font:500 var(--t-sm)/1 var(--display);cursor:pointer}
 .chip span{font:500 .72rem/1 var(--mono);color:var(--ink-3)}
 .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 .chip[aria-pressed="true"] span{color:inherit;opacity:.75}
+.scholar-link{display:inline-flex;align-items:center;gap:6px;font:500 var(--t-sm)/1.4 var(--display);text-decoration:none}
+.scholar-link svg{width:14px;height:14px}
 .pubs{list-style:none;margin:0;padding:0;display:grid}
 .pub{display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:22px;padding:22px 16px;border-bottom:1px solid var(--rule)}
 .pub-year{font-size:1.5rem;font-weight:750;font-stretch:112%;color:var(--ink-3);font-variant-numeric:tabular-nums;line-height:1.2}
@@ -250,9 +309,10 @@ button{font:inherit}
 .authors strong{color:var(--ink);font-weight:700}
 .venue{font-family:var(--hydro);font-size:1.02rem;margin-top:4px}
 .badge{display:inline-block;font:500 .66rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:4px 7px;border-radius:5px;background:var(--green-soft);color:var(--green);vertical-align:2px;margin-left:8px}
-.pub-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.mini{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 11px;border-radius:7px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);font:500 .8125rem/1 var(--display);text-decoration:none;cursor:pointer;transition:border-color .15s,color .15s}
-.mini:hover{border-color:var(--water);color:var(--water)}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:2px 18px;margin-top:10px}
+.act{display:inline-flex;align-items:center;gap:6px;padding:3px 0;border:0;background:none;color:var(--ink-2);font:500 .8125rem/1.4 var(--display);text-decoration:none;cursor:pointer;transition:color .15s}
+.act:hover{color:var(--water)}
+.act svg{width:14px;height:14px;flex:none}
 .fallback{white-space:pre-wrap;overflow-wrap:anywhere;font:400 .78rem/1.5 var(--mono);background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;margin:10px 0 0;user-select:all}
 .review-note{margin-top:22px;padding:16px 18px;border:1px dashed var(--ink-3);border-radius:var(--r);color:var(--ink-2);font-size:.92rem}
 .review-note b{color:var(--ink)}
@@ -265,8 +325,9 @@ button{font:inherit}
 .list b{font-weight:650}
 .list .muted{color:var(--ink-2);font-size:.92rem;grid-column:1}
 .list .yr{font:400 .78rem/1.6 var(--mono);color:var(--ink-3);grid-row:1;grid-column:2;text-align:right;white-space:nowrap}
+.courses{margin-top:10px}
 .course{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px dashed var(--rule)}
-.course:last-of-type{border-bottom:0}
+.course:last-child{border-bottom:0}
 .course i{width:8px;height:8px;border-radius:2px;background:var(--water);flex:none}
 @media (max-width:480px){ .list li{grid-template-columns:minmax(0,1fr)} .list .yr{grid-row:auto;grid-column:1;text-align:left} }
 
@@ -278,6 +339,7 @@ button{font:inherit}
 .tool-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .tool{padding:7px 11px;border-radius:8px;background:var(--sheet);border:1px solid var(--rule);font-size:.9rem;font-weight:550}
 .tool small{font:400 .7rem/1 var(--mono);color:var(--ink-3);margin-left:6px}
+.langs{margin-top:6px}
 .lang{display:grid;grid-template-columns:minmax(0,1fr) auto 6.8em;gap:12px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--rule);font-size:.95rem;font-weight:550}
 .lang:last-child{border-bottom:0}
 .dots{display:inline-flex;gap:4px}
@@ -298,6 +360,8 @@ a.c-row:hover .c-go{color:var(--water)}
 .c-val{font-weight:600;overflow-wrap:anywhere;min-width:0}
 .c-go{color:var(--ink-3)}
 .c-go svg{width:16px;height:16px;display:block}
+.mini{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 11px;border-radius:7px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);font:500 .8125rem/1 var(--display);cursor:pointer}
+.mini:hover{border-color:var(--water);color:var(--water)}
 @media (max-width:480px){ .c-row{grid-template-columns:minmax(0,1fr) auto} .c-label{grid-column:1/-1} }
 
 footer{border-top:1px solid var(--rule);padding-block:28px calc(28px + env(safe-area-inset-bottom,0px));color:var(--ink-3);font-size:var(--t-sm)}
@@ -341,6 +405,15 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
 }
+@media print{
+  :root:not([data-print]){--paper:#FFFFFF;--sheet:#FFFFFF;--ink:#000000;--ink-2:#333333;--ink-3:#555555;--rule:#CCCCCC;--water:#1A5FA3;--water-soft:#FFFFFF;--green:#2C7A4B;--green-soft:#FFFFFF;--shadow:none;color-scheme:light}
+  .top,.ws,.lens-head,.lens-grid,.cta,.quick,.pub-tools,.acts,.palette,.lensbar,.toast{display:none!important}
+  body::before{display:none}
+  .hero .wrap{grid-template-columns:minmax(0,1fr)}
+  .block{padding-block:20px}
+  .entry,.pub,.card,.step,.feature{break-inside:avoid}
+  a{text-decoration:none}
+}
 </style>
 </head><!--wrap-->
 <body><!--wrap-->
@@ -368,6 +441,7 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
       <a href="#contact">Contact</a>
     </nav>
     <div class="tools">
+      <a class="pill-btn cv-link" href="Fahmida_Yeasmin_Sami_CV.pdf" target="_blank" rel="noopener">CV</a><!--cv-->
       <button class="pill-btn" id="search-btn" type="button" aria-label="Search this site">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <span class="search-label">Search</span><span class="kbd" id="kbd-hint">Ctrl K</span>
@@ -388,11 +462,11 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
 <!-- ================= HERO ================= -->
 <section class="hero" id="top" data-title="Home">
   <div class="wrap">
-    <div>
+    <div class="hero-copy">
       <span class="status"><i aria-hidden="true"></i>Applying to PhD programs · Fall 2027</span>
       <h1 class="name">Fahmida Yeasmin Sami</h1>
       <p class="tagline">Studying how cities <em>hold water</em>.</p>
-      <p class="lede">I’m a geographer and urban planner finishing an MA at the University of Texas at San Antonio. I build open-source tools that turn municipal GIS data into EPA SWMM stormwater models, and use them to test where green infrastructure reduces urban flooding. Before UTSA, I used remote sensing and GIS in Bangladesh to study land use, air quality, and urban growth.</p>
+      <p class="lede">I’m a geographer and urban planner finishing an MA at the University of Texas at San Antonio. I build open-source tools that turn city GIS data into EPA SWMM stormwater models, and use them to test where green infrastructure reduces flooding. Before that, I mapped land use, air quality, and urban growth in Bangladesh with remote sensing.</p>
       <p class="meta-line"><span>MA Geography &amp; Environmental Sustainability</span><span>GPA 4.00 / 4.00</span><span>San Antonio, TX</span></p>
       <div class="cta">
         <a class="btn primary" href="#research">
@@ -400,41 +474,73 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
           See my research
         </a>
         <a class="btn" href="Fahmida_Yeasmin_Sami_CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13h6M9 17h4"/></svg>CV (PDF)</a><!--cv-->
-        <a class="btn" href="#contact">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
-          Contact
-        </a>
       </div>
+      <ul class="quick" aria-label="Profiles and email">
+        <li><a href="https://scholar.google.com/citations?user=yqhm-mQAAAAJ" target="_blank" rel="noopener">Google Scholar<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/in/fahmida-yeasmin-sami-754623169" target="_blank" rel="noopener">LinkedIn<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+        <li><a href="https://github.com/Sami4517" target="_blank" rel="noopener">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+        <li><button type="button" data-copy="email:me" title="Copy email address"><span class="em">fahmida.sami@my.utsa.edu</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></li>
+      </ul>
     </div>
 
-    <div class="ws" role="group" aria-label="Interactive watershed demo">
+    <div class="ws" role="group" aria-labelledby="ws-title">
       <div class="ws-head">
-        <span class="ws-title">Live watershed · toy model</span>
-        <span class="ws-hint" id="ws-hint">Hover to rain, tap or click for a downpour</span>
+        <span class="ws-title" id="ws-title">Live watershed model</span>
+        <span class="ws-hint" id="ws-hint">Hover to rain · click for a downpour</span>
       </div>
       <div class="ws-map" id="ws-map">
-        <canvas id="ws-canvas" role="img" aria-label="Animated map of a random watershed. Rain falls on the terrain and flows through a drainage network to an outfall."></canvas>
+        <canvas id="ws-canvas" role="img" aria-label="Animated map of a random urban watershed. Rain falls on built-up and open land and flows through a stream network to an outfall."></canvas>
+        <div class="ws-over">
+          <button class="icon-btn" id="ws-new" type="button" aria-label="Generate new terrain" title="New terrain">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 5v6h-6"/></svg>
+          </button>
+          <button class="btn primary" id="ws-run" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 15a4 4 0 0 1-.6-7.96A5.5 5.5 0 0 1 17 8a3.5 3.5 0 0 1 0 7"/><path d="M8 19l-1 2M12 18l-1 3M16 19l-1 2"/></svg>
+            <span>Run storm</span>
+          </button>
+        </div>
+      </div>
+      <div class="ws-legend" aria-hidden="true">
+        <span><i class="lg lg-stream"></i>Stream</span>
+        <span><i class="lg lg-urban"></i>Built-up land</span>
+        <span><i class="lg lg-site"></i>Green infrastructure</span>
+        <span><i class="lg lg-out"></i>Outfall</span>
       </div>
       <div class="ws-controls">
-        <button class="btn primary" id="ws-run" type="button">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 15a4 4 0 0 1-.6-7.96A5.5 5.5 0 0 1 17 8a3.5 3.5 0 0 1 0 7"/><path d="M8 19l-1 2M12 18l-1 3M16 19l-1 2"/></svg>
-          <span>Run storm</span>
-        </button>
-        <button class="switch" id="ws-gi" type="button" aria-pressed="false"><span class="track" aria-hidden="true"></span>Green infrastructure</button>
-        <button class="btn" id="ws-new" type="button">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 5v6h-6"/></svg>
-          New terrain
-        </button>
+        <div class="seg" role="radiogroup" aria-label="Storm depth">
+          <span class="seg-label" aria-hidden="true">Storm</span>
+          <button type="button" role="radio" aria-checked="false" data-storm="0">0.6 in</button>
+          <button type="button" role="radio" aria-checked="true" data-storm="1">1.6 in</button>
+          <button type="button" role="radio" aria-checked="false" data-storm="2">4 in</button>
+        </div>
+        <button class="switch" id="ws-gi" type="button" aria-pressed="true"><span class="track" aria-hidden="true"></span>Green infrastructure</button>
       </div>
-      <div class="ws-hydro">
-        <div class="ws-hydro-head">
-          <span>Outfall hydrograph · same storm, two scenarios</span>
-          <span class="legend"><span class="l-off"><i></i>Without GI</span><span class="l-on"><i></i>With GI</span></span>
+      <div class="ws-chart">
+        <div class="ws-chart-head">
+          <span>Outfall hydrograph</span>
+          <span class="legend"><span class="l-off"><i></i>No GI</span><span class="l-on"><i></i>With GI</span><span class="l-rain"><i></i>Rain</span><span class="l-cap"><i></i>Drain capacity</span></span>
         </div>
         <canvas id="ws-hydro" aria-hidden="true"></canvas>
-        <p class="ws-result" id="ws-result" aria-live="polite">Computing the storm…</p>
-        <p class="ws-note">Random terrain with D8 flow routing on a depression-filled surface, the method behind GIS hydrology tools. Dashed squares are candidate green-infrastructure sites; switched on, they soak up part of the flow and slow the rest. Illustration only, not results from my research.</p>
       </div>
+      <p class="ws-stats-cap">Green infrastructure vs. none, same storm</p>
+      <div class="ws-stats" aria-live="polite">
+        <div class="stat"><span>Peak flow</span><b id="st-peak">·</b></div>
+        <div class="stat"><span>Runoff volume</span><b id="st-vol">·</b></div>
+        <div class="stat"><span>Flooding</span><b id="st-flood">·</b></div>
+      </div>
+      <p class="ws-insight" id="ws-insight">Computing the storm…</p>
+      <p class="ws-treated" id="ws-treated"></p>
+      <details class="ws-about">
+        <summary>How this model works</summary>
+        <ul>
+          <li><b>Terrain.</b> A random elevation model. Pits are filled with the priority-flood algorithm, each cell drains to its steepest neighbor (D8), and streams begin where enough area drains through a cell.</li>
+          <li><b>Runoff.</b> Built-up land sheds almost all its rain. Open land soaks rain up to a fixed rate (a φ-index loss), so only intense rain runs off it. All three storms last equally long, so deeper storms are also more intense.</li>
+          <li><b>Routing.</b> Water travels to the outfall at overland or stream speed, faster over pavement (a time–area method). A linear reservoir then smooths the flow, as in Clark’s unit hydrograph.</li>
+          <li><b>Green infrastructure.</b> Each site stores up to the first inch of runoff from the built-up land it drains and slowly infiltrates it, like a simplified SWMM bioretention cell. Once full, it overflows.</li>
+          <li><b>Flooding.</b> Flow above the drain capacity counts as flooding.</li>
+          <li><b>Left out.</b> Pipe hydraulics (backwater, surcharge), evaporation, groundwater, and real terrain. This is a teaching sketch, not results from my research.</li>
+        </ul>
+      </details>
     </div>
   </div>
 </section>
@@ -699,86 +805,86 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
         <button class="chip" type="button" data-kind="journal" aria-pressed="false">Journal articles <span>3</span></button>
         <button class="chip" type="button" data-kind="conf" aria-pressed="false">Conference papers &amp; abstracts <span>3</span></button>
       </div>
-      <a class="mini" href="https://scholar.google.com/citations?user=yqhm-mQAAAAJ" target="_blank" rel="noopener">Google Scholar profile ↗</a>
+      <a class="scholar-link" href="https://scholar.google.com/citations?user=yqhm-mQAAAAJ" target="_blank" rel="noopener">Google Scholar profile<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
     </div>
     <ol class="pubs">
-      <li class="pub" data-kind="journal" data-themes="landuse" data-pub="jashore" data-index="Simulating future intra-urban land use patterns of a developing city: Jashore" data-type="Publication">
+      <li class="pub" data-kind="journal" data-themes="landuse" data-index="Simulating future intra-urban land use patterns of a developing city: Jashore" data-type="Publication">
         <div class="pub-year">2023</div>
         <div>
           <h3>Simulating future intra-urban land use patterns of a developing city: A case study of Jashore, Bangladesh</h3>
           <p class="authors">Morshed, S. R., Fattah, M. A., Hoque, M. M., Islam, M. R., Sultana, F., Fatema, K., Rabbi, M. F., Rimi, A. A., <strong>Sami, F. Y.</strong>, Rezvi Amin, F. M., Seam, M. R. C., Sizan, M. H., Hasan, M., &amp; Haque, M. N.</p>
           <p class="venue"><em>GeoJournal</em>, 88(1), 425–448</p>
-          <div class="pub-actions">
-            <a class="mini" href="https://doi.org/10.1007/s10708-022-10609-4" target="_blank" rel="noopener">DOI ↗</a>
-            <button class="mini" type="button" data-copy="apa:jashore">Copy APA</button>
-            <button class="mini" type="button" data-copy="bib:jashore">Copy BibTeX</button>
+          <div class="acts">
+            <a class="act" href="https://doi.org/10.1007/s10708-022-10609-4" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>DOI</a>
+            <button class="act" type="button" data-copy="apa:jashore"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy APA</button>
+            <button class="act" type="button" data-copy="bib:jashore"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy BibTeX</button>
           </div>
           <pre class="fallback" hidden></pre>
         </div>
       </li>
-      <li class="pub" data-kind="journal" data-themes="landuse" data-pub="khulna" data-index="Transformation towards a mega-regional formation of Khulna city" data-type="Publication">
+      <li class="pub" data-kind="journal" data-themes="landuse" data-index="Transformation towards a mega-regional formation of Khulna city" data-type="Publication">
         <div class="pub-year">2022</div>
         <div>
           <h3>Transformation towards a mega-regional formation of Khulna city, Bangladesh</h3>
           <p class="authors">Morshed, M. M., Mazumder, T., Sarkar, S. K., <strong>Sami, F. Y.</strong>, Ishra, A. K., &amp; Sydunnaher, S.</p>
           <p class="venue"><em>Spatial Information Research</em>, 30(5), 665–677</p>
-          <div class="pub-actions">
-            <a class="mini" href="https://doi.org/10.1007/s41324-022-00465-2" target="_blank" rel="noopener">DOI ↗</a>
-            <button class="mini" type="button" data-copy="apa:khulna">Copy APA</button>
-            <button class="mini" type="button" data-copy="bib:khulna">Copy BibTeX</button>
+          <div class="acts">
+            <a class="act" href="https://doi.org/10.1007/s41324-022-00465-2" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>DOI</a>
+            <button class="act" type="button" data-copy="apa:khulna"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy APA</button>
+            <button class="act" type="button" data-copy="bib:khulna"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy BibTeX</button>
           </div>
           <pre class="fallback" hidden></pre>
         </div>
       </li>
-      <li class="pub" data-kind="journal" data-themes="policy" data-pub="bridge" data-index="Socioeconomic and environmental impacts of bridge construction: Khan Jahan Ali Bridge" data-type="Publication">
+      <li class="pub" data-kind="journal" data-themes="policy" data-index="Socioeconomic and environmental impacts of bridge construction: Khan Jahan Ali Bridge" data-type="Publication">
         <div class="pub-year">2021</div>
         <div>
           <h3>Socioeconomic and environmental impacts of bridge construction: Evidence from the Khan Jahan Ali Bridge, Khulna, Bangladesh</h3>
           <p class="authors">Fattah, M. A., Morshed, S. R., Biswas, G., Haque, M. N., Ansar, S. B., Hoque, M. M., <strong>Sami, F. Y.</strong>, &amp; Rimi, A. A.</p>
           <p class="venue"><em>International Journal of Social Economics</em>, 48(8), 1121–1138</p>
-          <div class="pub-actions">
-            <a class="mini" href="https://doi.org/10.1108/IJSE-01-2021-0023" target="_blank" rel="noopener">DOI ↗</a>
-            <button class="mini" type="button" data-copy="apa:bridge">Copy APA</button>
-            <button class="mini" type="button" data-copy="bib:bridge">Copy BibTeX</button>
+          <div class="acts">
+            <a class="act" href="https://doi.org/10.1108/IJSE-01-2021-0023" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>DOI</a>
+            <button class="act" type="button" data-copy="apa:bridge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy APA</button>
+            <button class="act" type="button" data-copy="bib:bridge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy BibTeX</button>
           </div>
           <pre class="fallback" hidden></pre>
         </div>
       </li>
-      <li class="pub" data-kind="conf" data-themes="policy" data-pub="profiling" data-index="Environmental profiling of an urban unit (ICACE 2020)" data-type="Publication">
+      <li class="pub" data-kind="conf" data-themes="policy" data-index="Environmental profiling of an urban unit (ICACE 2020)" data-type="Publication">
         <div class="pub-year">2021</div>
         <div>
           <h3>Environmental profiling of an urban unit</h3>
           <p class="authors">Rabbi, M. F., <strong>Sami, F. Y.</strong>, Rimi, A. A., &amp; Haque, M. N.</p>
           <p class="venue">In <em>Proceedings of the 5th International Conference on Advances in Civil Engineering (ICACE 2020)</em>, pp. 65–72</p>
-          <div class="pub-actions">
-            <button class="mini" type="button" data-copy="apa:profiling">Copy APA</button>
-            <button class="mini" type="button" data-copy="bib:profiling">Copy BibTeX</button>
+          <div class="acts">
+            <button class="act" type="button" data-copy="apa:profiling"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy APA</button>
+            <button class="act" type="button" data-copy="bib:profiling"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy BibTeX</button>
           </div>
           <pre class="fallback" hidden></pre>
         </div>
       </li>
-      <li class="pub" data-kind="conf" data-themes="policy" data-pub="eia" data-index="Environmental impact assessment (EIA) in Bangladesh using SWOT analysis" data-type="Publication">
+      <li class="pub" data-kind="conf" data-themes="policy" data-index="Environmental impact assessment (EIA) in Bangladesh using SWOT analysis" data-type="Publication">
         <div class="pub-year">2020</div>
         <div>
           <h3>An exploration of environmental impact assessment (EIA) in Bangladesh using SWOT analysis <span class="badge">First author</span></h3>
           <p class="authors"><strong>Sami, F. Y.</strong>, &amp; Ishra, A. K.</p>
           <p class="venue">Abstract in <em>4th International Conference on Bangladesh Environment (ICBEN-4): Final abstracts</em>, p. 176</p>
-          <div class="pub-actions">
-            <button class="mini" type="button" data-copy="apa:eia">Copy APA</button>
-            <button class="mini" type="button" data-copy="bib:eia">Copy BibTeX</button>
+          <div class="acts">
+            <button class="act" type="button" data-copy="apa:eia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy APA</button>
+            <button class="act" type="button" data-copy="bib:eia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy BibTeX</button>
           </div>
           <pre class="fallback" hidden></pre>
         </div>
       </li>
-      <li class="pub" data-kind="conf" data-themes="rs landuse" data-pub="lulc" data-index="Land use land cover change impacts on land surface moisture and temperature" data-type="Publication">
+      <li class="pub" data-kind="conf" data-themes="rs landuse" data-index="Land use land cover change impacts on land surface moisture and temperature" data-type="Publication">
         <div class="pub-year">2020</div>
         <div>
           <h3>Time series analysis of land use land cover change induced impacts on land surface moisture and temperature: A remote sensing-based growth dynamics comparison between two major cities of Bangladesh</h3>
           <p class="authors">Das, S., Morsalin, M. T., Rabbi, M. F., &amp; <strong>Sami, F. Y.</strong></p>
           <p class="venue">Abstract in <em>4th International Conference on Bangladesh Environment (ICBEN-4): Final abstracts</em>, p. 52</p>
-          <div class="pub-actions">
-            <button class="mini" type="button" data-copy="apa:lulc">Copy APA</button>
-            <button class="mini" type="button" data-copy="bib:lulc">Copy BibTeX</button>
+          <div class="acts">
+            <button class="act" type="button" data-copy="apa:lulc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy APA</button>
+            <button class="act" type="button" data-copy="bib:lulc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy BibTeX</button>
           </div>
           <pre class="fallback" hidden></pre>
         </div>
@@ -799,7 +905,7 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
       <div class="card" data-index="Teaching Assistant courses: GIS, Advanced GIS, Physical Geography" data-type="Teaching">
         <p class="kicker">Teaching Assistant · UTSA · Aug 2025 to present</p>
         <h4>Courses I support</h4>
-        <div style="margin-top:10px">
+        <div class="courses">
           <div class="course"><i aria-hidden="true"></i>Introduction to Geographic Information Systems</div>
           <div class="course"><i aria-hidden="true"></i>Advanced GIS</div>
           <div class="course"><i aria-hidden="true"></i>Introduction to Physical Geography</div>
@@ -849,7 +955,7 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
       </div>
       <div class="tool-group" data-index="Languages: Bengali, English, Hindi, Urdu, Arabic" data-type="Skill">
         <h3>Languages</h3>
-        <div style="margin-top:6px">
+        <div class="langs">
           <div class="lang">Bengali<span class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span class="lang-level">Native</span></div>
           <div class="lang">English<span class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><span class="lang-level">Fluent</span></div>
           <div class="lang">Hindi<span class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span class="lang-level">Intermediate</span></div>
@@ -993,29 +1099,34 @@ function hexRgb(h) {
 const rgba = (hex, a) => { const [r, g, b] = hexRgb(hex); return `rgba(${r},${g},${b},${a})`; };
 
 /* ------------------------------------------------------------------
-   Watershed: random DEM -> priority-flood fill -> D8 routing ->
-   flow accumulation -> drainage network. Rain particles follow the
-   flow directions to the outfall; GI sites capture or delay flow.
+   Live watershed model (pure functions, no DOM).
+   Terrain: random DEM -> priority-flood fill (+epsilon) -> D8 flow
+   directions -> flow accumulation -> streams.
+   Hydrology: built-up land sheds rain; open land infiltrates up to a
+   phi-index rate. Runoff is routed to the outfall by travel time
+   (time-area method) and attenuated by a linear reservoir (Clark).
+   Green infrastructure: storage sized to the first 1.0 depth of runoff
+   from the built-up land it drains, infiltrating slowly; overflow
+   passes downstream. Flow above the drain capacity counts as flooding.
    ------------------------------------------------------------------ */
-const WS = (() => {
-  const COLS = 96, ROWS = 60, N = COLS * ROWS;
-  const STEP = 1 / 60, BIN = 12, STORM = 150, RATE = 8;
-  const OV = 3.2, CH = 13, CAPTURE = 0.6, HOLD = 0.8;
+const WSModel = (() => {
+  'use strict';
+  const COLS = 96, ROWS = 60, N = COLS * ROWS, DT = 1 / 60;
+  const P = {
+    relief: 1.15, roughness: 0.6,      // terrain: cone slope and noise amplitude
+    ch: 15, ovPerv: 2.5, ovImp: 7,     // flow speeds in cells per second (channel, open land, built-up land)
+    phi: 0.55,                         // infiltration capacity of open land, depth per second
+    design: 1,                         // GI storage: first 1.0 depth of runoff from built-up land
+    drainT: 40,                        // seconds for a full GI site to soak away
+    k: 0.5,                            // linear reservoir constant, seconds
+    stormT: 3, peakAt: 0.35,           // storm length and timing of its peak (share of length)
+    capFrac: 0.55,                     // drain capacity as a share of the 1.6-depth, no-GI peak
+    drops: 1500                        // animated raindrops per storm
+  };
+  const STORMS = [0.6, 1.6, 4];
   const DX = [1, -1, 0, 0, 1, 1, -1, -1], DY = [0, 0, 1, -1, 1, -1, 1, -1];
   const DD = [1, 1, 1, 1, Math.SQRT2, Math.SQRT2, Math.SQRT2, Math.SQRT2];
-  const MS = [null, [3,2], [2,1], [3,1], [0,1], [3,0,2,1], [0,2], [3,0], [3,0], [0,2], [0,1,3,2], [0,1], [3,1], [2,1], [3,2], null];
-
-  const mapEl = $('#ws-map'), cv = $('#ws-canvas'), ctx = cv.getContext('2d');
-  const hc = $('#ws-hydro'), hctx = hc.getContext('2d');
-  const runBtn = $('#ws-run'), giBtn = $('#ws-gi'), newBtn = $('#ws-new'), resultEl = $('#ws-result');
-  const layer = document.createElement('canvas'), lctx = layer.getContext('2d');
-
-  let seed = 20270815;
-  let z, recv, acc, isChan, stepLen, giCell, giSites, outlet, T, zmin, zmax;
-  let runs = null, gi = false;
-  let W = 0, H = 0, dpr = 1, cs = 1, C = {};
-  let free = [], storm = null, fx = [], pointer = null;
-  let raf = 0, last = 0, accT = 0, visible = true;
+  const now = () => (typeof performance !== 'undefined' ? performance.now() : Date.now());
 
   function mulberry32(a) {
     return function () {
@@ -1036,9 +1147,9 @@ const WS = (() => {
       return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v;
     };
   }
-  function fbm(noise, x, y) {
+  function fbm(noise, x, y, oct) {
     let s = 0, amp = 0.5, f = 1;
-    for (let o = 0; o < 5; o++) { s += amp * noise(x * f + o * 17.3, y * f + o * 9.1); f *= 2; amp *= 0.5; }
+    for (let o = 0; o < oct; o++) { s += amp * noise(x * f + o * 17.3, y * f + o * 9.1); f *= 2; amp *= 0.5; }
     return s;
   }
   function makeHeap(cap) {
@@ -1064,23 +1175,32 @@ const WS = (() => {
       }
     };
   }
+  const sstep = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
 
-  function generate() {
-    const rng = mulberry32(seed);
-    const noise = makeNoise(rng);
-    const ox = Math.floor(COLS * (0.55 + rng() * 0.25)), oy = ROWS - 1;
-    outlet = oy * COLS + ox;
-    const off = rng() * 50;
-    z = new Float32Array(N); zmin = Infinity; zmax = -Infinity;
+  /* design storm: triangular hyetograph, normalized to the storm depth */
+  function hyetograph(depth) {
+    const n = Math.round(P.stormT / DT), r = new Float64Array(n); let s = 0;
+    for (let k = 0; k < n; k++) { const t = (k + 0.5) / n; r[k] = t < P.peakAt ? t / P.peakAt : (1 - t) / (1 - P.peakAt); s += r[k]; }
+    const f = depth / (s * DT);
+    for (let k = 0; k < n; k++) r[k] *= f;
+    return r;
+  }
+
+  function build(seed) {
+    const t0 = now();
+    const rng = mulberry32(seed), noise = makeNoise(rng), noise2 = makeNoise(rng);
+    const ox = Math.floor(COLS * (0.55 + rng() * 0.25)), oy = ROWS - 1, outlet = oy * COLS + ox;
+    const off = rng() * 50, off2 = rng() * 50;
+    const z = new Float32Array(N); let zmin = Infinity, zmax = -Infinity;
     for (let y = 0; y < ROWS; y++) for (let x = 0; x < COLS; x++) {
       const dx = (x - ox) / COLS, dy = (y - oy) / COLS;
-      const v = Math.sqrt(dx * dx + dy * dy * 1.4) * 1.15 + fbm(noise, x / COLS * 3.2 + off, y / COLS * 3.2 + off) * 0.6;
+      const v = Math.sqrt(dx * dx + dy * dy * 1.4) * P.relief + fbm(noise, x / COLS * 3.2 + off, y / COLS * 3.2 + off, 5) * P.roughness;
       const i = y * COLS + x; z[i] = v;
       if (v < zmin) zmin = v; if (v > zmax) zmax = v;
     }
-    // priority-flood from the single outfall: fills pits, guarantees every cell drains there
-    const fill = new Float32Array(N), seen = new Uint8Array(N), order = new Int32Array(N);
-    const heap = makeHeap(N); let k = 0;
+    // priority-flood from the single outfall: fills pits so every cell drains there
+    const fill = new Float32Array(N), seen = new Uint8Array(N), order = new Int32Array(N), heap = makeHeap(N);
+    let k = 0;
     fill[outlet] = z[outlet]; seen[outlet] = 1; heap.push(fill[outlet], outlet);
     while (heap.size()) {
       const c = heap.pop(); order[k++] = c;
@@ -1093,7 +1213,7 @@ const WS = (() => {
       }
     }
     // D8: steepest descent on the filled surface
-    recv = new Int32Array(N).fill(-1); stepLen = new Float32Array(N).fill(1);
+    const recv = new Int32Array(N).fill(-1), stepLen = new Float32Array(N).fill(1);
     for (let c = 0; c < N; c++) {
       if (c === outlet) continue;
       const cx = c % COLS, cy = (c - cx) / COLS; let best = -1, bs = 0, bl = 1;
@@ -1106,208 +1226,458 @@ const WS = (() => {
       recv[c] = best; stepLen[c] = bl;
     }
     // flow accumulation, highest cells first
-    acc = new Float32Array(N).fill(1);
-    for (let i = k - 1; i > 0; i--) { const c = order[i], r = recv[c]; if (r >= 0) acc[r] += acc[c]; }
-    T = Math.round(N / 200);
-    isChan = new Uint8Array(N);
-    for (let c = 0; c < N; c++) isChan[c] = acc[c] >= T ? 1 : 0;
-    // GI sites: tributary cells, none nested upstream of another
+    const acc = new Float32Array(N).fill(1);
+    for (let i = N - 1; i > 0; i--) { const c = order[i]; acc[recv[c]] += acc[c]; }
+    const T = Math.round(N / 200), isChan = new Uint8Array(N), chanUp = new Uint8Array(N);
+    for (let c = 0; c < N; c++) if (acc[c] >= T) isChan[c] = 1;
+    for (let c = 0; c < N; c++) if (isChan[c] && recv[c] >= 0) chanUp[recv[c]] = 1;
+    // land cover: built-up land favors lowlands, patterned by a second noise field
+    const zr = (zmax - zmin) || 1, u = new Float32Array(N);
+    for (let c = 0; c < N; c++) {
+      const x = c % COLS, y = (c - x) / COLS;
+      u[c] = 0.6 * fbm(noise2, x / COLS * 2.4 + off2, y / COLS * 2.4 + off2, 3) + 0.4 * (1 - (z[c] - zmin) / zr);
+    }
+    const us = Float32Array.from(u).sort(), u0 = us[Math.floor(N * 0.45)], u1 = us[Math.floor(N * 0.78)];
+    const imp = new Float32Array(N); let sumImp = 0;
+    for (let c = 0; c < N; c++) { imp[c] = 0.05 + 0.85 * sstep(u0, u1, u[c]); sumImp += imp[c]; }
+    // travel time to the outfall; paved overland flow is faster than flow over open land
+    const speed = new Float32Array(N), tau = new Float32Array(N), ts = new Int32Array(N);
+    for (let c = 0; c < N; c++) speed[c] = isChan[c] ? P.ch : P.ovPerv + (P.ovImp - P.ovPerv) * imp[c];
+    for (let i = 1; i < N; i++) { const c = order[i]; tau[c] = tau[recv[c]] + stepLen[c] / speed[c]; }
+    let maxTs = 0;
+    for (let c = 0; c < N; c++) { ts[c] = Math.round(tau[c] / DT); if (ts[c] > maxTs) maxTs = ts[c]; }
+    // built-up area draining through each cell
+    const impUp = Float32Array.from(imp);
+    for (let i = N - 1; i > 0; i--) { const c = order[i]; impUp[recv[c]] += impUp[c]; }
+    // GI sites: tributary nodes that treat the most built-up land, none nested upstream of another
     const cand = [];
     for (let c = 0; c < N; c++) {
-      if (acc[c] < T * 2 || acc[c] > T * 16) continue;
-      const cx = c % COLS, cy = (c - cx) / COLS;
-      if (cx > 2 && cy > 2 && cx < COLS - 3 && cy < ROWS - 3) cand.push(c);
+      if (acc[c] < 2 * T || acc[c] > 12 * T) continue;
+      const x = c % COLS, y = (c - x) / COLS;
+      if (x > 2 && y > 2 && x < COLS - 3 && y < ROWS - 3) cand.push(c);
     }
-    cand.sort((a, b) => acc[b] - acc[a]);
-    const downHas = (from, target) => { let c = recv[from]; while (c >= 0) { if (c === target) return true; c = recv[c]; } return false; };
-    giSites = []; giCell = new Uint8Array(N);
+    cand.sort((a, b) => impUp[b] - impUp[a]);
+    const downHas = (from, target) => { for (let c = recv[from]; c >= 0; c = recv[c]) if (c === target) return true; return false; };
+    const siteCells = [];
     for (const c of cand) {
-      if (giSites.length >= 12) break;
-      const cx = c % COLS, cy = (c - cx) / COLS; let ok = true;
-      for (const s of giSites) {
+      if (siteCells.length >= 10) break;
+      const x = c % COLS, y = (c - x) / COLS; let ok = true;
+      for (const s of siteCells) {
         const sx = s % COLS, sy = (s - sx) / COLS;
-        if ((sx - cx) ** 2 + (sy - cy) ** 2 < 36 || downHas(c, s) || downHas(s, c)) { ok = false; break; }
+        if ((sx - x) ** 2 + (sy - y) ** 2 < 36 || downHas(c, s) || downHas(s, c)) { ok = false; break; }
       }
-      if (ok) { giSites.push(c); giCell[c] = 1; }
+      if (ok) siteCells.push(c);
     }
-    runs = { off: simulate(false), on: simulate(true) };
-    updateResult();
+    const siteIdx = new Int16Array(N).fill(-1);
+    siteCells.forEach((c, i) => { siteIdx[c] = i; });
+    const siteOf = new Int16Array(N).fill(-1);
+    for (let i = 1; i < N; i++) { const c = order[i]; siteOf[c] = siteIdx[c] >= 0 ? siteIdx[c] : siteOf[recv[c]]; }
+    // travel-time histograms, weighted by built-up and open share
+    const hist = () => ({ imp: new Float64Array(maxTs + 1), perv: new Float64Array(maxTs + 1) });
+    const all = hist(), rest = hist(), per = siteCells.map(hist);
+    for (let c = 0; c < N; c++) {
+      all.imp[ts[c]] += imp[c]; all.perv[ts[c]] += 1 - imp[c];
+      const g = siteOf[c];
+      if (g < 0) { rest.imp[ts[c]] += imp[c]; rest.perv[ts[c]] += 1 - imp[c]; }
+      else { const s = ts[c] - ts[siteCells[g]]; per[g].imp[s] += imp[c]; per[g].perv[s] += 1 - imp[c]; }
+    }
+    const sites = siteCells.map(c => ({ cell: c, area: acc[c], imp: impUp[c], cap: P.design * impUp[c], ts: ts[c], tau: tau[c] }));
+    const m = {
+      seed, z, zmin, zmax, fill, recv, stepLen, acc, T, isChan, chanUp, imp, speed, tau, ts, maxTs, order, outlet,
+      sites, siteIdx, siteOf, hist: { all, rest, per }, sumImp, meanImp: sumImp / N,
+      treatedArea: sites.reduce((s, g) => s + g.area, 0) / N,
+      treatedImp: sites.reduce((s, g) => s + g.imp, 0) / sumImp
+    };
+    m.runs = STORMS.map(d => ({ depth: d, off: route(m, d, false), on: route(m, d, true) }));
+    m.cap = P.capFrac * m.runs[1].off.peak;
+    for (const r of m.runs) { r.off.flood = flood(r.off, m.cap); r.on.flood = flood(r.on, m.cap); r.sum = summarize(m, r); }
+    m.buildMs = now() - t0;
+    return m;
   }
 
-  function advance(list, useGI, rnd, onOut, onCap) {
-    for (let i = list.length - 1; i >= 0; i--) {
-      const q = list[i];
-      if (q.h > 0) { q.h -= STEP; continue; }
-      q.p += (isChan[q.c] ? CH : OV) * STEP / stepLen[q.c];
-      let gone = false;
-      while (q.p >= 1) {
-        q.p -= 1; q.c = recv[q.c];
-        if (q.c === outlet) { if (onOut) onOut(q); gone = true; break; }
-        if (useGI && giCell[q.c] && !q.g) {
-          q.g = 1;
-          if (rnd() < CAPTURE) { if (onCap) onCap(q); gone = true; }
-          else { q.h = HOLD; q.p = 0; }
-          break;
+  function conv(H, x, out, shift) {
+    const n = x.length;
+    for (let s = 0; s < H.length; s++) {
+      const h = H[s]; if (h === 0) continue;
+      const o = s + shift;
+      for (let k = 0; k < n; k++) out[o + k] += h * x[k];
+    }
+  }
+
+  /* deterministic routing of one storm, with or without GI */
+  function route(m, depth, gi) {
+    const rain = hyetograph(depth), nR = rain.length, exc = new Float64Array(nR);
+    let lossDepth = 0, excDepth = 0;
+    for (let k = 0; k < nR; k++) { exc[k] = Math.max(0, rain[k] - P.phi); excDepth += exc[k] * DT; lossDepth += (rain[k] - exc[k]) * DT; }
+    const L = m.maxTs + nR + 1, Qin = new Float64Array(L);
+    const H = gi ? m.hist.rest : m.hist.all;
+    conv(H.imp, rain, Qin, 0); conv(H.perv, exc, Qin, 0);
+    const fullAt = [], gInf = [], gStore = [];
+    let lost = 0;
+    if (gi) m.sites.forEach((g, i) => {
+      const h = m.hist.per[i], I = new Float64Array(h.imp.length + nR);
+      conv(h.imp, rain, I, 0); conv(h.perv, exc, I, 0);
+      const drain = g.cap / P.drainT * DT; let S = 0, inf = 0, full = Infinity;
+      for (let n = 0; n < I.length; n++) {
+        S += I[n] * DT;
+        const d = Math.min(S, drain); S -= d; inf += d;
+        if (S > g.cap) {
+          if (full === Infinity) full = n * DT;
+          const o = n + g.ts;
+          if (o < L) Qin[o] += (S - g.cap) / DT; else lost += S - g.cap;
+          S = g.cap;
         }
       }
-      if (gone) { list[i] = list[list.length - 1]; list.pop(); }
-    }
+      fullAt.push(full); gInf.push(inf); gStore.push(S);
+    });
+    // linear reservoir (Clark): storage in channels and pipes attenuates the peak
+    const a = Math.exp(-DT / P.k), b = 1 - a, Q = [];
+    let q = 0, peak = 0, iPeak = 0, inVol = 0;
+    for (let n = 0; n < L; n++) { inVol += Qin[n] * DT; q = q * a + Qin[n] * b; Q.push(q); if (q > peak) { peak = q; iPeak = n; } }
+    while (q > peak * 1e-4 && Q.length < L + 6000) { q *= a; Q.push(q); }
+    let outVol = q * a / b * DT;                     // water still held in the reservoir
+    for (let n = 0; n < Q.length; n++) outVol += Q[n] * DT;
+    let len = Q.length;
+    while (len > nR && Q[len - 1] < peak * 0.004) len--;
+    const nOpen = N - m.sumImp;
+    return {
+      rain, Qin, Q: Float64Array.from(Q), len, peak, tPeak: iPeak * DT, inVol, outVol, lost,
+      rainVol: N * depth, lossVol: nOpen * lossDepth, runoffVol: m.sumImp * depth + nOpen * excDepth,
+      gi: gi ? { fullAt, inf: gInf, store: gStore } : null
+    };
   }
-  const spawnCell = c => ({ c: c === outlet ? c - 1 : c, p: 0, h: 0, g: 0 });
+  function flood(r, cap) {
+    let v = 0;
+    for (let n = 0; n < r.Q.length; n++) if (r.Q[n] > cap) v += (r.Q[n] - cap) * DT;
+    return v;
+  }
+  function summarize(m, r) {
+    const off = r.off, on = r.on;
+    let w = 0, wFull = 0, anyFull = false;
+    m.sites.forEach((g, i) => {
+      const f = on.gi.fullAt[i];
+      if (f < Infinity) anyFull = true;
+      w += g.imp;
+      if (f <= off.tPeak - g.tau - P.k) wFull += g.imp;
+    });
+    return {
+      peakCut: 1 - on.peak / off.peak,
+      volCut: 1 - on.outVol / off.outVol,
+      floodCut: off.flood > off.peak * 1e-4 ? 1 - on.flood / off.flood : null,
+      anyFull, fullShare: w ? wFull / w : 0,
+      lag: off.tPeak - P.peakAt * P.stormT,
+      runoffCoef: off.outVol / off.rainVol
+    };
+  }
 
-  function simulate(useGI) {
-    const rnd = mulberry32(seed * 7 + 13), list = [], bins = [];
-    let s = 0, out = 0, spawned = 0;
-    const onOut = () => { const b = (s / BIN) | 0; bins[b] = (bins[b] || 0) + 1; out++; };
-    while (s < STORM || list.length) {
-      if (s < STORM) for (let k = 0; k < RATE; k++) { list.push(spawnCell((rnd() * N) | 0)); spawned++; }
-      advance(list, useGI, rnd, onOut, null);
-      s++; if (s > 3600) break;
+  /* ---- particles: an animated sample of the same rules ---- */
+  function createPool(m, depth) {
+    const vp = depth * N / P.drops;
+    return {
+      m, vp, list: [], stormLeft: 0, out: 0, captured: 0, soaked: 0,
+      store: new Float64Array(m.sites.length),
+      caps: Float64Array.from(m.sites, g => g.cap / vp),
+      drain: Float64Array.from(m.sites, g => g.cap / vp / P.drainT)
+    };
+  }
+  function trySite(pool, q, fx) {
+    const i = pool.m.siteIdx[q.c];
+    if (i < 0 || q.g) return false;
+    q.g = 1;
+    if (pool.store[i] + 1 <= pool.caps[i]) { pool.store[i] += 1; pool.captured++; if (fx) fx(2, q.c, i); return true; }
+    if (fx) fx(3, q.c, i);
+    return false;
+  }
+  function addDrop(pool, c, pRun, gi, rnd, storm, fx) {
+    if (c === pool.m.outlet) c -= 1;
+    if (rnd() >= pRun) { pool.soaked++; if (fx) fx(1, c, -1); return; }
+    const q = { c, pc: c, p: 0, g: 0, s: storm ? 1 : 0 };
+    if (gi && trySite(pool, q, fx)) return;
+    pool.list.push(q);
+    if (storm) pool.stormLeft++;
+  }
+  function stepPool(pool, gi, fx, onOut) {
+    const m = pool.m, L = pool.list;
+    for (let i = L.length - 1; i >= 0; i--) {
+      const q = L[i];
+      q.p += m.speed[q.c] * DT / m.stepLen[q.c];
+      let gone = false;
+      while (q.p >= 1) {
+        q.p -= 1; q.pc = q.c; q.c = m.recv[q.c];
+        if (q.c === m.outlet) { pool.out++; if (onOut) onOut(q); gone = true; break; }
+        if (gi && trySite(pool, q, fx)) { gone = true; break; }
+      }
+      if (gone) { if (q.s) pool.stormLeft--; L[i] = L[L.length - 1]; L.pop(); }
+    }
+    for (let i = 0; i < pool.store.length; i++) pool.store[i] = Math.max(0, pool.store[i] - pool.drain[i] * DT);
+  }
+  function stormStep(pool, st, gi, rnd, fx, onRain) {
+    if (st.s < st.rain.length) {
+      const i = st.rain[st.s], pex = i > P.phi ? 1 - P.phi / i : 0, imp = pool.m.imp;
+      st.acc += i * N * DT / pool.vp;
+      while (st.acc >= 1) {
+        st.acc -= 1;
+        const c = (rnd() * N) | 0;
+        if (onRain) onRain(c);
+        addDrop(pool, c, imp[c] + (1 - imp[c]) * pex, gi, rnd, true, fx);
+      }
+    }
+    st.s++;
+  }
+  /* headless particle run, used to check the animation against the routed result */
+  function particleRun(m, idx, gi, rnd) {
+    const depth = STORMS[idx], pool = createPool(m, depth), st = { rain: hyetograph(depth), s: 0, acc: 0 };
+    const B = 6, bins = [];
+    const onOut = () => { const b = (st.s / B) | 0; bins[b] = (bins[b] || 0) + 1; };
+    while (st.s < st.rain.length || pool.list.length) {
+      stormStep(pool, st, gi, rnd);
+      stepPool(pool, gi, null, onOut);
+      if (st.s > 60 * 120) break;
     }
     for (let i = 0; i < bins.length; i++) bins[i] = bins[i] || 0;
-    return { bins, out, spawned, sm: smooth(bins) };
-  }
-  function smooth(b) {
-    const o = new Array(b.length + 2).fill(0);
-    for (let i = 0; i < b.length; i++) o[i + 1] = ((b[i - 1] || 0) + 2 * b[i] + (b[i + 1] || 0)) / 4;
-    return o;
-  }
-  function updateResult() {
-    const pOff = Math.max(...runs.off.sm), pOn = Math.max(...runs.on.sm);
-    const peakCut = Math.round((1 - pOn / pOff) * 100);
-    const volCut = Math.round((1 - runs.on.out / runs.off.out) * 100);
-    resultEl.innerHTML = `In this storm, green infrastructure lowers the peak outfall flow by <b>${peakCut}%</b> and total runoff by <b>${volCut}%</b>.`;
+    return { outVol: pool.out * pool.vp, capturedVol: pool.captured * pool.vp, soakedVol: pool.soaked * pool.vp, bins, B, vp: pool.vp };
   }
 
-  /* ---- drawing ---- */
+  return { COLS, ROWS, N, DT, P, STORMS, build, hyetograph, createPool, addDrop, stepPool, stormStep, particleRun, mulberry32 };
+})();
+
+/* ------------------------------------------------------------------
+   Watershed view: draws the model, animates rain, plots the result
+   ------------------------------------------------------------------ */
+const WS = (() => {
+  const M = WSModel, COLS = M.COLS, ROWS = M.ROWS, N = M.N, DT = M.DT;
+  const mapEl = $('#ws-map'), cv = $('#ws-canvas'), ctx = cv.getContext('2d');
+  const hc = $('#ws-hydro'), hctx = hc.getContext('2d');
+  const runBtn = $('#ws-run'), runLabel = runBtn.querySelector('span'), newBtn = $('#ws-new'), giBtn = $('#ws-gi');
+  const segBtns = $$('[data-storm]');
+  const stPeak = $('#st-peak'), stVol = $('#st-vol'), stFlood = $('#st-flood'), insightEl = $('#ws-insight'), treatedEl = $('#ws-treated');
+  const layer = document.createElement('canvas'), lctx = layer.getContext('2d');
+  const MS = [null, [3,2], [2,1], [3,1], [0,1], [3,0,2,1], [0,2], [3,0], [3,0], [0,2], [0,1,3,2], [0,1], [3,1], [2,1], [3,2], null];
+  const FXLIFE = [0, 0.5, 0.6, 0.6];
+  let seed = 20270815, m = null, si = 1, gi = true;
+  let pool = null, storm = null, fx = [], pointer = null;
+  let raf = 0, last = 0, accT = 0, visible = true, autoRan = false;
+  let W = 0, H = 0, dpr = 1, cs = 1, C = {};
+  const X = c => (c % COLS + 0.5) * cs, Y = c => (((c / COLS) | 0) + 0.5) * cs;
+  const pt = { x: 0, y: 0 };
+  const pct = v => Math.round(v * 100);
+
   function readColors() {
     C = { paper: tok('--paper'), sheet: tok('--sheet'), ink: tok('--ink'), ink2: tok('--ink-2'), ink3: tok('--ink-3'),
           rule: tok('--rule'), water: tok('--water'), green: tok('--green'), greenSoft: tok('--green-soft'),
-          contour: tok('--contour'), relief: tok('--relief') };
+          contour: tok('--contour'), urban: tok('--urban'), flood: tok('--flood'), relief: tok('--relief') };
   }
-  const cx_ = c => ((c % COLS) + 0.5) * cs;
-  const cy_ = c => (((c - c % COLS) / COLS) + 0.5) * cs;
+  function fxcb(kind, c) {
+    if (fx.length > 600) return;
+    if (kind === 1 && Math.random() > 0.45) return;
+    if (kind === 3 && Math.random() > 0.3) return;
+    fx.push({ k: kind, x: X(c), y: Y(c), t: 0 });
+  }
 
+  /* ---- model lifecycle ---- */
+  function rebuild() {
+    m = M.build(seed);
+    pool = M.createPool(m, M.STORMS[si]);
+    storm = null; fx = [];
+    setRunLabel('Run storm', false);
+    updateStats(); drawStatic(); draw(); drawHydro();
+  }
+  function setRunLabel(text, busy) { runLabel.textContent = text; runBtn.disabled = busy; }
+  function startStorm() {
+    const r = m.runs[si];
+    pool = M.createPool(m, M.STORMS[si]);
+    let peakI = 0; for (const v of r.off.rain) if (v > peakI) peakI = v;
+    storm = { st: { rain: r.off.rain, s: 0, acc: 0 }, end: Math.max(r.off.len, r.on.len), peakI };
+    setRunLabel('Raining…', true);
+    kick();
+  }
+  function endStorm() {
+    storm = null;
+    setRunLabel('Run again', false);
+    drawHydro();
+  }
+
+  /* ---- results text ---- */
+  function cut(el, v) {
+    const p = pct(v);
+    el.textContent = p >= 1 ? '−' + p + '%' : '0%';
+    el.className = p >= 1 ? 'good' : 'muted';
+  }
+  function insight(s) {
+    const pk = pct(s.peakCut);
+    let t;
+    if (!s.anyFull) t = `No green site filled up, so together they held all the runoff from the ${pct(m.treatedImp)}% of built-up land they treat.`;
+    else if (s.fullShare === 0) t = `The green sites filled only after the peak had passed, so they still cut it by ${pk}%.`;
+    else if (s.fullShare < 0.5) t = `Some green sites were full before the peak arrived, but most still had room, so the peak fell by ${pk}%.`;
+    else t = `Most green sites were full before the peak arrived, so the peak fell by only ${pk}%. Green infrastructure does the most in small, frequent storms.`;
+    if (s.floodCut !== null && s.floodCut > 0.995) t += ' Flow also stays under the drain capacity, so nothing floods.';
+    return t;
+  }
+  function updateStats() {
+    const s = m.runs[si].sum;
+    cut(stPeak, s.peakCut); cut(stVol, s.volCut);
+    if (s.floodCut === null) { stFlood.textContent = 'None'; stFlood.className = 'muted'; }
+    else cut(stFlood, s.floodCut);
+    insightEl.textContent = insight(s);
+    treatedEl.textContent = `Green sites treat runoff from ${pct(m.treatedArea)}% of this watershed, including ${pct(m.treatedImp)}% of its built-up land. Each stores the first inch of runoff from the built-up land it drains, and its square fills as it stores.`;
+  }
+
+  /* ---- static map layer ---- */
+  function contour(L, P) {
+    const z = m.z;
+    for (let y = 0; y < ROWS - 1; y++) for (let x = 0; x < COLS - 1; x++) {
+      const a = z[y * COLS + x], b = z[y * COLS + x + 1], c = z[(y + 1) * COLS + x + 1], d = z[(y + 1) * COLS + x];
+      const segs = MS[(a >= L ? 8 : 0) | (b >= L ? 4 : 0) | (c >= L ? 2 : 0) | (d >= L ? 1 : 0)];
+      if (!segs) continue;
+      const px = (x + 0.5) * cs, py = (y + 0.5) * cs;
+      for (let s = 0; s < segs.length; s += 2) for (let e = 0; e < 2; e++) {
+        const edge = segs[s + e]; let ex, ey;
+        if (edge === 0) { ex = px + cs * (L - a) / (b - a); ey = py; }
+        else if (edge === 1) { ex = px + cs; ey = py + cs * (L - b) / (c - b); }
+        else if (edge === 2) { ex = px + cs * (L - d) / (c - d); ey = py + cs; }
+        else { ex = px; ey = py + cs * (L - a) / (d - a); }
+        if (e === 0) P.moveTo(ex, ey); else P.lineTo(ex, ey);
+      }
+    }
+  }
   function drawStatic() {
-    if (!W) return;
+    if (!W || !m) return;
     layer.width = Math.round(W * dpr); layer.height = Math.round(H * dpr);
     const g = lctx; g.setTransform(dpr, 0, 0, dpr, 0, 0);
-    // hypsometric tint + hillshade, drawn at grid resolution and smoothed up
+    // relief: elevation tint, built-up land, treated drainage areas, hillshade
     const hs = document.createElement('canvas'); hs.width = COLS; hs.height = ROWS;
     const hg = hs.getContext('2d'), img = hg.createImageData(COLS, ROWS), d = img.data;
-    const lo = hexRgb(C.greenSoft), hi = hexRgb(C.paper), rl = hexRgb(C.relief), span = (zmax - zmin) || 1, SH = 25;
+    const lo = hexRgb(C.greenSoft), hi = hexRgb(C.paper), ur = hexRgb(C.urban), rl = hexRgb(C.relief), gr = hexRgb(C.green);
+    const z = m.z, span = (m.zmax - m.zmin) || 1, SH = 25;
     for (let y = 0; y < ROWS; y++) for (let x = 0; x < COLS; x++) {
-      const i = y * COLS + x;
+      const i = y * COLS + x, o = i * 4;
       const zx = (z[y * COLS + Math.min(COLS - 1, x + 1)] - z[y * COLS + Math.max(0, x - 1)]) * 0.5 * SH;
       const zy = (z[Math.min(ROWS - 1, y + 1) * COLS + x] - z[Math.max(0, y - 1) * COLS + x]) * 0.5 * SH;
       const dot = (zx * 0.539 + zy * 0.539 + 0.647) / Math.sqrt(zx * zx + zy * zy + 1);
-      const a = Math.max(0, Math.min(0.32, (0.647 - dot) * 0.9));
-      const t = Math.pow((z[i] - zmin) / span, 0.8), o = i * 4;
-      for (let k = 0; k < 3; k++) d[o + k] = (lo[k] + (hi[k] - lo[k]) * t) * (1 - a) + rl[k] * a;
+      const a = Math.max(0, Math.min(0.17, (0.647 - dot) * 0.55));
+      const t = Math.pow((z[i] - m.zmin) / span, 0.8), u = Math.min(1, (m.imp[i] - 0.05) / 0.85 * 1.15);
+      const tr = gi && m.siteOf[i] >= 0 ? 0.14 : 0;
+      for (let k = 0; k < 3; k++) {
+        let v = lo[k] + (hi[k] - lo[k]) * t;
+        v += (ur[k] - v) * u;
+        v += (gr[k] - v) * tr;
+        d[o + k] = v * (1 - a) + rl[k] * a;
+      }
       d[o + 3] = 255;
     }
     hg.putImageData(img, 0, 0);
     g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'high';
     g.drawImage(hs, 0, 0, W, H);
-    // contours (every 5th is an index contour)
-    const minor = new Path2D(), major = new Path2D(), stepZ = (zmax - zmin) / 24;
-    for (let k = 1; k < 24; k++) contour(zmin + k * stepZ, k % 5 === 0 ? major : minor);
+    // contours, every fifth one an index contour
+    const minor = new Path2D(), major = new Path2D(), stepZ = (m.zmax - m.zmin) / 24;
+    for (let k = 1; k < 24; k++) contour(m.zmin + k * stepZ, k % 5 === 0 ? major : minor);
     g.lineJoin = 'round';
-    g.strokeStyle = rgba(C.contour, 0.5); g.lineWidth = 0.75; g.stroke(minor);
-    g.strokeStyle = rgba(C.contour, 0.85); g.lineWidth = 1.3; g.stroke(major);
-    // drainage network, width by contributing area
+    g.strokeStyle = rgba(C.contour, 0.45); g.lineWidth = 0.75; g.stroke(minor);
+    g.strokeStyle = rgba(C.contour, 0.8); g.lineWidth = 1.3; g.stroke(major);
+    // streams: D8 paths smoothed through cell midpoints, width by drainage area
+    const paths = new Map();
+    for (let c = 0; c < N; c++) {
+      if (!m.isChan[c]) continue;
+      const r = m.recv[c]; if (r < 0) continue;
+      const w = Math.round((0.7 + Math.log2(m.acc[c] / m.T) * 0.5) * 4) / 4;
+      let P = paths.get(w); if (!P) paths.set(w, P = new Path2D());
+      const mx = (X(c) + X(r)) / 2, my = (Y(c) + Y(r)) / 2, rr = m.recv[r];
+      if (!m.chanUp[c]) { P.moveTo(X(c), Y(c)); P.lineTo(mx, my); }
+      P.moveTo(mx, my);
+      P.quadraticCurveTo(X(r), Y(r), rr >= 0 ? (X(r) + X(rr)) / 2 : X(r), rr >= 0 ? (Y(r) + Y(rr)) / 2 : Y(r));
+    }
     g.lineCap = 'round';
-    for (let pass = 0; pass < 2; pass++) {
-      for (let c = 0; c < N; c++) {
-        if (!isChan[c] || recv[c] < 0) continue;
-        const w = 0.7 + Math.log2(acc[c] / T) * 0.5;
-        g.lineWidth = pass ? w : w + 2.2;
-        g.strokeStyle = pass ? C.water : rgba(C.sheet, 0.55);
-        g.beginPath(); g.moveTo(cx_(c), cy_(c)); g.lineTo(cx_(recv[c]), cy_(recv[c])); g.stroke();
-      }
-    }
-    // GI sites
-    const sz = Math.max(6, cs * 1.7);
-    for (const s of giSites) {
-      const x = cx_(s), y = cy_(s);
-      if (gi) {
-        g.fillStyle = rgba(C.green, 0.16); g.beginPath(); g.arc(x, y, sz * 1.5, 0, 7); g.fill();
-        g.fillStyle = C.green; g.strokeStyle = C.sheet; g.lineWidth = 1.5;
-        g.beginPath(); g.rect(x - sz / 2, y - sz / 2, sz, sz); g.fill(); g.stroke();
-      } else {
-        g.setLineDash([2, 2]); g.strokeStyle = C.green; g.lineWidth = 1.2;
-        g.strokeRect(x - sz / 2, y - sz / 2, sz, sz); g.setLineDash([]);
-      }
-    }
+    for (const [w, P] of paths) { g.strokeStyle = rgba(C.sheet, 0.6); g.lineWidth = w + 2.2; g.stroke(P); }
+    for (const [w, P] of paths) { g.strokeStyle = C.water; g.lineWidth = w; g.stroke(P); }
     // outfall
-    const ox = cx_(outlet), oy = cy_(outlet);
+    const ox = X(m.outlet), oy = Y(m.outlet);
     g.fillStyle = C.water; g.strokeStyle = C.sheet; g.lineWidth = 2;
     g.beginPath(); g.arc(ox, oy - 1, 5, 0, 7); g.fill(); g.stroke();
     g.font = 'italic 500 14px Spectral, Georgia, serif'; g.textBaseline = 'alphabetic';
-    const right = ox < W - 70, lx = right ? ox + 10 : ox - 10;
+    // label: the candidate spot that covers the fewest streams and green sites, kept inside the map
+    const tw = g.measureText('Outfall').width;
+    let best = null;
+    for (const right of [true, false]) for (const dy of [8, 20, 32]) {
+      const x0 = right ? ox + 10 : ox - 10 - tw, y1 = oy - dy, y0 = y1 - 12;
+      if (x0 < 4 || x0 + tw > W - 4) continue;
+      let sc = dy / 30;
+      for (let yy = Math.max(0, Math.floor((y0 - 4) / cs)); yy <= Math.min(ROWS - 1, Math.floor((y1 + 3) / cs)); yy++)
+        for (let xx = Math.max(0, Math.floor((x0 - 3) / cs)); xx <= Math.min(COLS - 1, Math.floor((x0 + tw + 3) / cs)); xx++) {
+          const c = yy * COLS + xx;
+          if (m.isChan[c]) sc += 1;
+          if (m.siteIdx[c] >= 0) sc += 8;
+        }
+      if (!best || sc < best.sc) best = { sc, right, y: y1 };
+    }
+    const right = best ? best.right : ox < W / 2, lx = right ? ox + 10 : ox - 10, ly = best ? best.y : oy - 8;
     g.textAlign = right ? 'left' : 'right';
-    g.lineJoin = 'round'; g.lineWidth = 4; g.strokeStyle = rgba(C.sheet, 0.9); g.strokeText('Outfall', lx, oy - 5);
-    g.fillStyle = C.water; g.fillText('Outfall', lx, oy - 5);
+    g.lineJoin = 'round'; g.lineWidth = 4; g.strokeStyle = rgba(C.sheet, 0.92); g.strokeText('Outfall', lx, ly);
+    g.fillStyle = C.water; g.fillText('Outfall', lx, ly);
     // north arrow
-    g.fillStyle = C.ink2; g.strokeStyle = C.ink2; g.lineWidth = 1;
+    g.fillStyle = C.ink2;
     g.beginPath(); g.moveTo(16, 12); g.lineTo(20, 24); g.lineTo(16, 21); g.lineTo(12, 24); g.closePath(); g.fill();
     g.font = '500 10px "IBM Plex Mono", ui-monospace, monospace'; g.textAlign = 'center'; g.fillText('N', 16, 36);
   }
 
-  function contour(L, P) {
-    for (let y = 0; y < ROWS - 1; y++) for (let x = 0; x < COLS - 1; x++) {
-      const a = z[y * COLS + x], b = z[y * COLS + x + 1], c = z[(y + 1) * COLS + x + 1], d = z[(y + 1) * COLS + x];
-      const idx = (a >= L ? 8 : 0) | (b >= L ? 4 : 0) | (c >= L ? 2 : 0) | (d >= L ? 1 : 0);
-      const segs = MS[idx]; if (!segs) continue;
-      const px = (x + 0.5) * cs, py = (y + 0.5) * cs;
-      for (let s = 0; s < segs.length; s += 2) {
-        for (let e = 0; e < 2; e++) {
-          const edge = segs[s + e]; let ex, ey;
-          if (edge === 0) { ex = px + cs * (L - a) / (b - a); ey = py; }
-          else if (edge === 1) { ex = px + cs; ey = py + cs * (L - b) / (c - b); }
-          else if (edge === 2) { ex = px + cs * (L - d) / (c - d); ey = py + cs; }
-          else { ex = px; ey = py + cs * (L - a) / (d - a); }
-          if (e === 0) P.moveTo(ex, ey); else P.lineTo(ex, ey);
-        }
+  /* ---- animated layer ---- */
+  function ppos(q) {
+    const c = q.c, r = m.recv[c], cx = X(c), cy = Y(c);
+    if (r < 0) { pt.x = cx; pt.y = cy; return pt; }
+    const rx = X(r), ry = Y(r), mx = (cx + rx) / 2, my = (cy + ry) / 2;
+    let ax, ay, bx, by, ex, ey, t;
+    if (q.p < 0.5) { ax = (X(q.pc) + cx) / 2; ay = (Y(q.pc) + cy) / 2; bx = cx; by = cy; ex = mx; ey = my; t = q.p + 0.5; }
+    else {
+      const rr = m.recv[r];
+      ax = mx; ay = my; bx = rx; by = ry;
+      ex = rr >= 0 ? (rx + X(rr)) / 2 : rx; ey = rr >= 0 ? (ry + Y(rr)) / 2 : ry; t = q.p - 0.5;
+    }
+    const u = 1 - t;
+    pt.x = u * u * ax + 2 * u * t * bx + t * t * ex; pt.y = u * u * ay + 2 * u * t * by + t * t * ey;
+    return pt;
+  }
+  function drawSites() {
+    const sz = Math.max(7, cs * 1.8);
+    m.sites.forEach((s, i) => {
+      const x = X(s.cell) - sz / 2, y = Y(s.cell) - sz / 2;
+      if (!gi) {
+        ctx.setLineDash([2, 2]); ctx.strokeStyle = C.green; ctx.lineWidth = 1.2;
+        ctx.strokeRect(x, y, sz, sz); ctx.setLineDash([]);
+        return;
       }
-    }
+      const f = Math.min(1, pool.store[i] / pool.caps[i]);
+      ctx.fillStyle = C.sheet; ctx.fillRect(x, y, sz, sz);
+      if (f > 0.01) { ctx.fillStyle = C.green; ctx.fillRect(x, y + sz * (1 - f), sz, sz * f); }
+      ctx.strokeStyle = f >= 0.98 ? C.water : C.green; ctx.lineWidth = 1.6; ctx.strokeRect(x, y, sz, sz);
+    });
   }
-
-  function pos(q) {
-    const c = q.c, r = recv[c];
-    let x = c % COLS, y = (c - x) / COLS;
-    if (r >= 0 && q.p > 0) { const x1 = r % COLS, y1 = (r - x1) / COLS; x += (x1 - x) * q.p; y += (y1 - y) * q.p; }
-    return [(x + 0.5) * cs, (y + 0.5) * cs];
-  }
-  function drawDrops(list) {
-    const pOver = new Path2D(), pChan = new Path2D(), pHeld = new Path2D();
-    for (const q of list) {
-      const [x, y] = pos(q);
-      const P = q.h > 0 ? pHeld : isChan[q.c] ? pChan : pOver;
-      P.moveTo(x + 1.8, y); P.arc(x, y, 1.8, 0, 6.2832);
+  function drawDrops() {
+    if (!pool.list.length) return;
+    const over = new Path2D(), chan = new Path2D();
+    for (const q of pool.list) {
+      const p = ppos(q), P = m.isChan[q.c] ? chan : over;
+      P.moveTo(p.x + 1.8, p.y); P.arc(p.x, p.y, 1.8, 0, 6.2832);
     }
-    ctx.fillStyle = C.water; ctx.fill(pOver);
-    ctx.fillStyle = C.sheet; ctx.fill(pChan);
-    ctx.strokeStyle = C.water; ctx.lineWidth = 0.9; ctx.stroke(pChan);
-    ctx.fillStyle = C.green; ctx.fill(pHeld);
+    ctx.fillStyle = C.water; ctx.fill(over);
+    ctx.fillStyle = C.sheet; ctx.fill(chan);
+    ctx.strokeStyle = C.water; ctx.lineWidth = 0.9; ctx.stroke(chan);
   }
   function draw() {
-    if (!W) return;
+    if (!W || !m) return;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, W, H);
     ctx.drawImage(layer, 0, 0, W, H);
-    if (storm && storm.s < STORM && !reduceMQ.matches) {
+    if (storm && storm.st.s < storm.st.rain.length && !reduceMQ.matches) {
+      const n = Math.round(8 + 64 * storm.st.rain[storm.st.s] / storm.peakI);
       ctx.strokeStyle = rgba(C.water, 0.22); ctx.lineWidth = 1; ctx.beginPath();
-      for (let i = 0; i < 46; i++) { const x = Math.random() * (W + 20), y = Math.random() * H; ctx.moveTo(x, y); ctx.lineTo(x - 3, y + 11); }
+      for (let i = 0; i < n; i++) { const x = Math.random() * (W + 20), y = Math.random() * H; ctx.moveTo(x, y); ctx.lineTo(x - 3, y + 11); }
       ctx.stroke();
     }
-    drawDrops(free);
-    if (storm) drawDrops(storm.list);
+    drawSites();
+    drawDrops();
     for (const f of fx) {
-      const k = f.t / 0.6;
-      ctx.strokeStyle = rgba(f.k === 'c' ? C.green : C.water, (1 - k) * (f.k === 'c' ? 0.9 : 0.5));
-      ctx.lineWidth = f.k === 'c' ? 1.6 : 1;
-      ctx.beginPath(); ctx.arc(f.x, f.y, (f.k === 'c' ? 3 : 1) + k * (f.k === 'c' ? 12 : 7), 0, 7); ctx.stroke();
+      const k = f.t / FXLIFE[f.k], a = 1 - k;
+      if (f.k === 1) { ctx.strokeStyle = rgba(C.contour, 0.75 * a); ctx.lineWidth = 1; ctx.beginPath(); ctx.arc(f.x, f.y, 1 + 3 * k, 0, 7); ctx.stroke(); }
+      else { ctx.strokeStyle = rgba(f.k === 2 ? C.green : C.water, 0.85 * a); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(f.x, f.y, 3 + 10 * k, 0, 7); ctx.stroke(); }
     }
     if (pointer) {
       ctx.setLineDash([3, 3]); ctx.strokeStyle = rgba(C.water, 0.8); ctx.lineWidth = 1.2;
@@ -1315,95 +1685,92 @@ const WS = (() => {
     }
   }
 
+  /* ---- hydrograph with hanging hyetograph ---- */
   function drawHydro() {
-    const w = hc.clientWidth, h = hc.clientHeight; if (!w || !runs) return;
+    const w = hc.clientWidth, h = hc.clientHeight; if (!w || !m) return;
     const pw = Math.round(w * dpr), ph = Math.round(h * dpr);
     if (hc.width !== pw || hc.height !== ph) { hc.width = pw; hc.height = ph; }
     const g = hctx; g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, w, h);
-    const A = runs.off.sm, B = runs.on.sm;
-    const n = Math.max(A.length, B.length), peak = Math.max(...A, ...B) * 1.15 || 1;
-    const l = 3, r = 6, t = 6, b = 16;
-    const X = i => l + i / (n - 1) * (w - l - r), Y = v => h - b - v / peak * (h - t - b);
+    const r = m.runs[si], A = r.off.Q, B = r.on.Q, rain = r.off.rain;
+    const n = Math.max(r.off.len, r.on.len), cap = m.cap;
+    const top = 2, base = h - 15, span = base - top;
+    let iMax = 0; for (const v of rain) if (v > iMax) iMax = v;
+    const qMax = Math.max(r.off.peak, cap) * 1.04;
+    const Xt = i => 2 + i / (n - 1) * (w - 4), Yq = v => base - v / qMax * span * 0.7;
+    const now = storm ? storm.st.s : Infinity, lim = Math.min(n - 1, now);
     g.strokeStyle = C.rule; g.lineWidth = 1;
-    g.beginPath(); g.moveTo(l, Math.round(Y(0)) + 0.5); g.lineTo(w - r, Math.round(Y(0)) + 0.5); g.stroke();
-    g.fillStyle = C.ink3; g.font = '10px "IBM Plex Mono", ui-monospace, monospace'; g.textAlign = 'center'; g.textBaseline = 'alphabetic';
-    const perSec = 60 / BIN;
-    for (let s = 0; s * perSec + 1 < n; s += 2) {
-      const x = X(s * perSec + 1); if (x > w - 14) break;
-      g.fillRect(Math.round(x), Y(0), 1, 3); g.fillText(s + 's', x, h - 2);
-    }
-    const live = storm, upto = live ? live.s / BIN + 1 : Infinity;
-    const trace = (arr, lim) => {
-      const m = Math.min(arr.length - 1, Math.floor(lim));
-      g.beginPath(); g.moveTo(X(0), Y(arr[0]));
-      for (let i = 1; i <= m; i++) g.lineTo(X(i), Y(arr[i]));
-      return m;
+    g.beginPath(); g.moveTo(2, base + 0.5); g.lineTo(w - 2, base + 0.5); g.stroke();
+    // hyetograph as one stepped shape per part (rain so far, rain still to come), so bars have no seams
+    const hyeto = (from, to, alpha) => {
+      if (to <= from) return;
+      g.beginPath(); g.moveTo(Xt(from), top);
+      for (let k = from; k < to; k += 6) {
+        let v = 0, c = 0; for (let j = k; j < k + 6 && j < to; j++) { v += rain[j]; c++; }
+        const y = top + (v / c) / iMax * span * 0.26;
+        g.lineTo(Xt(k), y); g.lineTo(Xt(k + c), y);
+      }
+      g.lineTo(Xt(to), top); g.closePath();
+      g.fillStyle = rgba(C.water, alpha); g.fill();
     };
+    const cut = storm ? Math.min(rain.length, (Math.floor(now / 6) + 1) * 6) : rain.length;
+    hyeto(0, cut, 0.42); hyeto(cut, rain.length, 0.16);
+    const yc = Math.round(Yq(cap)) + 0.5;
+    g.setLineDash([5, 4]); g.strokeStyle = C.flood; g.lineWidth = 1.2;
+    g.beginPath(); g.moveTo(2, yc); g.lineTo(w - 2, yc); g.stroke(); g.setLineDash([]);
+    g.fillStyle = C.flood; g.font = '500 10px "IBM Plex Mono", ui-monospace, monospace'; g.textAlign = 'right'; g.textBaseline = 'bottom';
+    g.fillText('drain capacity', w - 4, yc - 2);
     const act = gi ? B : A, oth = gi ? A : B, actCol = gi ? C.green : C.water, othCol = gi ? C.water : C.green;
-    g.setLineDash([4, 3]); g.strokeStyle = rgba(othCol, 0.8); g.lineWidth = 1.5; trace(oth, Infinity); g.stroke(); g.setLineDash([]);
-    if (live) { g.strokeStyle = rgba(actCol, 0.25); g.lineWidth = 2; trace(act, Infinity); g.stroke(); }
-    const m = trace(act, upto);
-    g.lineTo(X(m), Y(0)); g.lineTo(X(0), Y(0)); g.closePath(); g.fillStyle = rgba(actCol, 0.14); g.fill();
-    trace(act, upto); g.strokeStyle = actCol; g.lineWidth = 2; g.lineJoin = 'round'; g.stroke();
-    if (live) {
-      const x = Math.round(X(Math.min(upto, n - 1))) + 0.5;
-      g.strokeStyle = C.ink3; g.lineWidth = 1; g.beginPath(); g.moveTo(x, t); g.lineTo(x, Y(0)); g.stroke();
+    const trace = (arr, upto) => { g.beginPath(); g.moveTo(Xt(0), Yq(arr[0])); for (let i = 1; i <= upto; i++) g.lineTo(Xt(i), Yq(arr[i] || 0)); };
+    g.setLineDash([4, 3]); g.strokeStyle = rgba(othCol, 0.85); g.lineWidth = 1.5; trace(oth, n - 1); g.stroke(); g.setLineDash([]);
+    if (storm) { g.strokeStyle = rgba(actCol, 0.25); g.lineWidth = 2; trace(act, n - 1); g.stroke(); }
+    trace(act, lim); g.lineTo(Xt(lim), base); g.lineTo(Xt(0), base); g.closePath();
+    g.fillStyle = rgba(actCol, 0.12); g.fill();
+    g.save(); g.beginPath(); g.rect(0, 0, w, yc); g.clip();
+    trace(act, lim); g.lineTo(Xt(lim), base); g.lineTo(Xt(0), base); g.closePath();
+    g.fillStyle = rgba(C.flood, 0.3); g.fill(); g.restore();
+    trace(act, lim); g.strokeStyle = actCol; g.lineWidth = 2; g.lineJoin = 'round'; g.stroke();
+    for (const [run, col] of [[r.off, C.water], [r.on, C.green]]) {
+      const i = Math.round(run.tPeak / DT);
+      if (i <= now) { g.fillStyle = col; g.beginPath(); g.arc(Xt(i), Yq(run.peak), 3, 0, 7); g.fill(); }
     }
-    for (const [arr, col] of [[A, C.water], [B, C.green]]) {
-      let pi = 0; for (let i = 1; i < arr.length; i++) if (arr[i] > arr[pi]) pi = i;
-      g.fillStyle = col; g.beginPath(); g.arc(X(pi), Y(arr[pi]), 3, 0, 7); g.fill();
+    if (storm) {
+      const x = Math.round(Xt(lim)) + 0.5;
+      g.strokeStyle = C.ink3; g.lineWidth = 1; g.beginPath(); g.moveTo(x, top); g.lineTo(x, base); g.stroke();
     }
+    g.fillStyle = C.ink3; g.textAlign = 'right'; g.textBaseline = 'alphabetic'; g.fillText('time →', w - 4, h - 2);
   }
 
-  /* ---- simulation loop ---- */
-  function startStorm() {
-    storm = { rnd: mulberry32(seed * 7 + 13), list: [], s: 0, gi };
-    runBtn.disabled = true; runBtn.querySelector('span').textContent = 'Raining…';
-    kick();
-  }
-  function endStorm() {
-    storm = null;
-    runBtn.disabled = false; runBtn.querySelector('span').textContent = 'Run storm again';
-    drawHydro();
-  }
-  function stormStep() {
-    const st = storm;
-    if (st.s < STORM) {
-      for (let k = 0; k < RATE; k++) {
-        const q = spawnCell((st.rnd() * N) | 0); st.list.push(q);
-        if (!reduceMQ.matches && Math.random() < 0.12) { const [x, y] = pos(q); fx.push({ x, y, t: 0, k: 's' }); }
-      }
-    }
-    advance(st.list, st.gi, st.rnd, null, q => fx.push({ x: cx_(q.c), y: cy_(q.c), t: 0, k: 'c' }));
-    st.s++;
-    if (st.s >= STORM && !st.list.length) endStorm();
-  }
+  /* ---- loop ---- */
   function spawnNear(px, py, rad, count) {
-    for (let k = 0; k < count && free.length < 1600; k++) {
+    for (let k = 0; k < count && pool.list.length < 1600; k++) {
       const ang = Math.random() * 6.2832, rr = Math.sqrt(Math.random()) * rad;
       const x = Math.min(COLS - 1, Math.max(0, Math.floor(px / cs + Math.cos(ang) * rr)));
       const y = Math.min(ROWS - 1, Math.max(0, Math.floor(py / cs + Math.sin(ang) * rr)));
-      const q = spawnCell(y * COLS + x); free.push(q);
-      if (Math.random() < 0.35) { const [sx, sy] = pos(q); fx.push({ x: sx, y: sy, t: 0, k: 's' }); }
+      const c = y * COLS + x;
+      M.addDrop(pool, c, m.imp[c] + (1 - m.imp[c]) * 0.08, gi, Math.random, false, fxcb);
     }
   }
   function tick() {
-    if (storm) stormStep();
-    if (pointer && !storm && !reduceMQ.matches) { if (Math.random() < 0.55) spawnNear(pointer.x, pointer.y, 2.4, 1); }
-    else if (!storm && !reduceMQ.matches && Math.random() < 0.16 && free.length < 1600) free.push(spawnCell((Math.random() * N) | 0));
-    advance(free, gi, Math.random, null, q => fx.push({ x: cx_(q.c), y: cy_(q.c), t: 0, k: 'c' }));
-    for (let i = fx.length - 1; i >= 0; i--) { fx[i].t += STEP; if (fx[i].t > 0.6) { fx[i] = fx[fx.length - 1]; fx.pop(); } }
+    if (storm) {
+      M.stormStep(pool, storm.st, gi, Math.random, fxcb);
+      if (storm.st.s >= storm.end && pool.stormLeft <= 0) endStorm();
+    } else if (!reduceMQ.matches) {
+      if (pointer) { if (Math.random() < 0.6) spawnNear(pointer.x, pointer.y, 2.4, 1); }
+      else if (Math.random() < 0.15 && pool.list.length < 300) { const c = (Math.random() * N) | 0; M.addDrop(pool, c, m.imp[c] + (1 - m.imp[c]) * 0.08, gi, Math.random, false, fxcb); }
+    }
+    M.stepPool(pool, gi, fxcb, null);
+    for (let i = fx.length - 1; i >= 0; i--) { fx[i].t += DT; if (fx[i].t > FXLIFE[fx[i].k]) { fx[i] = fx[fx.length - 1]; fx.pop(); } }
   }
   function frame(now) {
     raf = 0;
     let dt = (now - last) / 1000; last = now;
     if (dt > 0.1) dt = 0.1;
-    accT += dt; let n = 0;
-    while (accT >= STEP && n < 8) { tick(); accT -= STEP; n++; }
-    if (n === 8) accT = 0;
+    accT += dt; let k = 0;
+    while (accT >= DT && k < 8) { tick(); accT -= DT; k++; }
+    if (k === 8) accT = 0;
     draw();
     if (storm) drawHydro();
-    const busy = storm || free.length || fx.length || !reduceMQ.matches;
+    const busy = storm || pool.list.length || fx.length || !reduceMQ.matches;
     if (busy && visible) raf = requestAnimationFrame(frame);
   }
   function kick() { if (!raf && visible) { last = performance.now(); raf = requestAnimationFrame(frame); } }
@@ -1415,35 +1782,57 @@ const WS = (() => {
     cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
     drawStatic(); draw(); drawHydro();
   }
-  function relocal(e) { const r = cv.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
-  mapEl.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { pointer = relocal(e); kick(); } });
+  const local = e => { const r = cv.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
+  mapEl.addEventListener('pointermove', e => { if (e.pointerType === 'mouse' && !e.target.closest('.ws-over')) { pointer = local(e); kick(); } });
   mapEl.addEventListener('pointerleave', () => { pointer = null; });
-  mapEl.addEventListener('pointerdown', e => { const p = relocal(e); spawnNear(p.x, p.y, 4, 60); kick(); });
+  cv.addEventListener('pointerdown', e => { const p = local(e); spawnNear(p.x, p.y, 4, 70); kick(); });
   runBtn.addEventListener('click', startStorm);
+  newBtn.addEventListener('click', () => { seed = (Math.random() * 2147483647) | 0; rebuild(); kick(); });
   giBtn.addEventListener('click', () => {
     gi = !gi; giBtn.setAttribute('aria-pressed', String(gi));
     drawStatic(); draw(); drawHydro();
     if (storm) startStorm();
   });
-  newBtn.addEventListener('click', () => {
-    seed = (Math.random() * 2147483647) | 0;
-    storm = null; free = []; fx = [];
-    runBtn.disabled = false; runBtn.querySelector('span').textContent = 'Run storm';
-    generate(); drawStatic(); draw(); drawHydro(); kick();
+  function selectStorm(i, focus) {
+    si = i;
+    segBtns.forEach(b => { const on = +b.dataset.storm === i; b.setAttribute('aria-checked', String(on)); b.tabIndex = on ? 0 : -1; if (on && focus) b.focus(); });
+    if (storm) startStorm(); else pool = M.createPool(m, M.STORMS[si]);
+    updateStats(); draw(); drawHydro();
+  }
+  segBtns.forEach(b => {
+    b.tabIndex = b.getAttribute('aria-checked') === 'true' ? 0 : -1;
+    b.addEventListener('click', () => selectStorm(+b.dataset.storm, false));
+    b.addEventListener('keydown', e => {
+      const d = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0;
+      if (d) { e.preventDefault(); selectStorm((si + d + 3) % 3, true); }
+    });
   });
   themeListeners.push(() => { readColors(); drawStatic(); draw(); drawHydro(); });
 
   readColors();
-  generate();
+  rebuild();
   let rsz = 0;
   new ResizeObserver(() => { cancelAnimationFrame(rsz); rsz = requestAnimationFrame(resize); }).observe(mapEl);
   new ResizeObserver(() => drawHydro()).observe(hc);
-  new IntersectionObserver(es => { visible = es[0].isIntersecting && !document.hidden; if (visible) kick(); }).observe(mapEl);
+  new IntersectionObserver(es => {
+    visible = es[0].isIntersecting && !document.hidden;
+    if (visible) {
+      kick();
+      if (!autoRan && !reduceMQ.matches) { autoRan = true; setTimeout(() => { if (!storm) startStorm(); }, 900); }
+    }
+  }).observe(mapEl);
   document.addEventListener('visibilitychange', () => { if (document.hidden) visible = false; else { visible = true; kick(); } });
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { drawStatic(); draw(); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { drawStatic(); draw(); drawHydro(); });
   resize(); kick();
-  if (reduceMQ.matches) $('#ws-hint').textContent = 'Tap or click the map for a downpour';
-  return { run: startStorm };
+  if (reduceMQ.matches) $('#ws-hint').textContent = 'Click the map for a downpour';
+  const api = { run: startStorm };
+  if (/[?&]selftest\b/.test(location.search)) {
+    api.model = () => m; api.pool = () => pool; api.busy = () => !!storm;
+    api.tick = n => { for (let i = 0; i < n; i++) tick(); draw(); drawHydro(); };
+    api.setStorm = i => selectStorm(i, false);
+    window.__ws = api;
+  }
+  return api;
 })();
 
 /* ---------------- research lens ---------------- */
@@ -1574,7 +1963,7 @@ document.addEventListener('click', e => {
   const label = kind === 'email' ? 'Email address copied' : kind === 'bib' ? 'BibTeX copied' : 'APA citation copied';
   copyText(text).then(ok => {
     if (ok) { toast(label); return; }
-    if (kind === 'email') { selectNode($('#email-text')); toast('Press Ctrl+C to copy the selected address'); return; }
+    if (kind === 'email') { selectNode(b.querySelector('.em') || $('#email-text')); toast('Press Ctrl+C to copy the selected address'); return; }
     const pre = b.closest('.pub').querySelector('.fallback');
     pre.textContent = text; pre.hidden = false; selectNode(pre);
     toast('Press Ctrl+C to copy the selected citation');
@@ -1602,7 +1991,7 @@ function buildIndex() {
   $$('[data-index]').forEach(el => items.push({ type: el.dataset.type || 'Entry', title: el.dataset.index, text: el.textContent.replace(/\s+/g, ' ').trim(), el }));
   items.push(
     { type: 'Action', title: 'Copy my email address', text: 'email contact copy ' + CONFIG.email, run: () => copyText(CONFIG.email).then(ok => toast(ok ? 'Email address copied' : CONFIG.email)) },
-    { type: 'Action', title: 'Run a storm on the watershed', text: 'rain storm flood model hydrograph swmm demo watershed', run: () => { goTo($('#top'), 'start'); WS.run(); } },
+    { type: 'Action', title: 'Run a storm on the watershed model', text: 'rain storm flood model hydrograph swmm demo watershed green infrastructure', run: () => { goTo($('#top'), 'start'); WS.run(); } },
     { type: 'Action', title: 'Switch light or dark theme', text: 'theme dark light mode', run: () => themeBtn.click() },
     { type: 'Link', title: 'Google Scholar profile', text: 'scholar citations publications papers', href: CONFIG.scholar },
     { type: 'Link', title: 'LinkedIn profile', text: 'linkedin network', href: CONFIG.linkedin },
