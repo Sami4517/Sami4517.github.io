@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><!--wrap-->
 <title>Fahmida Yeasmin Sami</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Fahmida Yeasmin Sami, geographer and urban planner applying to PhD programs for Fall 2027. Open-source EPA SWMM models that test where green infrastructure reduces urban flooding, plus GIS and remote sensing.">
+<meta name="description" content="Fahmida Yeasmin Sami, geographer and urban planner applying to PhD programs for Fall 2027. Open-source EPA SWMM tools for green-infrastructure flood modeling, plus GIS and remote sensing.">
 <meta name="author" content="Fahmida Yeasmin Sami">
 <link rel="canonical" href="https://sami4517.github.io/">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Fahmida Yeasmin Sami">
 <meta property="og:title" content="Fahmida Yeasmin Sami · PhD applicant, Fall 2027">
-<meta property="og:description" content="Geographer and urban planner building open stormwater models that test where green infrastructure reduces urban flooding.">
+<meta property="og:description" content="Geographer and urban planner building open-source stormwater modeling tools and studying how the flood benefits of green infrastructure are estimated.">
 <meta property="og:url" content="https://sami4517.github.io/">
 <meta property="og:image" content="https://sami4517.github.io/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -233,7 +233,7 @@ button{font:inherit}
 .feature h3{font-size:var(--t-lg);font-weight:750;font-stretch:106%;line-height:1.15;letter-spacing:-.015em;margin-top:10px}
 .feature h3 em{font-family:var(--hydro);font-weight:500;font-stretch:100%;letter-spacing:0;color:var(--water)}
 .role{font:400 .8125rem/1.55 var(--mono);color:var(--ink-2);margin-top:12px}
-.feature-desc{max-width:60ch}
+.feature-desc{max-width:60ch;text-wrap:pretty}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .tag{font:500 .78rem/1 var(--display);padding:6px 9px;border-radius:6px;border:1px solid var(--rule);color:var(--ink-2)}
 .steps{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--water)}
@@ -254,8 +254,10 @@ button{font:inherit}
   .step{padding:4px 0 22px 24px}
   .step::after{top:4px;left:-7px}
 }
-.outputs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
-@media (max-width:860px){ .outputs{grid-template-columns:minmax(0,1fr)} }
+.outputs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+@media (max-width:1020px){ .outputs{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:560px){ .outputs{grid-template-columns:minmax(0,1fr)} }
+code.pkg{font-family:var(--mono);font-size:.9em;font-weight:500}
 .output{padding:14px 16px;border-radius:10px;background:var(--paper)}
 .output p{font-size:.9rem;margin-top:6px;line-height:1.5}
 
@@ -466,7 +468,7 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
       <span class="status"><i aria-hidden="true"></i>Applying to PhD programs · Fall 2027</span>
       <h1 class="name">Fahmida Yeasmin Sami</h1>
       <p class="tagline">Studying how cities <em>hold water</em>.</p>
-      <p class="lede">I’m a geographer and urban planner finishing an MA at the University of Texas at San Antonio. I build open-source tools that turn city GIS data into EPA SWMM stormwater models, and use them to test where green infrastructure reduces flooding. Before that, I mapped land use, air quality, and urban growth in Bangladesh with remote sensing.</p>
+      <p class="lede">I’m a geographer and urban planner finishing an MA at the University of Texas at San Antonio. I build open-source tools that turn city GIS data into EPA SWMM stormwater models, and study how green infrastructure’s flood benefits are estimated. Before that, I mapped land use, air quality, and urban growth in Bangladesh with remote sensing.</p>
       <p class="meta-line"><span>MA Geography &amp; Environmental Sustainability</span><span>GPA 4.00 / 4.00</span><span>San Antonio, TX</span></p>
       <div class="cta">
         <a class="btn primary" href="#research">
@@ -549,9 +551,9 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
   <div class="wrap">
     <div class="facts-grid">
       <div class="fact"><b>4.00</b><span>MA GPA at UTSA</span></div>
-      <div class="fact"><b>996</b><span>green-infrastructure scenarios run in EPA SWMM</span></div>
-      <div class="fact"><b>13,361</b><span>conduits across 4 San Antonio drainage models</span></div>
-      <div class="fact"><b>3</b><span>peer-reviewed journal articles, plus 3 manuscripts under review</span></div>
+      <div class="fact"><b>13,361</b><span>conduits in SWMM models of two San Antonio watersheds</span></div>
+      <div class="fact"><b>6,696</b><span>runs scored to test how EPA SWMM handles flooded junctions</span></div>
+      <div class="fact"><b>3</b><span>peer-reviewed journal articles, plus 3 first-author manuscripts in preparation</span></div>
     </div>
   </div>
 </div>
@@ -573,7 +575,7 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
       <button class="lens" type="button" data-lens="hydro" aria-pressed="false">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 8c2-2 4-2 6 0s4 2 6 0 4-2 6 0M3 13c2-2 4-2 6 0s4 2 6 0 4-2 6 0M3 18c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg>
         <h4>Urban flooding &amp; green infrastructure</h4>
-        <p>Stormwater models that test where green infrastructure reduces flooding.</p>
+        <p>Stormwater modeling tools, and how green infrastructure’s flood benefits are estimated.</p>
         <span class="count"></span>
       </button>
       <button class="lens" type="button" data-lens="rs" aria-pressed="false">
@@ -604,50 +606,51 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
           <p class="role">Research Assistant · Department of Geography and Environmental Sustainability, UTSA · PI: Dr. Neil Debbage</p>
         </div>
         <div>
-          <p class="feature-desc">Cities publish their stormwater infrastructure as GIS layers, but those layers rarely connect into a network a model can run. I wrote Python tooling that builds EPA SWMM models from public municipal data, diagnoses where the network breaks, and runs green-infrastructure scenarios at watershed scale.</p>
+          <p class="feature-desc">Cities publish their stormwater infrastructure as GIS layers, but those layers often don’t connect into a network a model can run. I wrote <code class="pkg">swmmgi</code>, an open-source Python tool that builds EPA SWMM green-infrastructure models from public municipal data and diagnoses where the network breaks. Two studies then test how green infrastructure’s flood benefits are estimated: by SWMM itself, and by published comparisons of where to place it.</p>
           <div class="tags"><span class="tag">EPA SWMM</span><span class="tag">Python</span><span class="tag">Municipal GIS data</span><span class="tag">Green infrastructure</span><span class="tag">Open source</span></div>
         </div>
       </div>
       <ol class="steps">
         <li class="step">
           <span class="step-n">01</span>
-          <h4>Ingest</h4>
+          <h4>Build</h4>
           <span class="num">596 mi²</span>
-          <p>of San Antonio watersheds, from public municipal GIS data.</p>
+          <p>across two San Antonio watersheds, Leon Creek and Lower Medina, modeled in SWMM with 13,361 conduits.</p>
         </li>
         <li class="step">
           <span class="step-n">02</span>
-          <h4>Build</h4>
-          <span class="num">13,361</span>
-          <p>conduits in 4 EPA SWMM drainage models.</p>
-        </li>
-        <li class="step">
-          <span class="step-n">03</span>
-          <h4>Diagnose</h4>
+          <h4>Connect</h4>
           <span class="num">99.4%</span>
-          <p>modeled network connectivity, up from 8.5%.</p>
-          <div class="meter" role="img" aria-label="Network connectivity rose from 8.5 percent to 99.4 percent">
+          <p>connected drainage area in the Lower Medina network, up from 8.5%.</p>
+          <div class="meter" role="img" aria-label="Connected drainage area in the Lower Medina network rose from 8.5 percent to 99.4 percent">
             <div class="meter-row"><span>Before</span><div class="bar"><i style="--v:8.5%"></i></div><b>8.5%</b></div>
             <div class="meter-row"><span>After</span><div class="bar"><i class="after" style="--v:99.4%"></i></div><b>99.4%</b></div>
           </div>
         </li>
         <li class="step">
+          <span class="step-n">03</span>
+          <h4>Test</h4>
+          <span class="num">6,696</span>
+          <p>SWMM runs scored, showing that SWMM’s default handling of flooded junctions understates green infrastructure’s peak-flow reduction in 27 of 30 flooding cases.</p>
+        </li>
+        <li class="step">
           <span class="step-n">04</span>
-          <h4>Simulate</h4>
-          <span class="num">996</span>
-          <p>green-infrastructure scenarios run.</p>
+          <h4>Compare</h4>
+          <span class="num">1,566</span>
+          <p>SWMM simulations showing that equal-cost comparisons of green-infrastructure siting confuse location with the number of sites treated.</p>
         </li>
         <li class="step">
           <span class="step-n">05</span>
-          <h4>Release</h4>
-          <span class="num">54</span>
-          <p>automated tests in the open-source package on Zenodo.</p>
+          <h4>Audit</h4>
+          <span class="num">38</span>
+          <p>published studies audited. Only one controlled for both location and the number of sites treated.</p>
         </li>
       </ol>
       <div class="outputs">
-        <div class="output"><span class="kicker">Software</span><p>Released as an open-source Python package on Zenodo. <a id="zenodo-link" href="#" target="_blank" rel="noopener" hidden>View on Zenodo</a></p></div>
-        <div class="output"><span class="kicker">Papers</span><p>Co-author on 3 manuscripts now under review.</p></div>
-        <div class="output"><span class="kicker">Thesis</span><p>Applying the framework to the Leon Creek watershed for my MA thesis.</p></div>
+        <div class="output"><span class="kicker">Software</span><p><code class="pkg">swmmgi</code>, an open-source Python tool released on Zenodo with an automated test suite. Its build was also tested on two more basins: Salado Creek and Minnesota’s Vermillion River. <a id="zenodo-link" href="#" target="_blank" rel="noopener" hidden>View on Zenodo</a></p></div>
+        <div class="output"><span class="kicker">Bug report</span><p>Found and reported a SWMM 5.2.4 defect to EPA.</p></div>
+        <div class="output"><span class="kicker">Papers</span><p>First author of 3 manuscripts prepared for <i>Environmental Modelling &amp; Software</i>, <i>Journal of Hydroinformatics</i> and <i>Water Resources Research</i>.</p></div>
+        <div class="output"><span class="kicker">Thesis</span><p>The three papers together form my MA thesis.</p></div>
       </div>
     </article>
 
@@ -656,7 +659,7 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
       <article class="card" data-themes="hydro" data-index="MA thesis: Green infrastructure for flood reduction in Leon Creek" data-type="Thesis">
         <p class="kicker">MA thesis · UTSA · 2027</p>
         <h4>Green Infrastructure for Flood Reduction in Leon Creek Watershed (San Antonio): A SWMM and GIS Assessment</h4>
-        <p class="card-foot">Evaluates how green infrastructure reduces urban flooding in Leon Creek, using the SWMM framework built in my research assistantship.</p>
+        <p class="card-foot">Built from my three first-author manuscripts: the <code class="pkg">swmmgi</code> tool, how SWMM handles flooded junctions, and how studies compare green-infrastructure sites.</p>
       </article>
       <article class="card" data-themes="rs landuse" data-index="Bachelor's thesis: Land use impact on carbon emissions and air quality in Dhaka" data-type="Thesis">
         <p class="kicker">Bachelor’s thesis · KUET · 2022</p>
@@ -726,10 +729,11 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
           <h3>Research Assistant</h3>
           <p class="org">Department of Geography and Environmental Sustainability, UTSA · PI: Dr. Neil Debbage</p>
           <ul>
-            <li>Developed open-source Python tooling to build and diagnose EPA SWMM green-infrastructure models from public municipal GIS data across 596 square miles of San Antonio watersheds.</li>
-            <li>Built 4 drainage models (13,361 conduits) and ran 996 scenarios, raising modeled network connectivity from 8.5% to 99.4%.</li>
-            <li>Released the tooling as an open-source package on Zenodo (54 automated tests); co-authored 3 manuscripts now under review.</li>
-            <li>Applying the framework to the Leon Creek watershed for my master’s thesis, evaluating how green infrastructure reduces urban flooding.</li>
+            <li>Developed <code class="pkg">swmmgi</code>, an open-source Python tool that builds and diagnoses EPA SWMM green-infrastructure models from public municipal GIS data, released on Zenodo with an automated test suite.</li>
+            <li>Built SWMM models of two San Antonio watersheds (596 sq mi, 13,361 conduits), raising one network’s connected drainage area from 8.5% to 99.4%. Ran the same build on two further basins, one in Minnesota.</li>
+            <li>Scored 6,696 SWMM runs showing that SWMM’s default handling of flooded junctions understates green infrastructure’s peak-flow reduction in 27 of 30 flooding cases. Found and reported a SWMM 5.2.4 defect to EPA.</li>
+            <li>Ran 1,566 SWMM simulations showing that equal-cost comparisons of green-infrastructure siting confuse location with the number of sites treated. Audited 38 published studies and found only one that controlled for both.</li>
+            <li>First author of three manuscripts prepared for <i>Environmental Modelling &amp; Software</i>, <i>Journal of Hydroinformatics</i> and <i>Water Resources Research</i>, which together form my master’s thesis.</li>
           </ul>
         </div>
       </article>
@@ -890,7 +894,7 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
         </div>
       </li>
     </ol>
-    <p class="review-note"><b>Under review:</b> 3 co-authored manuscripts from the SWMM green-infrastructure project at UTSA (2026).</p>
+    <p class="review-note"><b>In preparation:</b> 3 first-author manuscripts for <i>Environmental Modelling &amp; Software</i>, <i>Journal of Hydroinformatics</i> and <i>Water Resources Research</i>, which together form my MA thesis.</p>
   </div>
 </section>
 
@@ -1033,7 +1037,7 @@ const CONFIG = {
   scholar: 'https://scholar.google.com/citations?user=yqhm-mQAAAAJ',
   linkedin: 'https://www.linkedin.com/in/fahmida-yeasmin-sami-754623169',
   github: 'https://github.com/Sami4517',
-  zenodo: '' // paste the Zenodo DOI link of the SWMM package here, e.g. 'https://doi.org/10.5281/zenodo.XXXXXXX'
+  zenodo: '' // paste the Zenodo DOI link of the swmmgi package here, e.g. 'https://doi.org/10.5281/zenodo.XXXXXXX'
 };
 
 const root = document.documentElement;
