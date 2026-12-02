@@ -21,7 +21,7 @@
 <meta name="theme-color" content="#F0F4F2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0D1614" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23F0F4F2'/%3E%3Cpath d='M5 15.5C5 9 9.8 5 16 5c6.5 0 11 4.4 10.6 10.9C26.2 22.4 21.4 27 15.6 27 9.4 27 5 21.8 5 15.5Z' fill='none' stroke='%23A3814F' stroke-width='1.6'/%3E%3Cpath d='M10 15.3c0-3.8 2.7-6.2 6.1-6.2 3.8 0 6.3 2.6 6 6.2-.3 3.8-3 6.7-6.4 6.7-3.3 0-5.7-2.9-5.7-6.7Z' fill='none' stroke='%23A3814F' stroke-width='1.6'/%3E%3Cpath d='M16 15c1.6 2.6 4.4 4.3 5.8 7.2.8 1.6 1.9 2.9 3.6 3.7' fill='none' stroke='%231A5FA3' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='26' cy='26.3' r='2.8' fill='%231A5FA3'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Fahmida Yeasmin Sami","url":"https://sami4517.github.io/","email":"mailto:fahmida.sami@my.utsa.edu","jobTitle":"Research Assistant","affiliation":{"@type":"CollegeOrUniversity","name":"The University of Texas at San Antonio"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Khulna University of Engineering and Technology"}],"knowsAbout":["Remote sensing","GIS","Air quality","Urban heat","Urban hydrology","Stormwater modeling","EPA SWMM","Green infrastructure","Urban planning"],"sameAs":["https://scholar.google.com/citations?user=yqhm-mQAAAAJ","https://www.linkedin.com/in/fahmida-yeasmin-sami-754623169","https://github.com/Sami4517"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Fahmida Yeasmin Sami","url":"https://sami4517.github.io/","email":"mailto:fahmida.sami@my.utsa.edu","jobTitle":"Research Assistant","affiliation":{"@type":"CollegeOrUniversity","name":"The University of Texas at San Antonio"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Khulna University of Engineering and Technology"}],"knowsAbout":["Remote sensing","GIS","Air quality","Urban heat","Land surface temperature","Urban hydrology","Stormwater modeling","EPA SWMM","Green infrastructure","Urban planning"],"sameAs":["https://scholar.google.com/citations?user=yqhm-mQAAAAJ","https://www.linkedin.com/in/fahmida-yeasmin-sami-754623169","https://github.com/Sami4517"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&family=Spectral:ital,wght@0,400;0,500;1,400;1,500&display=swap">
@@ -69,6 +69,11 @@
   --scrim:rgb(0 0 0 / .6);
   color-scheme:dark;
 }
+
+/* Data-viz identity colors (validated: CVD and normal-vision separation, 3:1 vs --sheet, both modes) */
+:root{--viz-heat:#D9622B;--viz-air:#5B3CC4;--viz-hot:#C2185B;--viz-water:#1A5FA3}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){--viz-heat:#E57A45;--viz-air:#9180EA;--viz-hot:#F06292;--viz-water:#338CED} }
+:root[data-theme="dark"]{--viz-heat:#E57A45;--viz-air:#9180EA;--viz-hot:#F06292;--viz-water:#338CED}
 
 *,*::before,*::after{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -173,13 +178,14 @@ button{font:inherit}
 .l-rain i{width:8px;height:8px;border-radius:1px;background:color-mix(in srgb,var(--water) 45%,transparent)}
 .l-cap i{height:0;border-top:2px dashed var(--flood);border-radius:0}
 #ws-hydro{width:100%;height:132px;display:block;margin-top:6px}
-.ws-stats-cap{font:500 .66rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-top:12px}
+.ws-stats-cap{font:500 .66rem/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-top:12px}
 .ws-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
 .stat{padding:10px 12px;border-radius:10px;background:var(--paper);min-width:0}
 .stat span{display:block;font-size:.75rem;color:var(--ink-2);line-height:1.3}
 .stat b{display:block;font-size:1.35rem;font-weight:750;font-stretch:110%;font-variant-numeric:tabular-nums;line-height:1.15;margin-top:3px}
 .stat b.good{color:var(--green)}
 .stat b.muted{color:var(--ink-2)}
+@media (max-width:440px){ .stat{padding:9px 10px} .stat b{font-size:1.12rem} }
 .ws-insight{font-size:.9rem;line-height:1.5;margin-top:10px}
 .ws-treated{font-size:.78rem;color:var(--ink-3);margin-top:6px;line-height:1.5}
 .ws-about{margin-top:10px;border-top:1px dashed var(--rule);padding-top:8px}
@@ -190,6 +196,63 @@ button{font:inherit}
 .ws-about ul{margin:8px 0 4px;padding-left:1.1em;display:grid;gap:7px;font-size:.8125rem;color:var(--ink-2);line-height:1.55}
 .ws-about li::marker{color:var(--water)}
 .ws-about b{color:var(--ink);font-weight:600}
+
+/* ---- model tabs: Heat × air | Water ---- */
+.lab-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;margin-bottom:12px;border-radius:14px;background:var(--paper);border:1px solid var(--rule)}
+.lab-tab{display:flex;align-items:center;gap:10px;min-width:0;padding:9px 12px;border:0;border-radius:10px;background:transparent;color:var(--ink-2);text-align:left;cursor:pointer;transition:background .2s,color .2s,box-shadow .2s}
+.lab-tab:hover{color:var(--ink)}
+.lab-tab[aria-selected="true"]{background:var(--sheet);color:var(--ink);box-shadow:var(--shadow)}
+.lab-tab:focus-visible{outline:2px solid var(--water);outline-offset:2px}
+.lab-tab .sw{width:10px;height:10px;border-radius:50%;flex:none}
+.sw-hax{background:linear-gradient(135deg,var(--viz-heat) 0 50%,var(--viz-air) 50% 100%)}
+.sw-water{background:var(--viz-water)}
+.lab-tab b{display:block;font:650 .875rem/1.2 var(--display)}
+.lab-tab small{display:block;font:400 .66rem/1.3 var(--mono);letter-spacing:.04em;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* ---- heat × air scale explorer ---- */
+.hax-map{cursor:grab}
+.hax-map.dragging{cursor:grabbing}
+.hax-map:focus-visible{outline:2px solid var(--water);outline-offset:2px}
+.hax-wind{position:absolute;left:8px;top:8px;z-index:2;display:flex;align-items:center;gap:6px;padding:5px 10px 5px 7px;border-radius:999px;border:1px solid var(--rule);background:color-mix(in srgb,var(--sheet) 88%,transparent);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font:500 .62rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);pointer-events:none}
+.hax-wind svg{width:14px;height:14px;fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s ease}
+.hax-tag{position:absolute;left:8px;bottom:8px;z-index:2;padding:4px 8px;border-radius:6px;background:color-mix(in srgb,var(--sheet) 88%,transparent);font:500 .6rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);pointer-events:none}
+.hax-tip{position:absolute;left:0;top:0;z-index:3;min-width:148px;padding:8px 10px;border-radius:10px;border:1px solid var(--rule);background:var(--sheet);box-shadow:var(--shadow);font:400 .7rem/1.5 var(--mono);color:var(--ink-2);pointer-events:none}
+.hax-tip b{color:var(--ink);font-weight:600}
+.hax-tip .hot{display:inline-flex;align-items:center;gap:6px;color:var(--ink);font-weight:600}
+.hax-tip .hot i{width:9px;height:9px;border-radius:2px;background:var(--viz-hot);box-shadow:inset 0 0 0 1.2px var(--ink)}
+.hax-legend{display:flex;flex-wrap:wrap;align-items:center;gap:5px 14px;min-height:22px;margin-top:9px;padding-inline:2px;font:400 .7rem/1.4 var(--mono);color:var(--ink-2)}
+.hax-legend span{display:inline-flex;align-items:center;gap:7px}
+.hax-legend .ramp{width:112px;height:8px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--rule)}
+.lg-hot{width:11px;height:11px;border-radius:3px;background:var(--viz-hot);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.lg-sw{width:11px;height:11px;border-radius:3px}
+.lg-dash{width:18px;border-top:1.5px dashed var(--ink-2)}
+.lg-mon{width:11px;height:11px;border-radius:50%;border:1.6px solid var(--ink);background:var(--sheet)}
+.hax-row2{margin-top:8px;justify-content:flex-start}
+
+/* ---- micro-charts ---- */
+.tally{display:grid;grid-template-columns:repeat(10,9px);gap:4px;margin-top:12px}
+.tally i,.tally-key i{display:block;width:9px;height:9px;border-radius:50%;border:1.5px solid var(--ink-3);background:transparent}
+.tally i.on,.tally-key i.on{background:var(--viz-water);border-color:var(--viz-water)}
+.tally-key{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px;font:400 .68rem/1.3 var(--mono);color:var(--ink-2)}
+.tally-key span{display:inline-flex;align-items:center;gap:6px}
+.spark{position:relative;max-width:200px;margin-top:12px}
+.spark-svg{display:block;width:100%;height:auto;overflow:visible}
+.sp-bar{fill:var(--viz-water);transition:opacity .15s}
+.spark.hovering .sp-bar{opacity:.3}
+.spark.hovering .sp-bar.on{opacity:1}
+.sp-base{stroke:var(--ink-3);stroke-width:1;opacity:.55}
+.sp-lab,.sp-ax{font:500 9px var(--mono);fill:var(--ink-2)}
+.sp-lab{text-anchor:middle}
+.sp-hit{fill:transparent}
+.sp-tip{position:absolute;left:0;top:0;z-index:3;padding:4px 8px;border-radius:7px;background:var(--ink);color:var(--paper);font:500 .68rem/1.3 var(--mono);white-space:nowrap;pointer-events:none}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ---- scroll progress and cursor glow ---- */
+.progress{position:absolute;left:0;right:0;bottom:-1px;height:2px;overflow:hidden;pointer-events:none}
+.progress i{display:block;height:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--viz-water),var(--viz-air),var(--viz-heat))}
+.glow{position:relative;isolation:isolate}
+.glow::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;opacity:0;transition:opacity .35s;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--water) 10%,transparent),transparent 65%)}
+.glow:hover::after{opacity:1}
 
 /* ---------- facts ---------- */
 .facts{border-block:1px solid var(--rule)}
@@ -275,6 +338,7 @@ code.pkg{font-family:var(--mono);font-size:.9em;font-weight:500}
 .next{margin:56px 0 0;padding:clamp(22px,3vw,34px);border-radius:18px;background:var(--water-soft);display:grid;gap:12px}
 .next .kicker{color:var(--water)}
 .next p{font-family:var(--hydro);font-size:clamp(1.2rem,2.1vw,1.5rem);line-height:1.45;max-width:58ch}
+.sec-head + .next{margin:0 0 clamp(36px,5vw,52px)}
 
 /* entries (education, experience) */
 .entries{display:grid}
@@ -459,6 +523,7 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
       </button>
     </div>
   </div>
+  <div class="progress" aria-hidden="true"><i id="progress"></i></div>
 </header>
 
 <main>
@@ -469,7 +534,7 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
       <span class="status"><i aria-hidden="true"></i>Applying to PhD programs · Fall 2027</span>
       <h1 class="name">Fahmida Yeasmin Sami</h1>
       <p class="tagline">Mapping urban <em>heat, air, and water</em>.</p>
-      <p class="lede">I’m a geographer and urban planner finishing an MA at the University of Texas at San Antonio, where I build open-source tools that turn city GIS data into EPA SWMM stormwater models. Before that, I mapped land use, air quality, and urban growth in Bangladesh with remote sensing. For my PhD, I want to use GIS and satellite imagery to study how urban heat and air quality vary across neighborhoods.</p>
+      <p class="lede">I’m a geographer and urban planner finishing an MA at the University of Texas at San Antonio, where I build open-source tools that turn city GIS data into EPA SWMM stormwater models. Before that, I mapped land use, air quality, and urban growth in Bangladesh with remote sensing. For my PhD, I want to study where urban heat and air pollution coincide within cities, and at what spatial scale satellite and ground observations can detect that overlap.</p>
       <p class="meta-line"><span>MA Geography &amp; Environmental Sustainability</span><span>GPA 4.00 / 4.00</span><span>San Antonio, TX</span></p>
       <div class="cta">
         <a class="btn primary" href="#research">
@@ -486,7 +551,70 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
       </ul>
     </div>
 
-    <div class="ws" role="group" aria-labelledby="ws-title">
+    <div class="ws" role="group" aria-label="Interactive models">
+      <div class="lab-tabs" role="tablist" aria-label="Choose a model">
+        <button class="lab-tab" type="button" role="tab" id="tab-hax" aria-controls="panel-hax" aria-selected="true"><i class="sw sw-hax" aria-hidden="true"></i><span><b>Heat × air</b><small>scale explorer</small></span></button>
+        <button class="lab-tab" type="button" role="tab" id="tab-water" aria-controls="panel-water" aria-selected="false" tabindex="-1"><i class="sw sw-water" aria-hidden="true"></i><span><b>Water</b><small>watershed model</small></span></button>
+      </div>
+
+      <div class="lab-panel" id="panel-hax" role="tabpanel" aria-labelledby="tab-hax">
+      <div class="ws-head">
+        <span class="ws-title">Synthetic city · heat × air</span>
+        <span class="ws-hint" id="hax-hint">Drag to turn the wind · hover for values</span>
+      </div>
+      <div class="ws-map hax-map" id="hax-map" tabindex="0" aria-describedby="hx-insight">
+        <canvas id="hax-canvas" role="img" aria-label="Map of a synthetic city showing where surface heat and air pollution coincide. Use the left and right arrow keys to turn the wind."></canvas>
+        <div class="hax-wind" aria-hidden="true"><svg viewBox="0 0 24 24" id="hax-rose"><path d="M12 20V4M12 4l-5 6M12 4l5 6"/></svg>Wind</div>
+        <span class="hax-tag" aria-hidden="true">Synthetic · 24 × 15 km</span>
+        <div class="ws-over">
+          <button class="icon-btn" id="hax-wind" type="button" aria-label="Turn the wind 45 degrees" title="Turn the wind">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10a3 3 0 1 0-3-3"/><path d="M3 12h15a3 3 0 1 1-3 3"/><path d="M3 16h6"/></svg>
+          </button>
+          <button class="icon-btn" id="hax-new" type="button" aria-label="Generate a new city" title="New city">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 5v6h-6"/></svg>
+          </button>
+        </div>
+        <div class="hax-tip" id="hax-tip" hidden></div>
+      </div>
+      <div class="hax-legend" id="hax-legend" aria-hidden="true"></div>
+      <div class="ws-controls">
+        <div class="seg" id="hax-layer" role="radiogroup" aria-label="Map layer">
+          <span class="seg-label" aria-hidden="true">Layer</span>
+          <button type="button" role="radio" aria-checked="false" data-layer="heat">Heat</button>
+          <button type="button" role="radio" aria-checked="false" data-layer="air">Air</button>
+          <button type="button" role="radio" aria-checked="true" data-layer="overlap">Overlap</button>
+        </div>
+        <div class="seg" id="hax-scale" role="radiogroup" aria-label="Pixel size">
+          <span class="seg-label" aria-hidden="true">Pixel</span>
+          <button type="button" role="radio" aria-checked="true" data-scale="0">250 m</button>
+          <button type="button" role="radio" aria-checked="false" data-scale="1">1 km</button>
+          <button type="button" role="radio" aria-checked="false" data-scale="2">5 km</button>
+        </div>
+      </div>
+      <div class="ws-controls hax-row2">
+        <button class="switch" id="hax-mon" type="button" aria-pressed="true"><span class="track" aria-hidden="true"></span>Five monitors</button>
+      </div>
+      <p class="ws-stats-cap">Hotspot = top 25% for both heat and pollution</p>
+      <div class="ws-stats" aria-live="polite">
+        <div class="stat"><span>Flagged area</span><b id="hx-area">·</b></div>
+        <div class="stat"><span>True hotspots caught</span><b id="hx-recall">·</b></div>
+        <div class="stat"><span>False alarms</span><b id="hx-false">·</b></div>
+      </div>
+      <p class="ws-insight" id="hx-insight">Building the city…</p>
+      <details class="ws-about">
+        <summary>How this sketch works</summary>
+        <ul>
+          <li><b>City.</b> A random city on a 96 × 60 grid of 250 m cells, with a dense core, a second center, radial and ring roads, an industrial district, parks, and a river.</li>
+          <li><b>Heat.</b> Surface temperature rises with built-up cover and near the industrial district, and falls with tree canopy and near water.</li>
+          <li><b>Air.</b> Traffic, industry, and dense blocks emit pollution that drifts downwind in a widening plume. Drag the map, use the wind button, or press the arrow keys to turn the wind.</li>
+          <li><b>Overlap.</b> The map shades cells that are among the hottest quarter, the most polluted quarter, or both. Cells that are both are the hotspots. At coarser pixels, a dashed outline keeps the 250 m hotspots in view.</li>
+          <li><b>Pixel size.</b> Coarser pixels average the city into 1 km and 5 km blocks, roughly the scales of MODIS land surface temperature and Sentinel-5P nitrogen dioxide. The scores compare each pixel size with the 250 m answer.</li>
+          <li><b>Left out.</b> Real meteorology, chemistry, terrain, and change over time. This is a teaching sketch of my PhD question, not results from my research.</li>
+        </ul>
+      </details>
+      </div>
+
+      <div class="lab-panel" id="panel-water" role="tabpanel" aria-labelledby="tab-water" hidden>
       <div class="ws-head">
         <span class="ws-title" id="ws-title">Live watershed model</span>
         <span class="ws-hint" id="ws-hint">Hover to rain · click for a downpour</span>
@@ -544,6 +672,7 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
           <li><b>Left out.</b> Pipe hydraulics (backwater, surcharge), evaporation, groundwater, and real terrain. This is a teaching sketch, not results from my research.</li>
         </ul>
       </details>
+      </div>
     </div>
   </div>
 </section>
@@ -552,7 +681,7 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
   <div class="wrap">
     <div class="facts-grid">
       <div class="fact"><b>4.00</b><span>MA GPA at UTSA</span></div>
-      <div class="fact"><b>13,361</b><span>conduits in SWMM models of two San Antonio watersheds</span></div>
+      <div class="fact"><b>44%</b><span>of greater Dhaka built up by 2020, up from about 8% in 1990, mapped in my bachelor’s thesis</span></div>
       <div class="fact"><b>6,696</b><span>runs scored to test how EPA SWMM handles flooded junctions</span></div>
       <div class="fact"><b>3</b><span>peer-reviewed journal articles, plus 3 first-author manuscripts in preparation</span></div>
     </div>
@@ -564,8 +693,13 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">Research</p>
-      <h2 class="title">Flood models built from open city data</h2>
-      <p class="intro">My current work turns the GIS layers that cities already publish into stormwater models that can test green infrastructure across whole watersheds. Earlier, as a research associate and urban planner in Bangladesh, I used satellite remote sensing and GIS to study land use change, air quality, and the growth of cities like Dhaka and Khulna.</p>
+      <h2 class="title">Remote sensing and modeling of growing cities</h2>
+      <p class="intro">My PhD research will ask where urban heat and air pollution coincide within cities, and at what spatial scale satellite and ground observations can detect that overlap. It builds on satellite studies of land change and air quality in Bangladesh and on the open-source stormwater models I now build at UTSA.</p>
+    </div>
+
+    <div class="next">
+      <span class="kicker">PhD research interests · Fall 2027</span>
+      <p>Beginning in San Antonio, I want to find where high summer land surface temperatures coincide with elevated nitrogen dioxide or PM<sub>2.5</sub> levels, and whether those patterns persist across years. I would test satellite-derived ground-level estimates against state air monitors, treat the finest defensible scale of analysis as a result rather than an assumption, and then ask whether the approach transfers to Dhaka. A second interest is how urban growth changes when intermittent streams flow after storms.</p>
     </div>
 
     <div class="lens-head">
@@ -607,7 +741,7 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
           <p class="role">Research Assistant · Department of Geography and Environmental Sustainability, UTSA · PI: Dr. Neil Debbage</p>
         </div>
         <div>
-          <p class="feature-desc">Cities publish their stormwater infrastructure as GIS layers, but those layers often don’t connect into a network a model can run. I wrote <code class="pkg">swmmgi</code>, an open-source Python tool that builds EPA SWMM green-infrastructure models from public municipal data and diagnoses where the network breaks. Two studies then test how green infrastructure’s flood benefits are estimated: by SWMM itself, and by published comparisons of where to place it.</p>
+          <p class="feature-desc">Cities publish their stormwater infrastructure as GIS layers, but many mapped drains lack a downstream connection, so the layers do not form a network a model can run. I wrote <code class="pkg">swmmgi</code>, an open-source Python tool that builds EPA SWMM green-infrastructure models from public municipal data and diagnoses those gaps. Two studies then test how green infrastructure’s flood benefits are estimated: by SWMM itself, and by published comparisons of where to place it.</p>
           <div class="tags"><span class="tag">EPA SWMM</span><span class="tag">Python</span><span class="tag">Municipal GIS data</span><span class="tag">Green infrastructure</span><span class="tag">Open source</span></div>
         </div>
       </div>
@@ -622,7 +756,7 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
           <span class="step-n">02</span>
           <h4>Connect</h4>
           <span class="num">99.4%</span>
-          <p>connected drainage area in the Lower Medina network, up from 8.5%.</p>
+          <p>of the Lower Medina drainage area connected in the model after resolving missing downstream links, up from 8.5%.</p>
           <div class="meter" role="img" aria-label="Connected drainage area in the Lower Medina network rose from 8.5 percent to 99.4 percent">
             <div class="meter-row"><span>Before</span><div class="bar"><i style="--v:8.5%"></i></div><b>8.5%</b></div>
             <div class="meter-row"><span>After</span><div class="bar"><i class="after" style="--v:99.4%"></i></div><b>99.4%</b></div>
@@ -632,7 +766,9 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
           <span class="step-n">03</span>
           <h4>Test</h4>
           <span class="num">6,696</span>
-          <p>SWMM runs scored, showing that SWMM’s default handling of flooded junctions understates green infrastructure’s peak-flow reduction in 27 of 30 flooding cases.</p>
+          <p>SWMM runs scored, showing that SWMM’s default handling of flooded junctions understates the estimated peak-flow reduction from green infrastructure in 27 of 30 flooding cases.</p>
+          <div class="tally" role="img" aria-label="27 of 30 flooding cases understated the estimated benefit and 3 did not"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+          <p class="tally-key" aria-hidden="true"><span><i class="on"></i>understated 27</span><span><i></i>not 3</span></p>
         </li>
         <li class="step">
           <span class="step-n">04</span>
@@ -648,29 +784,81 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
         </li>
       </ol>
       <div class="outputs">
-        <div class="output"><span class="kicker">Software</span><p><code class="pkg">swmmgi</code>, an open-source Python tool released on Zenodo with an automated test suite. Its build was also tested on two more basins: Salado Creek and Minnesota’s Vermillion River. <a id="zenodo-link" href="#" target="_blank" rel="noopener" hidden>View on Zenodo</a></p></div>
+        <div class="output"><span class="kicker">Software</span><p><code class="pkg">swmmgi</code> v1.4.1, an open-source Python tool (MIT license) archived on Zenodo with an automated test suite. Its build was also tested on two more basins: Salado Creek and Minnesota’s Vermillion River. <a id="zenodo-link" href="#" target="_blank" rel="noopener" hidden>View on Zenodo</a></p></div>
         <div class="output"><span class="kicker">Bug report</span><p>Found and reported a SWMM 5.2.4 defect to EPA.</p></div>
         <div class="output"><span class="kicker">Papers</span><p>First author of 3 manuscripts prepared for <i>Environmental Modelling &amp; Software</i>, <i>Journal of Hydroinformatics</i> and <i>Water Resources Research</i>.</p></div>
         <div class="output"><span class="kicker">Thesis</span><p>The three papers together form my MA thesis.</p></div>
       </div>
     </article>
 
-    <div class="next">
-      <span class="kicker">PhD research interests · Fall 2027</span>
-      <p>I want to use GIS and satellite imagery to study how changes in urban land cover and climate affect heat, air quality, and water, and how those effects vary across neighborhoods, in cities from San Antonio to Dhaka.</p>
-    </div>
+    <article class="feature" data-themes="rs landuse" data-index="Satellite views of land change and air quality in greater Dhaka" data-type="Research">
+      <div class="feature-top">
+        <div>
+          <p class="kicker">Earlier research · 2020 to 2024 · Bangladesh</p>
+          <h3>Satellite views of <em>land change and air quality</em> in greater Dhaka</h3>
+          <p class="role">Bachelor’s thesis, KUET · Research Associate, SPARRSO</p>
+        </div>
+        <div>
+          <p class="feature-desc">For my bachelor’s thesis, I mapped three decades of land use change across 6,081 km² of greater Dhaka with Landsat imagery and related it to air quality at the region’s five continuous monitoring stations. At the Bangladesh Space Research and Remote Sensing Organization, my co-authors and I then related Landsat 8 thermal observations to PM<sub>2.5</sub>, PM<sub>10</sub>, and CO measured at the same five stations. Five stations could not show how air quality varied between neighborhoods, and that gap is where my PhD research begins.</p>
+          <div class="tags"><span class="tag">Landsat</span><span class="tag">Sentinel-5P</span><span class="tag">Land use change</span><span class="tag">Air quality</span><span class="tag">Dhaka</span></div>
+        </div>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-n">01</span>
+          <h4>Map</h4>
+          <span class="num">44%</span>
+          <p>of the study area was built up in 2020, up from about 8% in 1990.</p>
+          <div class="meter" role="img" aria-label="Built-up share of the study area rose from about 8 percent in 1990 to 44 percent in 2020">
+            <div class="meter-row"><span>1990</span><div class="bar"><i style="--v:8%"></i></div><b>8%</b></div>
+            <div class="meter-row"><span>2020</span><div class="bar"><i class="after" style="--v:44%"></i></div><b>44%</b></div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-n">02</span>
+          <h4>Project</h4>
+          <span class="num">58%</span>
+          <p>of the study area projected to be built up by 2100 in my land use simulation.</p>
+        </li>
+        <li class="step">
+          <span class="step-n">03</span>
+          <h4>Correlate</h4>
+          <span class="num">6 of 6</span>
+          <p>pollutants at the five stations were positively correlated with the share of built-up land around them, 2010 to 2020.</p>
+        </li>
+        <li class="step">
+          <span class="step-n">04</span>
+          <h4>Calibrate</h4>
+          <span class="num">0.32–0.89</span>
+          <p>range of yearly correlations between Landsat 8 thermal data and ground PM<sub>2.5</sub>, 2015 to 2022.</p>
+          <div class="spark" id="pm-spark" data-values="0.563,0.893,0.783,0.482,0.472,0.596,0.663,0.317" data-start="2015"></div>
+        </li>
+        <li class="step">
+          <span class="step-n">05</span>
+          <h4>Limit</h4>
+          <span class="num">5</span>
+          <p>monitoring stations across 6,081 km², too few to compare air quality between neighborhoods.</p>
+        </li>
+      </ol>
+      <div class="outputs">
+        <div class="output"><span class="kicker">Methods</span><p>Supervised Landsat classification (kappa 0.86 to 0.98), buffer-based correlation and principal component analysis of air quality data, and land use simulation to 2100.</p></div>
+        <div class="output"><span class="kicker">Thesis</span><p>Spatio-Temporal Evaluation of Land Use Impact on Carbon Emissions and Air Quality in Dhaka and Surroundings (KUET, 2022).</p></div>
+        <div class="output"><span class="kicker">Report</span><p>Co-author of the SPARRSO technical report on satellite air quality monitoring in major cities of Bangladesh (2024).</p></div>
+        <div class="output"><span class="kicker">Papers</span><p>Co-author of three journal articles on urban growth in Khulna and Jashore, and of a conference study on land cover change and surface temperature in Barisal and Mymensingh.</p></div>
+      </div>
+    </article>
 
     <h3 class="sub">Theses</h3>
     <div class="grid-2">
-      <article class="card" data-themes="hydro" data-index="MA thesis: Green infrastructure for flood reduction in Leon Creek" data-type="Thesis">
+      <article class="card" data-themes="hydro" data-index="MA thesis: An open, self-diagnosing watershed-scale modeling framework for green-infrastructure flood mitigation in San Antonio" data-type="Thesis">
         <p class="kicker">MA thesis · UTSA · 2027</p>
-        <h4>Green Infrastructure for Flood Reduction in Leon Creek Watershed (San Antonio): A SWMM and GIS Assessment</h4>
+        <h4>An Open, Self-Diagnosing Watershed-Scale Modeling Framework for Green-Infrastructure Flood Mitigation in San Antonio, Texas</h4>
         <p class="card-foot">Built from my three first-author manuscripts: the <code class="pkg">swmmgi</code> tool, how SWMM handles flooded junctions, and how studies compare green-infrastructure sites.</p>
       </article>
       <article class="card" data-themes="rs landuse" data-index="Bachelor's thesis: Land use impact on carbon emissions and air quality in Dhaka" data-type="Thesis">
         <p class="kicker">Bachelor’s thesis · KUET · 2022</p>
         <h4>Spatio-Temporal Evaluation of Land Use Impact on Carbon Emissions and Air Quality in Dhaka and Surroundings</h4>
-        <p class="card-foot">Links land use change in and around Dhaka to carbon emissions and air quality over time.</p>
+        <p class="card-foot">Mapped three decades of land use change across 6,081 km² of greater Dhaka with Landsat. Built-up land rose from about 8% to 44% of the area, and all six pollutants at five monitoring stations were positively correlated with nearby built-up share.</p>
       </article>
     </div>
 
@@ -697,7 +885,7 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
         <div class="what">
           <h3>Master of Arts, Geography and Environmental Sustainability</h3>
           <p class="org">The University of Texas at San Antonio · <span class="gpa">GPA 4.00 / 4.00</span></p>
-          <p class="detail"><b>Thesis:</b> Green Infrastructure for Flood Reduction in Leon Creek Watershed (San Antonio): A SWMM and GIS Assessment</p>
+          <p class="detail"><b>Thesis:</b> An Open, Self-Diagnosing Watershed-Scale Modeling Framework for Green-Infrastructure Flood Mitigation in San Antonio, Texas</p>
           <div class="chips" aria-label="Relevant coursework"><span>Climatology</span><span>Research Design and Spatial Analysis</span><span>GIS Cartography</span><span>Social Sustainability of Public Places</span><span>Seminar in Biogeography</span><span>Hydropolitics</span></div>
         </div>
       </article>
@@ -806,13 +994,14 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
     <div class="sec-head">
       <p class="eyebrow">Publications</p>
       <h2 class="title">Papers, reports, and conference work</h2>
-      <p class="intro">Three peer-reviewed journal articles, a government research report on satellite air quality monitoring, and three conference contributions on land use, urban growth, air quality, and environmental impact in Bangladesh. Copy any citation as APA or BibTeX.</p>
+      <p class="intro">Three peer-reviewed journal articles, a government research report on satellite air quality monitoring, an archived open-source software release, and three conference contributions on land use, urban growth, air quality, and environmental impact. Copy any citation as APA or BibTeX.</p>
     </div>
     <div class="pub-tools">
       <div class="pub-tabs" role="group" aria-label="Filter publications">
-        <button class="chip" type="button" data-kind="all" aria-pressed="true">All <span>7</span></button>
+        <button class="chip" type="button" data-kind="all" aria-pressed="true">All <span>8</span></button>
         <button class="chip" type="button" data-kind="journal" aria-pressed="false">Journal articles <span>3</span></button>
         <button class="chip" type="button" data-kind="report" aria-pressed="false">Reports <span>1</span></button>
+        <button class="chip" type="button" data-kind="software" aria-pressed="false">Software <span>1</span></button>
         <button class="chip" type="button" data-kind="conf" aria-pressed="false">Conference papers &amp; abstracts <span>3</span></button>
       </div>
       <a class="scholar-link" href="https://scholar.google.com/citations?user=yqhm-mQAAAAJ" target="_blank" rel="noopener">Google Scholar profile<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
@@ -869,6 +1058,20 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
           <div class="acts">
             <button class="act" type="button" data-copy="apa:sparrso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy APA</button>
             <button class="act" type="button" data-copy="bib:sparrso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy BibTeX</button>
+          </div>
+          <pre class="fallback" hidden></pre>
+        </div>
+      </li>
+      <li class="pub" data-kind="software" data-themes="hydro" data-index="swmmgi: open-source tool for watershed-scale SWMM green-infrastructure modelling (Zenodo)" data-type="Publication">
+        <div class="pub-year">2026</div>
+        <div>
+          <h3>swmmgi: A reproducible tool and diagnostic protocol for watershed-scale SWMM green-infrastructure modelling <span class="badge">Sole author</span></h3>
+          <p class="authors"><strong>Sami, F. Y.</strong></p>
+          <p class="venue">Software, version 1.4.1, archived on <em>Zenodo</em> under the MIT license</p>
+          <div class="acts">
+            <a class="act" href="https://doi.org/10.5281/zenodo.21923303" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>DOI</a>
+            <button class="act" type="button" data-copy="apa:swmmgi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy APA</button>
+            <button class="act" type="button" data-copy="bib:swmmgi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy BibTeX</button>
           </div>
           <pre class="fallback" hidden></pre>
         </div>
@@ -965,6 +1168,10 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
         <div class="tool-list"><span class="tool" data-index="Google Earth Engine" data-type="Skill">Google Earth Engine</span><span class="tool" data-index="ERDAS IMAGINE" data-type="Skill">ERDAS IMAGINE</span><span class="tool" data-index="TerrSet" data-type="Skill">TerrSet</span></div>
       </div>
       <div class="tool-group">
+        <h3>Satellite data</h3>
+        <div class="tool-list"><span class="tool" data-index="Landsat 5, 7, and 8" data-type="Skill">Landsat 5, 7, 8</span><span class="tool" data-index="Sentinel-5P" data-type="Skill">Sentinel-5P</span></div>
+      </div>
+      <div class="tool-group">
         <h3>Modeling &amp; statistics</h3>
         <div class="tool-list"><span class="tool" data-index="EPA SWMM" data-type="Skill">EPA SWMM</span><span class="tool" data-index="SPSS" data-type="Skill">SPSS</span><span class="tool" data-index="OriginLab" data-type="Skill">OriginLab</span></div>
       </div>
@@ -987,6 +1194,7 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
         </div>
       </div>
     </div>
+    <p class="aside-line" data-index="Esri Training: 24 web courses on ArcGIS Pro, geoprocessing, spatial analysis, and geodatabases" data-type="Skill">I have also completed 24 Esri Training web courses (2025 to 2026), covering ArcGIS Pro, geoprocessing, spatial analysis, geodatabases, and hot spot analysis.</p>
     <p class="aside-line" data-index="Interests: photography and traveling" data-type="Interests">Outside research I take photographs and travel. I was Vice President of the KUET Photography Society from 2021 to 2022.</p>
   </div>
 </section>
@@ -1018,7 +1226,7 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
 <footer>
   <div class="wrap">
     <span>© 2026 Fahmida Yeasmin Sami</span>
-    <span>Updated November 2026 · Press <span class="kbd" id="kbd-hint-2">Ctrl K</span> to search</span>
+    <span>Updated December 2026 · Press <span class="kbd" id="kbd-hint-2">Ctrl K</span> to search</span>
   </div>
 </footer>
 
@@ -1056,7 +1264,7 @@ const CONFIG = {
   scholar: 'https://scholar.google.com/citations?user=yqhm-mQAAAAJ',
   linkedin: 'https://www.linkedin.com/in/fahmida-yeasmin-sami-754623169',
   github: 'https://github.com/Sami4517',
-  zenodo: '' // paste the Zenodo DOI link of the swmmgi package here, e.g. 'https://doi.org/10.5281/zenodo.XXXXXXX'
+  zenodo: 'https://doi.org/10.5281/zenodo.21923303' // concept DOI of the swmmgi package (resolves to the latest version)
 };
 
 const root = document.documentElement;
@@ -1848,7 +2056,7 @@ const WS = (() => {
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { drawStatic(); draw(); drawHydro(); });
   resize(); kick();
   if (reduceMQ.matches) $('#ws-hint').textContent = 'Click the map for a downpour';
-  const api = { run: startStorm };
+  const api = { run: startStorm, resize };
   if (/[?&]selftest\b/.test(location.search)) {
     api.model = () => m; api.pool = () => pool; api.busy = () => !!storm;
     api.tick = n => { for (let i = 0; i < n; i++) tick(); draw(); drawHydro(); };
@@ -1856,6 +2064,490 @@ const WS = (() => {
     window.__ws = api;
   }
   return api;
+})();
+
+/* ---------------- model tabs: Heat × air | Water ---------------- */
+const TABS = (() => {
+  const tabs = $$('.lab-tab');
+  function select(btn, focus) {
+    if (!btn) return;
+    tabs.forEach(t => {
+      const on = t === btn;
+      t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1;
+      const p = document.getElementById(t.getAttribute('aria-controls')); if (p) p.hidden = !on;
+    });
+    // size the newly shown canvas now, so it never paints a blank frame
+    const model = btn.id === 'tab-water' ? WS : HAX;
+    if (model && model.resize) model.resize();
+    if (focus) btn.focus();
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => select(t, false));
+    t.addEventListener('keydown', e => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); select(tabs[(i + d + tabs.length) % tabs.length], true); }
+    });
+  });
+  return { show: name => select($('#tab-' + name), false) };
+})();
+
+/* ------------------------------------------------------------------
+   Heat × air scale explorer. A synthetic city on a 96 × 60 grid of
+   250 m cells. Surface heat follows built-up cover, canopy, and water;
+   pollution is emitted by roads, dense blocks, and industry and drifts
+   downwind in a widening plume. Hotspots are cells in the top quarter
+   of both. Coarser pixels block-average both fields, as a coarser
+   sensor would, and are scored against the 250 m answer.
+   ------------------------------------------------------------------ */
+const HAX = (() => {
+  const mapEl = $('#hax-map'); if (!mapEl) return null;
+  const cv = $('#hax-canvas'), ctx = cv.getContext('2d');
+  const tip = $('#hax-tip'), rose = $('#hax-rose'), legend = $('#hax-legend');
+  const layerBtns = $$('#hax-layer button'), scaleBtns = $$('#hax-scale button');
+  const monBtn = $('#hax-mon'), newBtn = $('#hax-new'), windBtn = $('#hax-wind');
+  const stArea = $('#hx-area'), stRecall = $('#hx-recall'), stFalse = $('#hx-false'), insightEl = $('#hx-insight');
+  const COLS = 96, ROWS = 60, N = COLS * ROWS, KM = 0.25;
+  const SCALES = [{ b: 1, label: '250 m' }, { b: 4, label: '1 km' }, { b: 20, label: '5 km' }];
+  const RAMPS = {
+    light: { heat: ['#F6EDE4', '#F1BE97', '#E0834F', '#BE4A24', '#7E2613'], air: ['#EFECF9', '#C7BBEE', '#9077DD', '#5B3CC4', '#33207C'] },
+    dark: { heat: ['#1A201E', '#4F2B1C', '#99461F', '#E07A45', '#FFC193'], air: ['#1A1C24', '#342A5E', '#5B45AE', '#9180EA', '#D3CBFF'] }
+  };
+  // overlap classes: neither, hottest 25% only, most polluted 25% only (both = --viz-hot)
+  const CLASSES = { light: ['#E9EDEB', '#EE9A68', '#A28DE4'], dark: ['#1F2A27', '#9A4D29', '#5F4FB0'] };
+  let seed = 11, layer = 'overlap', si = 0, mons = true, theta = -0.45;
+  let city = null, C = null, tH = 0, tC = 0, M0 = null, agg = null, tmin = 0, tmax = 1, cmax = 1;
+  let lut = null, col = null, mode = 'light';
+  const off = document.createElement('canvas'); off.width = COLS; off.height = ROWS;
+  const octx = off.getContext('2d'), img = octx.createImageData(COLS, ROWS);
+  let W = 0, H = 0, dpr = 1, cw = 0, ch = 0, visible = false, raf = 0, last = 0, dragging = false, hover = null, windRaf = 0;
+  let parts = [];
+
+  /* ---- small numeric helpers ---- */
+  const clamp = (v, a, b) => v < a ? a : v > b ? b : v;
+  function rng(s) { return () => { s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function noiseField(r, scale, oct) {
+    const out = new Float32Array(N); let amp = 1, tot = 0, sc = scale;
+    for (let o = 0; o < oct; o++) {
+      const gw = Math.ceil(COLS / sc) + 2, gh = Math.ceil(ROWS / sc) + 2, g = new Float32Array(gw * gh);
+      for (let i = 0; i < g.length; i++) g[i] = r();
+      for (let y = 0; y < ROWS; y++) for (let x = 0; x < COLS; x++) {
+        const fx = x / sc, fy = y / sc, x0 = fx | 0, y0 = fy | 0, tx = fx - x0, ty = fy - y0;
+        const sx = tx * tx * (3 - 2 * tx), sy = ty * ty * (3 - 2 * ty);
+        const a = g[y0 * gw + x0], b = g[y0 * gw + x0 + 1], c = g[(y0 + 1) * gw + x0], d = g[(y0 + 1) * gw + x0 + 1];
+        out[y * COLS + x] += amp * (a + (b - a) * sx + (c - a) * sy + (a - b - c + d) * sx * sy);
+      }
+      tot += amp; amp *= 0.5; sc /= 2;
+    }
+    for (let i = 0; i < N; i++) out[i] /= tot;
+    return out;
+  }
+  function segDist(px, py, ax, ay, bx, by) {
+    const dx = bx - ax, dy = by - ay, l = dx * dx + dy * dy;
+    const t = l ? clamp(((px - ax) * dx + (py - ay) * dy) / l, 0, 1) : 0;
+    return Math.hypot(ax + t * dx - px, ay + t * dy - py);
+  }
+  function blur(a) {
+    const t = new Float32Array(N);
+    for (let y = 0; y < ROWS; y++) for (let x = 0; x < COLS; x++) {
+      let s = 0, n = 0;
+      for (let j = -1; j <= 1; j++) for (let i = -1; i <= 1; i++) { const xx = x + i, yy = y + j; if (xx >= 0 && yy >= 0 && xx < COLS && yy < ROWS) { s += a[yy * COLS + xx]; n++; } }
+      t[y * COLS + x] = s / n;
+    }
+    return t;
+  }
+  const quantile = (a, q) => { const s = Float32Array.from(a).sort(); return s[Math.min(s.length - 1, Math.floor(q * (s.length - 1)))]; };
+
+  /* ---- color: OKLab ramps (one hue each, monotone lightness) ---- */
+  const toLin = c => { c /= 255; return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); };
+  const toSrgb = c => Math.round(clamp(c <= 0.0031308 ? 12.92 * c : 1.055 * Math.pow(c, 1 / 2.4) - 0.055, 0, 1) * 255);
+  function oklab(h) {
+    const [r, g, b] = hexRgb(h).map(toLin);
+    const l = Math.cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b), m = Math.cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b), s = Math.cbrt(0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b);
+    return [0.2104542553 * l + 0.7936177850 * m - 0.0040720468 * s, 1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * s, 0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s];
+  }
+  function fromOklab([L, a, b]) {
+    const l = Math.pow(L + 0.3963377774 * a + 0.2158037573 * b, 3), m = Math.pow(L - 0.1055613458 * a - 0.0638541728 * b, 3), s = Math.pow(L - 0.0894841775 * a - 1.2914855480 * b, 3);
+    return [toSrgb(4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s), toSrgb(-1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s), toSrgb(-0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * s)];
+  }
+  function makeLut(stops) {
+    const labs = stops.map(oklab), out = [];
+    for (let i = 0; i < 256; i++) {
+      const t = i / 255 * (labs.length - 1), k = Math.min(labs.length - 2, Math.floor(t)), f = t - k;
+      out.push(fromOklab([0, 1, 2].map(j => labs[k][j] * (1 - f) + labs[k + 1][j] * f)));
+    }
+    return out;
+  }
+  function readColors() {
+    mode = isDark() ? 'dark' : 'light';
+    lut = { heat: makeLut(RAMPS[mode].heat), air: makeLut(RAMPS[mode].air) };
+    const paper = hexRgb(tok('--paper')), wat = hexRgb(tok('--viz-water'));
+    col = { hot: hexRgb(tok('--viz-hot')), ink: tok('--ink'), ink2: tok('--ink-2'), sheet: tok('--sheet'), water: tok('--viz-water'),
+      cls: CLASSES[mode].map(hexRgb), clsHex: CLASSES[mode],
+      waterCell: paper.map((p, k) => Math.round(p + (wat[k] - p) * (mode === 'dark' ? 0.45 : 0.3))) };
+  }
+
+  /* ---- the synthetic city ---- */
+  function build() {
+    const r = rng(seed * 9973 + 17);
+    const n1 = noiseField(r, 24, 4), n2 = noiseField(r, 12, 3), n3 = noiseField(r, 6, 2);
+    const cx = COLS * (0.4 + 0.2 * r()), cy = ROWS * (0.4 + 0.2 * r());
+    const side = r() < 0.5 ? -1 : 1;
+    const sx = clamp(cx + side * COLS * (0.22 + 0.06 * r()), 8, COLS - 8), sy = clamp(cy + (r() - 0.5) * ROWS * 0.4, 6, ROWS - 6);
+    const ia = r() * Math.PI * 2, ix = clamp(cx + Math.cos(ia) * COLS * 0.26, 6, COLS - 6), iy = clamp(cy + Math.sin(ia) * ROWS * 0.32, 5, ROWS - 5);
+    const river = []; let ry = ROWS * (0.15 + 0.7 * r());
+    if (Math.abs(ry - cy) < 9) ry = clamp(cy + (ry < cy ? -12 : 12), 4, ROWS - 5);
+    for (let x = -2; x <= COLS + 2; x += 2) { ry = clamp(ry + (r() - 0.5) * 2.4, 3, ROWS - 4); river.push([x, ry]); }
+    const roads = [], ns = 5 + (r() * 3 | 0), a0 = r() * Math.PI;
+    for (let k = 0; k < ns; k++) { const a = a0 + k / ns * Math.PI * 2 + (r() - 0.5) * 0.35; roads.push([cx, cy, cx + Math.cos(a) * COLS, cy + Math.sin(a) * COLS]); }
+    const rr = COLS * 0.17; let px = cx + rr, py = cy;
+    for (let k = 1; k <= 24; k++) { const a = k / 24 * Math.PI * 2, qx = cx + Math.cos(a) * rr, qy = cy + Math.sin(a) * rr * 0.68; roads.push([px, py, qx, qy]); px = qx; py = qy; }
+    roads.push([cx, cy, sx, sy]);
+    const parks = [];
+    for (let k = 0; k < 6; k++) { const a = r() * Math.PI * 2, d = COLS * (0.03 + 0.17 * r()); parks.push([cx + Math.cos(a) * d, cy + Math.sin(a) * d * 0.7, 1.8 + r() * 2.2]); }
+    const T = new Float32Array(N), E = new Float32Array(N), water = new Uint8Array(N);
+    for (let y = 0; y < ROWS; y++) for (let x = 0; x < COLS; x++) {
+      const i = y * COLS + x, X = x + 0.5, Y = y + 0.5;
+      const dc = Math.hypot((X - cx) / COLS, (Y - cy) / (ROWS * 1.35)), ds = Math.hypot((X - sx) / COLS, (Y - sy) / (ROWS * 1.35));
+      let u = Math.max(Math.exp(-dc * dc / 0.028), 0.72 * Math.exp(-ds * ds / 0.009));
+      u = clamp(u * (0.75 + 0.5 * n1[i]) + 0.12 * (n2[i] - 0.5), 0, 1);
+      let rd = 1e9; for (const s of roads) rd = Math.min(rd, segDist(X, Y, s[0], s[1], s[2], s[3]));
+      let wd = 1e9; for (let k = 0; k < river.length - 1; k++) wd = Math.min(wd, segDist(X, Y, river[k][0], river[k][1], river[k + 1][0], river[k + 1][1]));
+      const isW = wd < 1.1; water[i] = isW ? 1 : 0;
+      let park = 0; for (const p of parks) park = Math.max(park, Math.exp(-((X - p[0]) ** 2 + (Y - p[1]) ** 2) / (2 * p[2] * p[2])));
+      const di = Math.hypot(X - ix, (Y - iy) * 1.1), ind = Math.exp(-di * di / 18);
+      u = isW ? 0 : clamp(u * (1 - 0.85 * park), 0, 1);
+      const v = isW ? 0 : clamp((1 - u) * 0.85 + 0.55 * park + 0.2 * (n3[i] - 0.5), 0, 1);
+      const road = Math.exp(-rd / 0.9) * (0.4 + 0.6 * Math.min(1, u * 1.6));
+      T[i] = 33 + 10 * u + 3.2 * ind - 5.5 * v - 5 * Math.exp(-wd / 2.2) + 2.2 * (n2[i] - 0.5) + 1.6 * (n3[i] - 0.5);
+      E[i] = 1.25 * road + 1.7 * ind + 0.1 * u;
+    }
+    const Ts = blur(T);
+    for (let i = 0; i < N; i++) if (water[i]) Ts[i] = Math.min(Ts[i], T[i]);
+    const cl = (x, y) => [clamp(x, 2, COLS - 2), clamp(y, 2, ROWS - 2)];
+    const ma = r() * Math.PI * 2;
+    city = { T: Ts, E, water, river, roads, cx, cy, ix, iy,
+      mons: [cl(cx + 3, cy + 2.5), cl(cx - 6, cy + 3.5), cl(sx, sy), cl(ix + (r() - 0.5) * 5, iy + (r() - 0.5) * 5), cl(cx + Math.cos(ma) * 15, cy + Math.sin(ma) * 9)] };
+  }
+
+  /* ---- pollution drifts downwind in a widening plume ---- */
+  function disperse() {
+    const ux = Math.cos(theta), uy = Math.sin(theta), K = [];
+    for (let dy = -20; dy <= 20; dy++) for (let dx = -20; dx <= 20; dx++) {
+      const al = dx * ux + dy * uy, cr = -dx * uy + dy * ux;
+      let w;
+      if (al < 0) w = 0.5 * Math.exp(-(al * al + cr * cr) / 1.4);
+      else { const sc = 0.8 + 0.17 * al; w = Math.exp(-cr * cr / (2 * sc * sc)) * Math.exp(-al / 10) / sc; }
+      if (w > 0.004) K.push(dx, dy, w);
+    }
+    const E = city.E, out = new Float32Array(N);
+    for (let y = 0; y < ROWS; y++) for (let x = 0; x < COLS; x++) {
+      let s = 0;
+      for (let k = 0; k < K.length; k += 3) {
+        const qx = x - K[k], qy = y - K[k + 1];
+        if (qx >= 0 && qy >= 0 && qx < COLS && qy < ROWS) s += E[qy * COLS + qx] * K[k + 2];
+      }
+      out[y * COLS + x] = s;
+    }
+    C = out;
+  }
+
+  /* ---- hotspots at 250 m, then scored at each pixel size ---- */
+  function analyze() {
+    tH = quantile(city.T, 0.75); tC = quantile(C, 0.75);
+    tmin = quantile(city.T, 0.01); tmax = quantile(city.T, 0.99); cmax = quantile(C, 0.99) || 1;
+    M0 = new Uint8Array(N); let n0 = 0;
+    for (let i = 0; i < N; i++) if (!city.water[i] && city.T[i] >= tH && C[i] >= tC) { M0[i] = 1; n0++; }
+    let near = 0;
+    for (let i = 0; i < N; i++) if (M0[i]) {
+      const x = i % COLS + 0.5, y = (i / COLS | 0) + 0.5;
+      if (city.mons.some(m => Math.hypot(x - m[0], y - m[1]) <= 4)) near++;
+    }
+    city.n0 = n0; city.near = near;
+    aggregate();
+  }
+  function aggregate() {
+    const b = SCALES[si].b, Tb = new Float32Array(N), Cb = new Float32Array(N), Mb = new Uint8Array(N);
+    for (let by = 0; by < ROWS; by += b) for (let bx = 0; bx < COLS; bx += b) {
+      const ex = Math.min(COLS, bx + b), ey = Math.min(ROWS, by + b); let st = 0, sc = 0, n = 0;
+      for (let y = by; y < ey; y++) for (let x = bx; x < ex; x++) { const i = y * COLS + x; st += city.T[i]; sc += C[i]; n++; }
+      const mt = st / n, mc = sc / n, hot = b > 1 && mt >= tH && mc >= tC ? 1 : 0;
+      for (let y = by; y < ey; y++) for (let x = bx; x < ex; x++) { const i = y * COLS + x; Tb[i] = mt; Cb[i] = mc; Mb[i] = b > 1 ? hot : M0[i]; }
+    }
+    let flag = 0, hit = 0;
+    for (let i = 0; i < N; i++) if (Mb[i]) { flag++; if (M0[i]) hit++; }
+    agg = { Tb, Cb, Mb, flag, hit };
+  }
+
+  /* ---- drawing ---- */
+  function paintRaster() {
+    const d = img.data, fine = si === 0;
+    for (let i = 0; i < N; i++) {
+      let c;
+      if (layer === 'overlap') c = agg.Mb[i] ? col.hot : col.cls[agg.Tb[i] >= tH ? 1 : agg.Cb[i] >= tC ? 2 : 0];
+      else if (layer === 'heat') c = lut.heat[(clamp((agg.Tb[i] - tmin) / (tmax - tmin), 0, 1) * 255) | 0];
+      else c = lut.air[(clamp(agg.Cb[i] / cmax, 0, 1) * 255) | 0];
+      if (fine && city.water[i] && layer !== 'air') c = col.waterCell;
+      const o = i * 4; d[o] = c[0]; d[o + 1] = c[1]; d[o + 2] = c[2]; d[o + 3] = 255;
+    }
+    octx.putImageData(img, 0, 0);
+  }
+  function edges(mask) {
+    ctx.beginPath();
+    for (let y = 0; y < ROWS; y++) for (let x = 0; x < COLS; x++) {
+      if (!mask[y * COLS + x]) continue;
+      const X = x * cw, Y = y * ch;
+      if (y === 0 || !mask[(y - 1) * COLS + x]) { ctx.moveTo(X, Y); ctx.lineTo(X + cw, Y); }
+      if (y === ROWS - 1 || !mask[(y + 1) * COLS + x]) { ctx.moveTo(X, Y + ch); ctx.lineTo(X + cw, Y + ch); }
+      if (x === 0 || !mask[y * COLS + x - 1]) { ctx.moveTo(X, Y); ctx.lineTo(X, Y + ch); }
+      if (x === COLS - 1 || !mask[y * COLS + x + 1]) { ctx.moveTo(X + cw, Y); ctx.lineTo(X + cw, Y + ch); }
+    }
+    ctx.stroke();
+  }
+  function label(text, x, y) {
+    ctx.font = '600 10px "IBM Plex Mono", ui-monospace, monospace'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.lineWidth = 3.5; ctx.strokeStyle = rgba(col.sheet, 0.92); ctx.strokeText(text, x * cw, y * ch - 12);
+    ctx.fillStyle = col.ink; ctx.fillText(text, x * cw, y * ch - 12);
+  }
+  function draw() {
+    if (!W || !agg) return;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.imageSmoothingEnabled = false;
+    ctx.drawImage(off, 0, 0, W, H);
+    ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    ctx.strokeStyle = rgba(col.ink, mode === 'dark' ? 0.22 : 0.16); ctx.lineWidth = 1;
+    ctx.beginPath(); for (const s of city.roads) { ctx.moveTo(s[0] * cw, s[1] * ch); ctx.lineTo(s[2] * cw, s[3] * ch); } ctx.stroke();
+    ctx.strokeStyle = rgba(col.water, 0.8); ctx.lineWidth = Math.max(1.5, cw * 0.85);
+    ctx.beginPath(); city.river.forEach((p, k) => k ? ctx.lineTo(p[0] * cw, p[1] * ch) : ctx.moveTo(p[0] * cw, p[1] * ch)); ctx.stroke();
+    if (layer === 'overlap') {
+      if (si > 0) { ctx.setLineDash([3, 3]); ctx.strokeStyle = rgba(col.ink, 0.7); ctx.lineWidth = 1; edges(M0); ctx.setLineDash([]); }
+      ctx.strokeStyle = col.ink; ctx.lineWidth = 1.4; edges(agg.Mb);
+    }
+    if (layer !== 'heat' && parts.length && !reduceMQ.matches) {
+      const ux = Math.cos(theta), uy = Math.sin(theta);
+      ctx.lineWidth = 1.2;
+      for (const p of parts) {
+        const a = Math.min(1, p.age / 20, (p.life - p.age) / 20) * (mode === 'dark' ? 0.45 : 0.3);
+        if (a <= 0) continue;
+        ctx.strokeStyle = rgba(col.ink, a);
+        ctx.beginPath(); ctx.moveTo((p.x - ux * 1.4) * cw, (p.y - uy * 1.4) * ch); ctx.lineTo(p.x * cw, p.y * ch); ctx.stroke();
+      }
+    }
+    if (mons) for (const m of city.mons) {
+      ctx.beginPath(); ctx.arc(m[0] * cw, m[1] * ch, 5, 0, 6.2832); ctx.fillStyle = col.sheet; ctx.fill();
+      ctx.lineWidth = 1.6; ctx.strokeStyle = col.ink; ctx.stroke();
+      ctx.beginPath(); ctx.arc(m[0] * cw, m[1] * ch, 1.6, 0, 6.2832); ctx.fillStyle = col.ink; ctx.fill();
+    }
+    label('core', city.cx, city.cy); label('industry', city.ix, city.iy);
+    if (hover) {
+      const b = SCALES[si].b, bx = Math.floor(hover.x / b) * b, by = Math.floor(hover.y / b) * b;
+      ctx.strokeStyle = col.ink; ctx.lineWidth = 1.5;
+      ctx.strokeRect(bx * cw + 0.75, by * ch + 0.75, Math.min(b, COLS - bx) * cw - 1.5, Math.min(b, ROWS - by) * ch - 1.5);
+    }
+  }
+
+  /* ---- text: legend, scores, insight ---- */
+  const km2 = n => (n * KM * KM).toFixed(1);
+  const pct = x => Math.round(100 * x);
+  const grad = stops => `linear-gradient(90deg, ${stops.join(', ')})`;
+  function updateText() {
+    if (layer === 'heat') legend.innerHTML = `<span>Surface temperature</span><span>${tmin.toFixed(0)} °C <i class="ramp" style="background:${grad(RAMPS[mode].heat)}"></i> ${tmax.toFixed(0)} °C</span>`;
+    else if (layer === 'air') legend.innerHTML = `<span>Pollution index</span><span>0 <i class="ramp" style="background:${grad(RAMPS[mode].air)}"></i> 100</span>`;
+    else legend.innerHTML = `<span><i class="lg-sw" style="background:${col.clsHex[1]}"></i>Hottest 25%</span><span><i class="lg-sw" style="background:${col.clsHex[2]}"></i>Most polluted 25%</span><span><i class="lg-hot"></i>Both, a hotspot</span>${si > 0 ? '<span><i class="lg-dash"></i>Hotspots at 250 m</span>' : ''}${mons ? '<span><i class="lg-mon"></i>Monitor</span>' : ''}`;
+    stArea.textContent = `${km2(agg.flag)} km²`;
+    stRecall.textContent = city.n0 ? `${pct(agg.hit / city.n0)}%` : '–';
+    stFalse.textContent = agg.flag ? `${pct((agg.flag - agg.hit) / agg.flag)}%` : '–';
+    const s = SCALES[si], a0 = km2(city.n0), rec = city.n0 ? pct(agg.hit / city.n0) : 0, fa = agg.flag ? pct((agg.flag - agg.hit) / agg.flag) : 0;
+    let t;
+    if (si === 0) t = `At 250 m, the hottest quarter of the city overlaps the most polluted quarter in ${a0} km². Turn the wind or coarsen the pixels to see that overlap move and blur.`;
+    else if (!agg.flag) t = `At ${s.label}, no pixel is both hot enough and polluted enough to flag. The ${a0} km² of hotspots seen at 250 m disappear into the averages.`;
+    else if (rec >= 95 && fa <= 5) t = `At ${s.label}, pixels still match the 250 m hotspots closely. They catch ${rec}% of the ${a0} km², with ${fa}% false alarms.`;
+    else if (rec >= 90) t = `At ${s.label}, pixels catch ${rec}% of the ${a0} km² of hotspots seen at 250 m, but ${fa}% of the ${km2(agg.flag)} km² they flag is not a hotspot.`;
+    else t = `At ${s.label}, pixels flag ${km2(agg.flag)} km² but catch only ${rec}% of the ${a0} km² of hotspots seen at 250 m, and ${fa}% of what they flag is not a hotspot.`;
+    if (mons) t += ` Five monitors sit within 1 km of ${city.n0 ? pct(city.near / city.n0) : 0}% of the true hotspot area.`;
+    insightEl.textContent = t;
+  }
+
+  /* ---- particles show the wind on the air layers ---- */
+  function newPart(p) { p = p || {}; p.x = Math.random() * COLS; p.y = Math.random() * ROWS; p.age = 0; p.life = 80 + (Math.random() * 100 | 0); return p; }
+  function seedParticles() { parts = Array.from({ length: 160 }, () => { const p = newPart(); p.age = Math.random() * p.life | 0; return p; }); }
+  function stepParticles(dt) {
+    const ux = Math.cos(theta), uy = Math.sin(theta), sp = 0.085 * dt;
+    for (const p of parts) {
+      const wob = Math.sin((p.x * 0.7 + p.y) * 0.35 + p.age * 0.06) * 0.35;
+      p.x += (ux - uy * wob) * sp; p.y += (uy + ux * wob) * sp; p.age += dt;
+      if (p.age > p.life || p.x < -1 || p.y < -1 || p.x > COLS + 1 || p.y > ROWS + 1) newPart(p);
+    }
+  }
+  const animOn = () => visible && !document.hidden && !reduceMQ.matches && layer !== 'heat';
+  function frame(now) {
+    raf = 0;
+    const dt = Math.min(3, (now - last) / 16.7); last = now;
+    stepParticles(dt); draw();
+    if (animOn()) raf = requestAnimationFrame(frame);
+  }
+  function kick() { if (!raf && animOn()) { last = performance.now(); raf = requestAnimationFrame(frame); } else if (!raf) draw(); }
+
+  /* ---- pipeline ---- */
+  function recomputeWind() { disperse(); analyze(); paintRaster(); updateText(); draw(); }
+  function rebuild() { build(); recomputeWind(); }
+  function setTheta(a) {
+    theta = Math.atan2(Math.sin(a), Math.cos(a));
+    rose.style.transform = `rotate(${theta * 180 / Math.PI + 90}deg)`;
+    if (windRaf) return;
+    windRaf = requestAnimationFrame(() => { windRaf = 0; recomputeWind(); });
+  }
+
+  /* ---- input ---- */
+  function radioGroup(btns, onPick) {
+    const pick = (i, focus) => { btns.forEach((b, k) => { b.setAttribute('aria-checked', String(k === i)); b.tabIndex = k === i ? 0 : -1; }); if (focus) btns[i].focus(); onPick(i); };
+    btns.forEach((b, i) => {
+      b.tabIndex = b.getAttribute('aria-checked') === 'true' ? 0 : -1;
+      b.addEventListener('click', () => pick(i, false));
+      b.addEventListener('keydown', e => {
+        const d = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0;
+        if (d) { e.preventDefault(); pick((i + d + btns.length) % btns.length, true); }
+      });
+    });
+  }
+  radioGroup(layerBtns, i => { layer = layerBtns[i].dataset.layer; paintRaster(); updateText(); kick(); });
+  radioGroup(scaleBtns, i => { si = i; aggregate(); paintRaster(); updateText(); hideTip(); kick(); });
+  monBtn.addEventListener('click', () => { mons = !mons; monBtn.setAttribute('aria-pressed', String(mons)); updateText(); kick(); });
+  newBtn.addEventListener('click', () => { seed = (Math.random() * 2147483647) | 0; rebuild(); seedParticles(); kick(); });
+  windBtn.addEventListener('click', () => setTheta(theta + Math.PI / 4));
+  mapEl.addEventListener('keydown', e => {
+    const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+    if (d) { e.preventDefault(); setTheta(theta + d * Math.PI / 12); }
+  });
+  const local = e => { const r = cv.getBoundingClientRect(); return { px: e.clientX - r.left, py: e.clientY - r.top }; };
+  function windFrom(e) { const p = local(e); setTheta(Math.atan2(p.py - H / 2, p.px - W / 2)); }
+  function showTip(e) {
+    const p = local(e), x = clamp(Math.floor(p.px / cw), 0, COLS - 1), y = clamp(Math.floor(p.py / ch), 0, ROWS - 1), i = y * COLS + x;
+    hover = { x, y };
+    const idx = Math.min(100, Math.round(100 * agg.Cb[i] / cmax));
+    tip.innerHTML = `<b>${agg.Tb[i].toFixed(1)} °C</b> surface<br><b>${idx}</b> pollution index<br>${agg.Mb[i] ? '<span class="hot"><i></i>Hotspot</span>' : agg.Tb[i] >= tH ? 'Hot, not polluted' : agg.Cb[i] >= tC ? 'Polluted, not hot' : 'Neither'}${si > 0 ? `<br>${SCALES[si].label} pixel average` : ''}`;
+    tip.hidden = false;
+    const tw = tip.offsetWidth, th = tip.offsetHeight;
+    let tx = p.px + 14, ty = p.py + 14;
+    if (tx + tw > W - 6) tx = p.px - tw - 14;
+    if (ty + th > H - 6) ty = p.py - th - 14;
+    tip.style.transform = `translate(${Math.max(4, tx)}px, ${Math.max(4, ty)}px)`;
+    if (!raf) draw();
+  }
+  function hideTip() { if (!hover && tip.hidden) return; hover = null; tip.hidden = true; if (!raf) draw(); }
+  mapEl.addEventListener('pointerdown', e => {
+    if (e.target.closest('.ws-over')) return;
+    dragging = true; mapEl.classList.add('dragging'); hideTip();
+    try { mapEl.setPointerCapture(e.pointerId); } catch (err) {}
+    windFrom(e);
+  });
+  mapEl.addEventListener('pointermove', e => {
+    if (dragging) { windFrom(e); return; }
+    if (e.target.closest('.ws-over')) { hideTip(); return; }
+    if (e.pointerType === 'mouse') showTip(e);
+  });
+  const endDrag = () => { dragging = false; mapEl.classList.remove('dragging'); };
+  mapEl.addEventListener('pointerup', endDrag);
+  mapEl.addEventListener('pointercancel', endDrag);
+  mapEl.addEventListener('pointerleave', () => { if (!dragging) hideTip(); });
+
+  /* ---- sizing, theme, visibility ---- */
+  function resize() {
+    const r = mapEl.getBoundingClientRect(); if (!r.width) return;
+    W = r.width; H = r.height; dpr = Math.min(2, window.devicePixelRatio || 1);
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); cw = W / COLS; ch = H / ROWS;
+    draw();
+  }
+  themeListeners.push(() => { readColors(); paintRaster(); updateText(); draw(); });
+  readColors();
+  rebuild();
+  seedParticles();
+  rose.style.transform = `rotate(${theta * 180 / Math.PI + 90}deg)`;
+  let rsz = 0;
+  new ResizeObserver(() => { cancelAnimationFrame(rsz); rsz = requestAnimationFrame(resize); }).observe(mapEl);
+  new IntersectionObserver(es => { visible = es[0].isIntersecting; kick(); }).observe(mapEl);
+  document.addEventListener('visibilitychange', kick);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => draw());
+  if (matchMedia('(hover: none)').matches) $('#hax-hint').textContent = 'Drag or tap to turn the wind';
+  else if (reduceMQ.matches) $('#hax-hint').textContent = 'Drag or use the arrow keys to turn the wind';
+  resize();
+  const api = { resize };
+  if (/[?&]selftest\b/.test(location.search)) {
+    api.state = () => ({ n0: city.n0, flag: agg.flag, hit: agg.hit, near: city.near, layer, si, theta: +theta.toFixed(3), parts: parts.length });
+    api.wind = a => { setTheta(a); if (windRaf) { cancelAnimationFrame(windRaf); windRaf = 0; } recomputeWind(); };
+    window.__hax = api;
+  }
+  return api;
+})();
+
+/* ---------------- spark bars: yearly correlations (SPARRSO report, Table 2) ---------------- */
+(() => {
+  const host = $('#pm-spark'); if (!host) return;
+  const vals = host.dataset.values.split(',').map(Number), y0 = +host.dataset.start, n = vals.length;
+  const w = 180, h = 66, top = 14, base = h - 16, gap = 2, bw = (w - gap * (n - 1)) / n, r = 4;
+  const imax = vals.indexOf(Math.max(...vals)), imin = vals.indexOf(Math.min(...vals));
+  const fmt = v => v.toFixed(2).replace(/^0/, '');
+  let s = `<svg class="spark-svg" viewBox="0 0 ${w} ${h}" aria-hidden="true">`;
+  vals.forEach((v, i) => {
+    const x = i * (bw + gap), y = base - (base - top) * v;
+    s += `<path class="sp-bar" data-i="${i}" d="M${x.toFixed(2)},${base}V${(y + r).toFixed(2)}Q${x.toFixed(2)},${y.toFixed(2)} ${(x + r).toFixed(2)},${y.toFixed(2)}H${(x + bw - r).toFixed(2)}Q${(x + bw).toFixed(2)},${y.toFixed(2)} ${(x + bw).toFixed(2)},${(y + r).toFixed(2)}V${base}Z"/>`;
+    if (i === imax || i === imin) s += `<text class="sp-lab" x="${(x + bw / 2).toFixed(2)}" y="${(y - 4).toFixed(2)}">${fmt(v)}</text>`;
+  });
+  s += `<line class="sp-base" x1="0" x2="${w}" y1="${base + 0.5}" y2="${base + 0.5}"/>`;
+  s += `<text class="sp-ax" x="0" y="${h - 3}">${y0}</text><text class="sp-ax" x="${w}" y="${h - 3}" text-anchor="end">${y0 + n - 1}</text>`;
+  vals.forEach((v, i) => { s += `<rect class="sp-hit" data-i="${i}" x="${(i * (bw + gap) - gap / 2).toFixed(2)}" y="0" width="${(bw + gap).toFixed(2)}" height="${h}"/>`; });
+  s += '</svg>';
+  s += `<div class="sr-only"><table><caption>Yearly relationship between Landsat 8 thermal data and ground PM2.5 at five monitoring stations, 2015 to 2022</caption><thead><tr><th scope="col">Year</th><th scope="col">Value</th></tr></thead><tbody>${vals.map((v, i) => `<tr><td>${y0 + i}</td><td>${v.toFixed(3)}</td></tr>`).join('')}</tbody></table></div>`;
+  host.innerHTML = s;
+  const tipEl = document.createElement('div'); tipEl.className = 'sp-tip'; tipEl.hidden = true; tipEl.setAttribute('aria-hidden', 'true'); host.appendChild(tipEl);
+  const bars = host.querySelectorAll('.sp-bar'), svg = host.querySelector('svg');
+  host.querySelectorAll('.sp-hit').forEach(hit => {
+    hit.addEventListener('pointerenter', () => {
+      const i = +hit.dataset.i;
+      host.classList.add('hovering'); bars.forEach(b => b.classList.toggle('on', +b.dataset.i === i));
+      tipEl.textContent = `${y0 + i} · ${vals[i].toFixed(2)}`; tipEl.hidden = false;
+      const sr = svg.getBoundingClientRect(), hr = host.getBoundingClientRect(), k = sr.width / w;
+      const x = (i * (bw + gap) + bw / 2) * k, y = (base - (base - top) * vals[i]) * k;
+      const tw = tipEl.offsetWidth;
+      tipEl.style.transform = `translate(${clamp01(x - tw / 2, 0, hr.width - tw)}px, ${y - tipEl.offsetHeight - 8}px)`;
+    });
+  });
+  host.addEventListener('pointerleave', () => { host.classList.remove('hovering'); bars.forEach(b => b.classList.remove('on')); tipEl.hidden = true; });
+  function clamp01(v, a, b) { return v < a ? a : v > b ? b : v; }
+})();
+
+/* ---------------- count-up for the headline figures ---------------- */
+(() => {
+  if (reduceMQ.matches || !('IntersectionObserver' in window)) return;
+  const parse = t => { const m = t.match(/^([^\d]*)([\d,]*\.?\d+)(.*)$/); if (!m) return null; return { pre: m[1], val: parseFloat(m[2].replace(/,/g, '')), dec: (m[2].split('.')[1] || '').length, comma: m[2].includes(','), post: m[3] }; };
+  const fmt = (p, v) => p.pre + (p.comma ? v.toLocaleString('en-US', { minimumFractionDigits: p.dec, maximumFractionDigits: p.dec }) : v.toFixed(p.dec)) + p.post;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    io.unobserve(e.target);
+    const el = e.target, final = el.textContent, p = parse(final.trim()); if (!p || p.val < 10) return;
+    const t0 = performance.now(), dur = 1100;
+    const step = now => { const k = Math.min(1, (now - t0) / dur), ease = 1 - Math.pow(1 - k, 3); el.textContent = k < 1 ? fmt(p, p.val * ease) : final; if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  }), { threshold: 0.6 });
+  $$('.fact b').forEach(el => io.observe(el));
+})();
+
+/* ---------------- cursor glow on cards (fine pointers only) ---------------- */
+(() => {
+  if (reduceMQ.matches || !matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  $$('.feature, .lens, .card, .output, .contact-card').forEach(el => {
+    el.classList.add('glow');
+    el.addEventListener('pointermove', e => { const r = el.getBoundingClientRect(); el.style.setProperty('--mx', `${e.clientX - r.left}px`); el.style.setProperty('--my', `${e.clientY - r.top}px`); });
+  });
+})();
+
+/* ---------------- scroll progress ---------------- */
+(() => {
+  const bar = $('#progress'); if (!bar) return;
+  let q = 0;
+  const upd = () => { q = 0; const h = document.documentElement.scrollHeight - innerHeight; bar.style.transform = `scaleX(${h > 0 ? Math.min(1, scrollY / h) : 0})`; };
+  addEventListener('scroll', () => { if (!q) q = requestAnimationFrame(upd); }, { passive: true });
+  addEventListener('resize', upd);
+  upd();
 })();
 
 /* ---------------- research lens ---------------- */
@@ -1957,6 +2649,18 @@ const CITES = {
   year      = {2024}
 }`
   },
+  swmmgi: {
+    apa: 'Sami, F. Y. (2026). swmmgi: A reproducible tool and diagnostic protocol for watershed-scale SWMM green-infrastructure modelling (Version 1.4.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.21923303',
+    bib: `@software{sami2026swmmgi,
+  author    = {Sami, Fahmida Yeasmin},
+  title     = {{swmmgi}: A reproducible tool and diagnostic protocol for watershed-scale {SWMM} green-infrastructure modelling},
+  version   = {1.4.1},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.21923303},
+  url       = {https://doi.org/10.5281/zenodo.21923303}
+}`
+  },
   profiling: {
     apa: 'Rabbi, M. F., Sami, F. Y., Rimi, A. A., & Haque, M. N. (2021). Environmental profiling of an urban unit. In Proceedings of the 5th International Conference on Advances in Civil Engineering (ICACE 2020) (pp. 65–72).',
     bib: `@inproceedings{rabbi2021profiling,
@@ -2026,7 +2730,8 @@ function buildIndex() {
   $$('[data-index]').forEach(el => items.push({ type: el.dataset.type || 'Entry', title: el.dataset.index, text: el.textContent.replace(/\s+/g, ' ').trim(), el }));
   items.push(
     { type: 'Action', title: 'Copy my email address', text: 'email contact copy ' + CONFIG.email, run: () => copyText(CONFIG.email).then(ok => toast(ok ? 'Email address copied' : CONFIG.email)) },
-    { type: 'Action', title: 'Run a storm on the watershed model', text: 'rain storm flood model hydrograph swmm demo watershed green infrastructure', run: () => { goTo($('#top'), 'start'); WS.run(); } },
+    { type: 'Action', title: 'Run a storm on the watershed model', text: 'rain storm flood model hydrograph swmm demo watershed green infrastructure', run: () => { TABS.show('water'); goTo($('#top'), 'start'); WS.run(); } },
+    { type: 'Action', title: 'Explore heat and air pollution at three pixel sizes', text: 'heat air pollution hotspot scale pixel resolution satellite remote sensing wind demo explorer', run: () => { TABS.show('hax'); goTo($('#top'), 'start'); } },
     { type: 'Action', title: 'Switch light or dark theme', text: 'theme dark light mode', run: () => themeBtn.click() },
     { type: 'Link', title: 'Google Scholar profile', text: 'scholar citations publications papers', href: CONFIG.scholar },
     { type: 'Link', title: 'LinkedIn profile', text: 'linkedin network', href: CONFIG.linkedin },
