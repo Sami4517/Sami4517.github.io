@@ -71,9 +71,9 @@
 }
 
 /* Data-viz identity colors (validated: CVD and normal-vision separation, 3:1 vs --sheet, both modes) */
-:root{--viz-heat:#D9622B;--viz-air:#5B3CC4;--viz-hot:#C2185B;--viz-water:#1A5FA3}
-@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){--viz-heat:#E57A45;--viz-air:#9180EA;--viz-hot:#F06292;--viz-water:#338CED} }
-:root[data-theme="dark"]{--viz-heat:#E57A45;--viz-air:#9180EA;--viz-hot:#F06292;--viz-water:#338CED}
+:root{--viz-heat:#D9622B;--viz-air:#5B3CC4;--viz-hot:#B14F6C;--viz-water:#1A5FA3}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){--viz-heat:#E57A45;--viz-air:#9180EA;--viz-hot:#C1587D;--viz-water:#338CED} }
+:root[data-theme="dark"]{--viz-heat:#E57A45;--viz-air:#9180EA;--viz-hot:#C1587D;--viz-water:#338CED}
 
 *,*::before,*::after{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -180,9 +180,9 @@ button{font:inherit}
 #ws-hydro{width:100%;height:132px;display:block;margin-top:6px}
 .ws-stats-cap{font:500 .66rem/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-top:12px}
 .ws-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
-.stat{padding:10px 12px;border-radius:10px;background:var(--paper);min-width:0}
+.stat{display:flex;flex-direction:column;padding:10px 12px;border-radius:10px;background:var(--paper);min-width:0}
 .stat span{display:block;font-size:.75rem;color:var(--ink-2);line-height:1.3}
-.stat b{display:block;font-size:1.35rem;font-weight:750;font-stretch:110%;font-variant-numeric:tabular-nums;line-height:1.15;margin-top:3px}
+.stat b{display:block;font-size:1.35rem;font-weight:750;font-stretch:110%;font-variant-numeric:tabular-nums;line-height:1.15;margin-top:auto;padding-top:3px}
 .stat b.good{color:var(--green)}
 .stat b.muted{color:var(--ink-2)}
 @media (max-width:440px){ .stat{padding:9px 10px} .stat b{font-size:1.12rem} }
@@ -219,15 +219,28 @@ button{font:inherit}
 .hax-tip{position:absolute;left:0;top:0;z-index:3;min-width:148px;padding:8px 10px;border-radius:10px;border:1px solid var(--rule);background:var(--sheet);box-shadow:var(--shadow);font:400 .7rem/1.5 var(--mono);color:var(--ink-2);pointer-events:none}
 .hax-tip b{color:var(--ink);font-weight:600}
 .hax-tip .hot{display:inline-flex;align-items:center;gap:6px;color:var(--ink);font-weight:600}
-.hax-tip .hot i{width:9px;height:9px;border-radius:2px;background:var(--viz-hot);box-shadow:inset 0 0 0 1.2px var(--ink)}
+.hax-tip .hot i{width:9px;height:9px;border-radius:2px;background:var(--viz-hot);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 55%,transparent)}
 .hax-legend{display:flex;flex-wrap:wrap;align-items:center;gap:5px 14px;min-height:22px;margin-top:9px;padding-inline:2px;font:400 .7rem/1.4 var(--mono);color:var(--ink-2)}
 .hax-legend span{display:inline-flex;align-items:center;gap:7px}
 .hax-legend .ramp{width:112px;height:8px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--rule)}
-.lg-hot{width:11px;height:11px;border-radius:3px;background:var(--viz-hot);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.lg-hot{width:11px;height:11px;border-radius:3px;background:var(--viz-hot);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 55%,transparent)}
 .lg-sw{width:11px;height:11px;border-radius:3px}
 .lg-dash{width:18px;border-top:1.5px dashed var(--ink-2)}
 .lg-mon{width:11px;height:11px;border-radius:50%;border:1.6px solid var(--ink);background:var(--sheet)}
 .hax-row2{margin-top:8px;justify-content:flex-start}
+.hx-score{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;margin-top:6px;font-variant-numeric:tabular-nums}
+.hx-score col.c-px{width:22%}
+.hx-score th,.hx-score td{padding:6px 8px;text-align:left;vertical-align:middle;font-weight:400}
+.hx-score thead th{padding-top:2px;padding-bottom:3px;font:500 .6rem/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.hx-score tbody th{font:600 .75rem/1.2 var(--mono);color:var(--ink-2);white-space:nowrap}
+.hx-score tbody tr.on th,.hx-score tbody tr.on td{background:var(--paper)}
+.hx-score tbody tr.on th{color:var(--ink);border-radius:8px 0 0 8px}
+.hx-score tbody tr.on td:last-child{border-radius:0 8px 8px 0}
+.hx-cell{display:flex;align-items:center;gap:7px}
+.hx-cell b{flex:none;min-width:2.6em;text-align:right;font-size:.875rem;font-weight:700;color:var(--ink)}
+.hx-bar{flex:1;min-width:20px;height:6px;border-radius:999px;background:color-mix(in srgb,var(--ink) 10%,transparent);overflow:hidden}
+.hx-bar i{display:block;width:0;height:100%;border-radius:999px;background:var(--viz-hot);transition:width .35s ease}
+.hx-bar.fa i{background:var(--ink-3)}
 
 /* ---- micro-charts ---- */
 .tally{display:grid;grid-template-columns:repeat(10,9px);gap:4px;margin-top:12px}
@@ -535,7 +548,7 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
       <h1 class="name">Fahmida Yeasmin Sami</h1>
       <p class="tagline">Mapping urban <em>heat, air, and water</em>.</p>
       <p class="lede">I’m a geographer and urban planner finishing an MA at the University of Texas at San Antonio, where I build open-source tools that turn city GIS data into EPA SWMM stormwater models. Before that, I mapped land use, air quality, and urban growth in Bangladesh with remote sensing. For my PhD, I want to study where urban heat and air pollution coincide within cities, and at what spatial scale satellite and ground observations can detect that overlap.</p>
-      <p class="meta-line"><span>MA Geography &amp; Environmental Sustainability</span><span>GPA 4.00 / 4.00</span><span>San Antonio, TX</span></p>
+      <p class="meta-line"><span>MA Geography &amp; Environmental Sustainability</span><span>San Antonio, TX</span></p>
       <div class="cta">
         <a class="btn primary" href="#research">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0M3 15c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg>
@@ -595,12 +608,17 @@ mark{background:color-mix(in srgb,var(--water) 24%,transparent);color:inherit;bo
         <button class="switch" id="hax-mon" type="button" aria-pressed="true"><span class="track" aria-hidden="true"></span>Five monitors</button>
       </div>
       <p class="ws-stats-cap">Hotspot = top 25% for both heat and pollution</p>
-      <div class="ws-stats" aria-live="polite">
-        <div class="stat"><span>Flagged area</span><b id="hx-area">·</b></div>
-        <div class="stat"><span>True hotspots caught</span><b id="hx-recall">·</b></div>
-        <div class="stat"><span>False alarms</span><b id="hx-false">·</b></div>
-      </div>
-      <p class="ws-insight" id="hx-insight">Building the city…</p>
+      <table class="hx-score" id="hx-score">
+        <caption class="sr-only">How well each pixel size finds the hotspots seen at 250 m</caption>
+        <colgroup><col class="c-px"><col><col></colgroup>
+        <thead><tr><th scope="col">Pixel</th><th scope="col">Hotspots caught</th><th scope="col">False alarms</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">250 m</th><td><span class="hx-cell"><i class="hx-bar" aria-hidden="true"><i></i></i><b>·</b></span></td><td><span class="hx-cell"><i class="hx-bar fa" aria-hidden="true"><i></i></i><b>·</b></span></td></tr>
+          <tr><th scope="row">1 km</th><td><span class="hx-cell"><i class="hx-bar" aria-hidden="true"><i></i></i><b>·</b></span></td><td><span class="hx-cell"><i class="hx-bar fa" aria-hidden="true"><i></i></i><b>·</b></span></td></tr>
+          <tr><th scope="row">5 km</th><td><span class="hx-cell"><i class="hx-bar" aria-hidden="true"><i></i></i><b>·</b></span></td><td><span class="hx-cell"><i class="hx-bar fa" aria-hidden="true"><i></i></i><b>·</b></span></td></tr>
+        </tbody>
+      </table>
+      <p class="ws-insight" id="hx-insight" aria-live="polite">Building the city…</p>
       <details class="ws-about">
         <summary>How this sketch works</summary>
         <ul>
@@ -2090,7 +2108,7 @@ const HAX = (() => {
   const tip = $('#hax-tip'), rose = $('#hax-rose'), legend = $('#hax-legend');
   const layerBtns = $$('#hax-layer button'), scaleBtns = $$('#hax-scale button');
   const monBtn = $('#hax-mon'), newBtn = $('#hax-new'), windBtn = $('#hax-wind');
-  const stArea = $('#hx-area'), stRecall = $('#hx-recall'), stFalse = $('#hx-false'), insightEl = $('#hx-insight');
+  const scoreRows = $$('#hx-score tbody tr'), insightEl = $('#hx-insight');
   const COLS = 96, ROWS = 60, N = COLS * ROWS, KM = 0.25;
   const SCALES = [{ b: 1, label: '250 m' }, { b: 4, label: '1 km' }, { b: 20, label: '5 km' }];
   const RAMPS = {
@@ -2098,9 +2116,9 @@ const HAX = (() => {
     dark: { heat: ['#1A201E', '#4F2B1C', '#99461F', '#E07A45', '#FFC193'], air: ['#1A1C24', '#342A5E', '#5B45AE', '#9180EA', '#D3CBFF'] }
   };
   // overlap classes: neither, hottest 25% only, most polluted 25% only (both = --viz-hot)
-  const CLASSES = { light: ['#E9EDEB', '#EE9A68', '#A28DE4'], dark: ['#1F2A27', '#9A4D29', '#5F4FB0'] };
+  const CLASSES = { light: ['#E9EDEB', '#EAA672', '#AF9CE4'], dark: ['#1F2A27', '#CE8B43', '#6355A2'] };
   let seed = 11, layer = 'overlap', si = 0, mons = true, theta = -0.45;
-  let city = null, C = null, tH = 0, tC = 0, M0 = null, agg = null, tmin = 0, tmax = 1, cmax = 1;
+  let city = null, C = null, tH = 0, tC = 0, M0 = null, agg = null, scores = [], tmin = 0, tmax = 1, cmax = 1;
   let lut = null, col = null, mode = 'light';
   const off = document.createElement('canvas'); off.width = COLS; off.height = ROWS;
   const octx = off.getContext('2d'), img = octx.createImageData(COLS, ROWS);
@@ -2165,10 +2183,8 @@ const HAX = (() => {
   function readColors() {
     mode = isDark() ? 'dark' : 'light';
     lut = { heat: makeLut(RAMPS[mode].heat), air: makeLut(RAMPS[mode].air) };
-    const paper = hexRgb(tok('--paper')), wat = hexRgb(tok('--viz-water'));
     col = { hot: hexRgb(tok('--viz-hot')), ink: tok('--ink'), ink2: tok('--ink-2'), sheet: tok('--sheet'), water: tok('--viz-water'),
-      cls: CLASSES[mode].map(hexRgb), clsHex: CLASSES[mode],
-      waterCell: paper.map((p, k) => Math.round(p + (wat[k] - p) * (mode === 'dark' ? 0.45 : 0.3))) };
+      cls: CLASSES[mode].map(hexRgb), clsHex: CLASSES[mode] };
   }
 
   /* ---- the synthetic city ---- */
@@ -2182,6 +2198,7 @@ const HAX = (() => {
     const river = []; let ry = ROWS * (0.15 + 0.7 * r());
     if (Math.abs(ry - cy) < 9) ry = clamp(cy + (ry < cy ? -12 : 12), 4, ROWS - 5);
     for (let x = -2; x <= COLS + 2; x += 2) { ry = clamp(ry + (r() - 0.5) * 2.4, 3, ROWS - 4); river.push([x, ry]); }
+    for (let pass = 0; pass < 2; pass++) for (let k = 1; k < river.length - 1; k++) river[k][1] = 0.25 * river[k - 1][1] + 0.5 * river[k][1] + 0.25 * river[k + 1][1];
     const roads = [], ns = 5 + (r() * 3 | 0), a0 = r() * Math.PI;
     for (let k = 0; k < ns; k++) { const a = a0 + k / ns * Math.PI * 2 + (r() - 0.5) * 0.35; roads.push([cx, cy, cx + Math.cos(a) * COLS, cy + Math.sin(a) * COLS]); }
     const rr = COLS * 0.17; let px = cx + rr, py = cy;
@@ -2248,10 +2265,11 @@ const HAX = (() => {
       if (city.mons.some(m => Math.hypot(x - m[0], y - m[1]) <= 4)) near++;
     }
     city.n0 = n0; city.near = near;
-    aggregate();
+    scores = SCALES.map((s, k) => { const a = aggAt(s.b); if (k === si) agg = a; return { flag: a.flag, hit: a.hit }; });
   }
-  function aggregate() {
-    const b = SCALES[si].b, Tb = new Float32Array(N), Cb = new Float32Array(N), Mb = new Uint8Array(N);
+  function aggregate() { agg = aggAt(SCALES[si].b); }
+  function aggAt(b) {
+    const Tb = new Float32Array(N), Cb = new Float32Array(N), Mb = new Uint8Array(N);
     for (let by = 0; by < ROWS; by += b) for (let bx = 0; bx < COLS; bx += b) {
       const ex = Math.min(COLS, bx + b), ey = Math.min(ROWS, by + b); let st = 0, sc = 0, n = 0;
       for (let y = by; y < ey; y++) for (let x = bx; x < ex; x++) { const i = y * COLS + x; st += city.T[i]; sc += C[i]; n++; }
@@ -2260,7 +2278,7 @@ const HAX = (() => {
     }
     let flag = 0, hit = 0;
     for (let i = 0; i < N; i++) if (Mb[i]) { flag++; if (M0[i]) hit++; }
-    agg = { Tb, Cb, Mb, flag, hit };
+    return { Tb, Cb, Mb, flag, hit };
   }
 
   /* ---- drawing ---- */
@@ -2271,7 +2289,7 @@ const HAX = (() => {
       if (layer === 'overlap') c = agg.Mb[i] ? col.hot : col.cls[agg.Tb[i] >= tH ? 1 : agg.Cb[i] >= tC ? 2 : 0];
       else if (layer === 'heat') c = lut.heat[(clamp((agg.Tb[i] - tmin) / (tmax - tmin), 0, 1) * 255) | 0];
       else c = lut.air[(clamp(agg.Cb[i] / cmax, 0, 1) * 255) | 0];
-      if (fine && city.water[i] && layer !== 'air') c = col.waterCell;
+      if (fine && city.water[i] && layer === 'overlap') c = col.cls[0];
       const o = i * 4; d[o] = c[0]; d[o + 1] = c[1]; d[o + 2] = c[2]; d[o + 3] = 255;
     }
     octx.putImageData(img, 0, 0);
@@ -2288,6 +2306,11 @@ const HAX = (() => {
     }
     ctx.stroke();
   }
+  function riverPath() {
+    const p = city.river; ctx.beginPath(); ctx.moveTo(p[0][0] * cw, p[0][1] * ch);
+    for (let k = 1; k < p.length - 1; k++) ctx.quadraticCurveTo(p[k][0] * cw, p[k][1] * ch, (p[k][0] + p[k + 1][0]) / 2 * cw, (p[k][1] + p[k + 1][1]) / 2 * ch);
+    const e = p[p.length - 1]; ctx.lineTo(e[0] * cw, e[1] * ch);
+  }
   function label(text, x, y) {
     ctx.font = '600 10px "IBM Plex Mono", ui-monospace, monospace'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     ctx.lineWidth = 3.5; ctx.strokeStyle = rgba(col.sheet, 0.92); ctx.strokeText(text, x * cw, y * ch - 12);
@@ -2298,14 +2321,21 @@ const HAX = (() => {
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.imageSmoothingEnabled = false;
     ctx.drawImage(off, 0, 0, W, H);
+    if (si > 0) {
+      const b = SCALES[si].b; ctx.strokeStyle = rgba(col.sheet, mode === 'dark' ? 0.5 : 0.7); ctx.lineWidth = 1; ctx.beginPath();
+      for (let x = b; x < COLS; x += b) { const X = Math.round(x * cw) + 0.5; ctx.moveTo(X, 0); ctx.lineTo(X, H); }
+      for (let y = b; y < ROWS; y += b) { const Y = Math.round(y * ch) + 0.5; ctx.moveTo(0, Y); ctx.lineTo(W, Y); }
+      ctx.stroke();
+    }
     ctx.lineCap = 'round'; ctx.lineJoin = 'round';
     ctx.strokeStyle = rgba(col.ink, mode === 'dark' ? 0.22 : 0.16); ctx.lineWidth = 1;
     ctx.beginPath(); for (const s of city.roads) { ctx.moveTo(s[0] * cw, s[1] * ch); ctx.lineTo(s[2] * cw, s[3] * ch); } ctx.stroke();
-    ctx.strokeStyle = rgba(col.water, 0.8); ctx.lineWidth = Math.max(1.5, cw * 0.85);
-    ctx.beginPath(); city.river.forEach((p, k) => k ? ctx.lineTo(p[0] * cw, p[1] * ch) : ctx.moveTo(p[0] * cw, p[1] * ch)); ctx.stroke();
+    riverPath();
+    ctx.strokeStyle = rgba(col.water, mode === 'dark' ? 0.28 : 0.2); ctx.lineWidth = Math.max(4, cw * 2.6); ctx.stroke();
+    ctx.strokeStyle = rgba(col.water, 0.85); ctx.lineWidth = Math.max(1.5, cw * 0.95); ctx.stroke();
     if (layer === 'overlap') {
       if (si > 0) { ctx.setLineDash([3, 3]); ctx.strokeStyle = rgba(col.ink, 0.7); ctx.lineWidth = 1; edges(M0); ctx.setLineDash([]); }
-      ctx.strokeStyle = col.ink; ctx.lineWidth = 1.4; edges(agg.Mb);
+      ctx.strokeStyle = rgba(col.ink, mode === 'dark' ? 0.6 : 0.5); ctx.lineWidth = 1; edges(agg.Mb);
     }
     if (layer !== 'heat' && parts.length && !reduceMQ.matches) {
       const ux = Math.cos(theta), uy = Math.sin(theta);
@@ -2338,17 +2368,24 @@ const HAX = (() => {
     if (layer === 'heat') legend.innerHTML = `<span>Surface temperature</span><span>${tmin.toFixed(0)} °C <i class="ramp" style="background:${grad(RAMPS[mode].heat)}"></i> ${tmax.toFixed(0)} °C</span>`;
     else if (layer === 'air') legend.innerHTML = `<span>Pollution index</span><span>0 <i class="ramp" style="background:${grad(RAMPS[mode].air)}"></i> 100</span>`;
     else legend.innerHTML = `<span><i class="lg-sw" style="background:${col.clsHex[1]}"></i>Hottest 25%</span><span><i class="lg-sw" style="background:${col.clsHex[2]}"></i>Most polluted 25%</span><span><i class="lg-hot"></i>Both, a hotspot</span>${si > 0 ? '<span><i class="lg-dash"></i>Hotspots at 250 m</span>' : ''}${mons ? '<span><i class="lg-mon"></i>Monitor</span>' : ''}`;
-    stArea.textContent = `${km2(agg.flag)} km²`;
-    stRecall.textContent = city.n0 ? `${pct(agg.hit / city.n0)}%` : '–';
-    stFalse.textContent = agg.flag ? `${pct((agg.flag - agg.hit) / agg.flag)}%` : '–';
+    scores.forEach((sc, k) => {
+      const row = scoreRows[k]; if (!row) return;
+      const [cr, cf] = row.querySelectorAll('td'), r = city.n0 ? sc.hit / city.n0 : 0, f = sc.flag ? (sc.flag - sc.hit) / sc.flag : 0;
+      cr.querySelector('.hx-bar i').style.width = `${pct(r)}%`; cr.querySelector('b').textContent = city.n0 ? `${pct(r)}%` : '–';
+      cf.querySelector('.hx-bar i').style.width = `${pct(f)}%`; cf.querySelector('b').textContent = sc.flag ? `${pct(f)}%` : '–';
+      row.classList.toggle('on', k === si);
+    });
     const s = SCALES[si], a0 = km2(city.n0), rec = city.n0 ? pct(agg.hit / city.n0) : 0, fa = agg.flag ? pct((agg.flag - agg.hit) / agg.flag) : 0;
+    const np = city.n0 ? pct(city.near / city.n0) : 0, only = np < 50 ? 'only ' : '';
     let t;
-    if (si === 0) t = `At 250 m, the hottest quarter of the city overlaps the most polluted quarter in ${a0} km². Turn the wind or coarsen the pixels to see that overlap move and blur.`;
+    if (si === 0) t = mons
+      ? `Hotspots cover ${a0} km² of this city. The five monitors sit within 1 km of ${only}${np}% of that area. Coarser satellite pixels cover the whole city but blur the hotspots.`
+      : `Hotspots cover ${a0} km² of this city. Coarser satellite pixels cover the whole city but blur the hotspots. Pick 1 km or 5 km to see where.`;
     else if (!agg.flag) t = `At ${s.label}, no pixel is both hot enough and polluted enough to flag. The ${a0} km² of hotspots seen at 250 m disappear into the averages.`;
     else if (rec >= 95 && fa <= 5) t = `At ${s.label}, pixels still match the 250 m hotspots closely. They catch ${rec}% of the ${a0} km², with ${fa}% false alarms.`;
     else if (rec >= 90) t = `At ${s.label}, pixels catch ${rec}% of the ${a0} km² of hotspots seen at 250 m, but ${fa}% of the ${km2(agg.flag)} km² they flag is not a hotspot.`;
     else t = `At ${s.label}, pixels flag ${km2(agg.flag)} km² but catch only ${rec}% of the ${a0} km² of hotspots seen at 250 m, and ${fa}% of what they flag is not a hotspot.`;
-    if (mons) t += ` Five monitors sit within 1 km of ${city.n0 ? pct(city.near / city.n0) : 0}% of the true hotspot area.`;
+    if (mons && si > 0) t += ` The five monitors sit within 1 km of ${only}${np}% of the true hotspot area.`;
     insightEl.textContent = t;
   }
 
@@ -2457,7 +2494,7 @@ const HAX = (() => {
   resize();
   const api = { resize };
   if (/[?&]selftest\b/.test(location.search)) {
-    api.state = () => ({ n0: city.n0, flag: agg.flag, hit: agg.hit, near: city.near, layer, si, theta: +theta.toFixed(3), parts: parts.length });
+    api.state = () => ({ n0: city.n0, flag: agg.flag, hit: agg.hit, near: city.near, layer, si, theta: +theta.toFixed(3), parts: parts.length, scores: scores.map(x => [x.flag, x.hit]) });
     api.wind = a => { setTheta(a); if (windRaf) { cancelAnimationFrame(windRaf); windRaf = 0; } recomputeWind(); };
     window.__hax = api;
   }
